@@ -222,10 +222,14 @@ __marimo__/
 # Great Docs build output
 docs/_quarto/
 docs/_site/
+docs/.cache/
 
 # Screenshots taken while evaluating the build
 notes/shots/
 .tools/
+
+# The October q2 0.34 render log, too large for GitHub
+notes/q2-render.json
 
 # q2 copy of the generated project (scripts/q2_prepare.py)
 docs/_q2/
