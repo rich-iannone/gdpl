@@ -218,3 +218,14 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Great Docs build output
+docs/_quarto/
+docs/_site/
+
+# Screenshots taken while evaluating the build
+notes/shots/
+.tools/
+
+# q2 copy of the generated project (scripts/q2_prepare.py)
+docs/_q2/
