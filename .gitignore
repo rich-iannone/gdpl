@@ -231,5 +231,8 @@ notes/shots/
 # The October q2 0.34 render log, too large for GitHub
 notes/q2-render.json
 
+# Working plan for the q2 experiment
+Q2_SUPPORT_PLAN.md
+
 # q2 copy of the generated project (scripts/q2_prepare.py)
 docs/_q2/
