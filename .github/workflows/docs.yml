@@ -72,6 +72,10 @@ jobs:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
     steps:
+      # About 700 MB, mostly the reference sidebar on every page, takes longer than the
+      # default 10 minutes to sync
       - name: Deploy to GitHub Pages
         id: deployment
         uses: actions/deploy-pages@v5
+        with:
+          timeout: 1800000
