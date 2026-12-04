@@ -1,0 +1,1 @@
+.venv/bin/great-docs scan > notes/scan.txt 2>&1  138.61s user 15.33s system 94% cpu 2:43.49 total

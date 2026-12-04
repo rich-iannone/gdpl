@@ -1,0 +1,271 @@
+==============================================================================
+|  great-docs build · polars v2.0.0                                          |
+|  from /Users/riannone/other_projects/gdpl/src/polars                       |
+|  19 steps · estimated ~38 min                                              |
+==============================================================================
+
+-- Step  1/19 - Prepare build directory ----------------------------------------
+      Preparing build directory: docs/_quarto/default/
+      Wrote package metadata (version=py-2.0.0) to /Users/riannone/other_projects/gdpl/docs/_quarto/default/_package_meta.json
+      Updated /Users/riannone/other_projects/gdpl/docs/_quarto/default/_quarto.yml with great-docs configuration
+      Adding API reference configuration for package: polars
+      Using explicit reference configuration from great-docs.yml
+        Created separate section for Struct with 6 methods
+      Generated 6 section(s) from reference config
+      Wrote object type metadata (564 items) to /Users/riannone/other_projects/gdpl/docs/_quarto/default/_object_types.json
+      Using 'python3' Jupyter kernel
+      Auto-generated 6 section(s) from package exports
+      Added API reference configuration to /Users/riannone/other_projects/gdpl/docs/_quarto/default/_quarto.yml
+      Created /Users/riannone/other_projects/gdpl/docs/_quarto/default/license.qmd
+      Created /Users/riannone/other_projects/gdpl/docs/_quarto/default/package-info.qmd
+      Rebuilding index.qmd from README.md...
+      Created /Users/riannone/other_projects/gdpl/docs/_quarto/default/index.qmd
+   [OK] Ready                                                                  2.1s
+      Freeze mode: auto
+
+-- Step  2/19 - Configure API reference ----------------------------------------
+      API reference already configured in this build, skipping re-discovery
+   [OK] API reference refreshed                                               <0.1s
+
+-- Step  3/19 - Generate llms.txt / llms-full.txt ------------------------------
+      Created /Users/riannone/other_projects/gdpl/docs/_quarto/default/llms.txt
+      Created /Users/riannone/other_projects/gdpl/docs/_quarto/default/llms-full.txt
+   [OK] Created llms.txt + llms-full.txt                                      <0.1s
+
+-- Step  4/19 - Generate SKILL.md ----------------------------------------------
+      Created /Users/riannone/other_projects/gdpl/docs/_quarto/default/skill.md
+   [OK] Created skill.md                                                      <0.1s
+
+-- Step  5/19 - Generate source links ------------------------------------------
+      Generating source links for polars...
+      Using __all__ with 209 exports
+      Using git ref: main
+      Catalog: class with 12 public methods
+      Config: class with 38 public methods
+      DataFrame: class with 165 public methods
+      DataTypeExpr: class with 14 public methods
+      Array: class with 7 public methods
+      BaseExtension: class with 9 public methods
+      Categorical: class with 4 public methods
+      Categories: class with 15 public methods
+      DataType: class with 18 public methods
+      Datetime: class with 5 public methods
+      Decimal: class with 5 public methods
+      Duration: class with 4 public methods
+      Enum: class with 5 public methods
+      Field: class with 5 public methods
+      List: class with 4 public methods
+      Map: class with 5 public methods
+      Struct: class with 7 public methods
+      Time: class with 2 public methods
+      Expr: class with 261 public methods
+      CompatLevel: class with 3 public methods
+      FileProviderArgs: class with 2 public methods
+      ScanCastOptions: class with 6 public methods
+      CredentialProvider: class with 1 public methods
+      CredentialProviderAWS: class with 4 public methods
+      CredentialProviderAzure: class with 5 public methods
+      CredentialProviderGCP: class with 1 public methods
+      Engine: class with 14 public methods
+      GPUEngine: class with 4 public methods
+      LazyFrame: class with 102 public methods
+      QueryOptFlags: class with 19 public methods
+      RemoteEngine: class with 15 public methods
+      Schema: class with 11 public methods
+      Series: class with 281 public methods
+      SQLContext: class with 10 public methods
+      StringCache: class with 2 public methods
+      Generated source links for 1259 items
+   [OK] Source links generated for polars                                      0.5s
+
+-- Step  6/19 - Generate changelog ---------------------------------------------
+   [--] Skipped (disabled in config)
+
+-- Step  7/19 - Generate CLI reference -----------------------------------------
+   [--] Skipped (CLI not enabled)
+
+-- Step  8/19 - Generate Go CLI reference --------------------------------------
+   [--] Skipped (Go CLI not enabled)
+
+-- Step  9/19 - Generate Rust CLI reference ------------------------------------
+   [--] Skipped (Rust CLI not enabled)
+
+-- Step 10/19 - Generate MCP server reference ----------------------------------
+      No MCP module configured or found
+   [--] Skipped (no MCP server found)
+
+-- Step 11/19 - Process User Guide ---------------------------------------------
+   [--] Skipped (no user guide found)
+
+-- Step 12/19 - Process custom sections ----------------------------------------
+   [--] Skipped (no sections configured)
+
+-- Step 13/19 - Process custom pages -------------------------------------------
+      Custom pages directory 'custom' not found, skipping
+   [--] Skipped (no custom pages)
+
+-- Step 14/19 - Process page tags ----------------------------------------------
+   [--] Skipped (tags not enabled)
+
+-- Step 15/19 - Process page status badges -------------------------------------
+   [--] Skipped (page status not enabled)
+
+-- Step 16/19 - Copy assets ----------------------------------------------------
+      Wrote package metadata (version=py-2.0.0) to /Users/riannone/other_projects/gdpl/docs/_quarto/default/_package_meta.json
+      Updated /Users/riannone/other_projects/gdpl/docs/_quarto/default/_quarto.yml with great-docs configuration
+   [--] Skipped (no assets directory)
+
+-- Step 17/19 - Generate API reference -----------------------------------------
+/Users/riannone/other_projects/gdpl/src/polars/dataframe/frame.py:265: Could not parse line '::: {.callout-warning}'
+/Users/riannone/other_projects/gdpl/src/polars/dataframe/frame.py:265: No types or annotations for parameters ['This']
+/Users/riannone/other_projects/gdpl/src/polars/dataframe/frame.py:265: Parameter 'This' does not appear in the function signature
+/Users/riannone/other_projects/gdpl/src/polars/dataframe/frame.py:265: No types or annotations for parameters ['at']
+/Users/riannone/other_projects/gdpl/src/polars/dataframe/frame.py:265: Parameter 'at' does not appear in the function signature
+/Users/riannone/other_projects/gdpl/src/polars/dataframe/frame.py:265: Could not parse line ':::'
+/Users/riannone/other_projects/gdpl/src/polars/dataframe/frame.py:7144: Could not parse line '::: {.callout-note}'
+/Users/riannone/other_projects/gdpl/src/polars/dataframe/frame.py:7144: No types or annotations for parameters ['Within']
+/Users/riannone/other_projects/gdpl/src/polars/dataframe/frame.py:7144: Parameter 'Within' does not appear in the function signature
+/Users/riannone/other_projects/gdpl/src/polars/dataframe/frame.py:7144: No types or annotations for parameters ['of']
+/Users/riannone/other_projects/gdpl/src/polars/dataframe/frame.py:7144: Parameter 'of' does not appear in the function signature
+/Users/riannone/other_projects/gdpl/src/polars/dataframe/frame.py:7144: Could not parse line ':::'
+   [!!] Dynamic introspection failed for a resolved item, retrying with static analysis...
+      the truth value of an Expr is ambiguous
+
+You probably got here by using a Python standard library function instead of the native expressions API.
+Here are some things you might want to try:
+- instead of `pl.col('a') and pl.col('b')`, use `pl.col('a') & pl.col('b')`
+- instead of `pl.col('a') in [y, z]`, use `pl.col('a').is_in([y, z])`
+- instead of `max(pl.col('a'), pl.col('b'))`, use `pl.max_horizontal(pl.col('a'), pl.col('b'))`
+/Users/riannone/other_projects/gdpl/src/polars/dataframe/frame.py:265: Could not parse line '::: {.callout-warning}'
+/Users/riannone/other_projects/gdpl/src/polars/dataframe/frame.py:265: No types or annotations for parameters ['This']
+/Users/riannone/other_projects/gdpl/src/polars/dataframe/frame.py:265: Parameter 'This' does not appear in the function signature
+/Users/riannone/other_projects/gdpl/src/polars/dataframe/frame.py:265: No types or annotations for parameters ['at']
+/Users/riannone/other_projects/gdpl/src/polars/dataframe/frame.py:265: Parameter 'at' does not appear in the function signature
+/Users/riannone/other_projects/gdpl/src/polars/dataframe/frame.py:265: Could not parse line ':::'
+/Users/riannone/other_projects/gdpl/src/polars/dataframe/frame.py:7144: Could not parse line '::: {.callout-note}'
+/Users/riannone/other_projects/gdpl/src/polars/dataframe/frame.py:7144: No types or annotations for parameters ['Within']
+/Users/riannone/other_projects/gdpl/src/polars/dataframe/frame.py:7144: Parameter 'Within' does not appear in the function signature
+/Users/riannone/other_projects/gdpl/src/polars/dataframe/frame.py:7144: No types or annotations for parameters ['of']
+/Users/riannone/other_projects/gdpl/src/polars/dataframe/frame.py:7144: Parameter 'of' does not appear in the function signature
+/Users/riannone/other_projects/gdpl/src/polars/dataframe/frame.py:7144: Could not parse line ':::'
+/Users/riannone/other_projects/gdpl/src/polars/functions/eager.py:111: Could not parse line '::: {.callout-warning title="Deprecated since version 2.0.0"}'
+/Users/riannone/other_projects/gdpl/src/polars/functions/eager.py:111: Could not parse line '`how='horizontal'` already requires equal heights, so `strict` is'
+/Users/riannone/other_projects/gdpl/src/polars/functions/eager.py:111: No types or annotations for parameters ['redundant']
+/Users/riannone/other_projects/gdpl/src/polars/functions/eager.py:111: Parameter 'redundant' does not appear in the function signature
+/Users/riannone/other_projects/gdpl/src/polars/functions/eager.py:111: Could not parse line '`null` instead.'
+/Users/riannone/other_projects/gdpl/src/polars/functions/eager.py:111: Could not parse line ':::'
+/Users/riannone/other_projects/gdpl/src/polars/io/csv/functions.py:310: Could not parse line '::: {.callout-warning}'
+/Users/riannone/other_projects/gdpl/src/polars/io/csv/functions.py:310: No types or annotations for parameters ['This']
+/Users/riannone/other_projects/gdpl/src/polars/io/csv/functions.py:310: Parameter 'This' does not appear in the function signature
+/Users/riannone/other_projects/gdpl/src/polars/io/csv/functions.py:310: No types or annotations for parameters ['at']
+/Users/riannone/other_projects/gdpl/src/polars/io/csv/functions.py:310: Parameter 'at' does not appear in the function signature
+/Users/riannone/other_projects/gdpl/src/polars/io/csv/functions.py:310: Could not parse line ':::'
+/Users/riannone/other_projects/gdpl/src/polars/io/csv/functions.py:310: Could not parse line '::: {.callout-warning}'
+/Users/riannone/other_projects/gdpl/src/polars/io/csv/functions.py:310: No types or annotations for parameters ['This']
+/Users/riannone/other_projects/gdpl/src/polars/io/csv/functions.py:310: Parameter 'This' does not appear in the function signature
+/Users/riannone/other_projects/gdpl/src/polars/io/csv/functions.py:310: No types or annotations for parameters ['at']
+/Users/riannone/other_projects/gdpl/src/polars/io/csv/functions.py:310: Parameter 'at' does not appear in the function signature
+/Users/riannone/other_projects/gdpl/src/polars/io/csv/functions.py:310: Could not parse line ':::'
+/Users/riannone/other_projects/gdpl/src/polars/io/csv/functions.py:310: Could not parse line '::: {.callout-warning}'
+/Users/riannone/other_projects/gdpl/src/polars/io/csv/functions.py:310: No types or annotations for parameters ['This']
+/Users/riannone/other_projects/gdpl/src/polars/io/csv/functions.py:310: Parameter 'This' does not appear in the function signature
+/Users/riannone/other_projects/gdpl/src/polars/io/csv/functions.py:310: No types or annotations for parameters ['at']
+/Users/riannone/other_projects/gdpl/src/polars/io/csv/functions.py:310: Parameter 'at' does not appear in the function signature
+/Users/riannone/other_projects/gdpl/src/polars/io/csv/functions.py:310: Could not parse line ':::'
+/Users/riannone/other_projects/gdpl/src/polars/io/csv/functions.py:310: Could not parse line '::: {.callout-warning}'
+/Users/riannone/other_projects/gdpl/src/polars/io/csv/functions.py:310: No types or annotations for parameters ['This']
+/Users/riannone/other_projects/gdpl/src/polars/io/csv/functions.py:310: Parameter 'This' does not appear in the function signature
+/Users/riannone/other_projects/gdpl/src/polars/io/csv/functions.py:310: No types or annotations for parameters ['at']
+/Users/riannone/other_projects/gdpl/src/polars/io/csv/functions.py:310: Parameter 'at' does not appear in the function signature
+/Users/riannone/other_projects/gdpl/src/polars/io/csv/functions.py:310: Could not parse line ':::'
+/Users/riannone/other_projects/gdpl/src/polars/io/parquet/functions.py:682: Could not parse line '::: {.callout-warning}'
+/Users/riannone/other_projects/gdpl/src/polars/io/parquet/functions.py:682: No types or annotations for parameters ['The']
+/Users/riannone/other_projects/gdpl/src/polars/io/parquet/functions.py:682: Parameter 'The' does not appear in the function signature
+/Users/riannone/other_projects/gdpl/src/polars/io/parquet/functions.py:682: No types or annotations for parameters ['changed']
+/Users/riannone/other_projects/gdpl/src/polars/io/parquet/functions.py:682: Parameter 'changed' does not appear in the function signature
+/Users/riannone/other_projects/gdpl/src/polars/io/parquet/functions.py:682: Could not parse line ':::'
+/Users/riannone/other_projects/gdpl/src/polars/io/parquet/functions.py:682: Could not parse line '::: {.callout-warning}'
+/Users/riannone/other_projects/gdpl/src/polars/io/parquet/functions.py:682: No types or annotations for parameters ['This']
+/Users/riannone/other_projects/gdpl/src/polars/io/parquet/functions.py:682: Parameter 'This' does not appear in the function signature
+/Users/riannone/other_projects/gdpl/src/polars/io/parquet/functions.py:682: No types or annotations for parameters ['at']
+/Users/riannone/other_projects/gdpl/src/polars/io/parquet/functions.py:682: Parameter 'at' does not appear in the function signature
+/Users/riannone/other_projects/gdpl/src/polars/io/parquet/functions.py:682: Could not parse line ':::'
+/Users/riannone/other_projects/gdpl/src/polars/io/parquet/functions.py:682: Could not parse line '::: {.callout-warning}'
+/Users/riannone/other_projects/gdpl/src/polars/io/parquet/functions.py:682: No types or annotations for parameters ['This']
+/Users/riannone/other_projects/gdpl/src/polars/io/parquet/functions.py:682: Parameter 'This' does not appear in the function signature
+/Users/riannone/other_projects/gdpl/src/polars/io/parquet/functions.py:682: No types or annotations for parameters ['at']
+/Users/riannone/other_projects/gdpl/src/polars/io/parquet/functions.py:682: Parameter 'at' does not appear in the function signature
+/Users/riannone/other_projects/gdpl/src/polars/io/parquet/functions.py:682: Could not parse line ':::'
+/Users/riannone/other_projects/gdpl/src/polars/io/parquet/functions.py:682: Could not parse line '::: {.callout-warning}'
+/Users/riannone/other_projects/gdpl/src/polars/io/parquet/functions.py:682: No types or annotations for parameters ['This']
+/Users/riannone/other_projects/gdpl/src/polars/io/parquet/functions.py:682: Parameter 'This' does not appear in the function signature
+/Users/riannone/other_projects/gdpl/src/polars/io/parquet/functions.py:682: No types or annotations for parameters ['at']
+/Users/riannone/other_projects/gdpl/src/polars/io/parquet/functions.py:682: Parameter 'at' does not appear in the function signature
+/Users/riannone/other_projects/gdpl/src/polars/io/parquet/functions.py:682: Could not parse line ':::'
+/Users/riannone/other_projects/gdpl/src/polars/io/parquet/functions.py:682: Could not parse line '::: {.callout-warning}'
+/Users/riannone/other_projects/gdpl/src/polars/io/parquet/functions.py:682: No types or annotations for parameters ['This']
+/Users/riannone/other_projects/gdpl/src/polars/io/parquet/functions.py:682: Parameter 'This' does not appear in the function signature
+/Users/riannone/other_projects/gdpl/src/polars/io/parquet/functions.py:682: No types or annotations for parameters ['at']
+/Users/riannone/other_projects/gdpl/src/polars/io/parquet/functions.py:682: Parameter 'at' does not appear in the function signature
+/Users/riannone/other_projects/gdpl/src/polars/io/parquet/functions.py:682: Could not parse line ':::'
+/Users/riannone/other_projects/gdpl/src/polars/io/parquet/functions.py:682: Could not parse line '::: {.callout-warning}'
+/Users/riannone/other_projects/gdpl/src/polars/io/parquet/functions.py:682: No types or annotations for parameters ['This']
+/Users/riannone/other_projects/gdpl/src/polars/io/parquet/functions.py:682: Parameter 'This' does not appear in the function signature
+/Users/riannone/other_projects/gdpl/src/polars/io/parquet/functions.py:682: No types or annotations for parameters ['at']
+/Users/riannone/other_projects/gdpl/src/polars/io/parquet/functions.py:682: Parameter 'at' does not appear in the function signature
+/Users/riannone/other_projects/gdpl/src/polars/io/parquet/functions.py:682: Could not parse line ':::'
+/Users/riannone/other_projects/gdpl/src/polars/io/parquet/functions.py:682: Could not parse line '::: {.callout-warning}'
+/Users/riannone/other_projects/gdpl/src/polars/io/parquet/functions.py:682: No types or annotations for parameters ['This']
+/Users/riannone/other_projects/gdpl/src/polars/io/parquet/functions.py:682: Parameter 'This' does not appear in the function signature
+/Users/riannone/other_projects/gdpl/src/polars/io/parquet/functions.py:682: No types or annotations for parameters ['at']
+/Users/riannone/other_projects/gdpl/src/polars/io/parquet/functions.py:682: Parameter 'at' does not appear in the function signature
+/Users/riannone/other_projects/gdpl/src/polars/io/parquet/functions.py:682: Could not parse line ':::'
+   [!!] API reference generated (static analysis) (1 warning)                  1.3s
+
+-- Step 18/19 - Build interlinks index -----------------------------------------
+   [OK] Indexed 100 name(s)                                                   <0.1s
+
+-- Step 19/19 - Prepare freeze cache -------------------------------------------
+   [--] Skipped (no frozen pages)
+
+-- Step 20/19 - Build site with Quarto -----------------------------------------
+   [..] Rendering pages    3%
+   [..] Rendering pages   12%
+   [..] Rendering pages   21%
+   [..] Rendering pages   31%
+   [..] Rendering pages   40%
+   [..] Rendering pages   50%
+   [..] Rendering pages   62%
+   [..] Rendering pages   71%
+   [..] Rendering pages   81%
+   [..] Rendering pages   90%
+   [..] Rendering pages  100%
+   [OK] Site rendered                                                         11.9s
+
+-- Step 21/19 - Post-render processing -----------------------------------------
+   ├─ [OK] Reference pages processed
+   ├─ [OK] GitHub widget injected
+   ├─ [OK] Version badge injected
+   ├─ [OK] Sidebar collapse disabled
+   ├─ [OK] Empty footer divs removed
+   ├─ [OK] Script paths fixed
+   ├─ [OK] Sidebar body classes injected
+   ├─ [OK] API Index sidebar styled
+   ├─ [OK] Markdown pages generated
+   ├─ [OK] Markdown alternate links injected
+   [OK] 10 transforms applied                                                  1.9s
+
+-- Step 22/19 - Generate SEO files ---------------------------------------------
+      Generating SEO files...
+         Generated sitemap.xml with 32 URLs
+         Generated robots.txt
+   [OK] sitemap.xml + robots.txt                                              <0.1s
+      Wrote build-timings.json
+
+==============================================================================
+|  [OK] Build complete — 22/19 steps (12 skipped, 1 warning)                 |
+|  Total time: 18.6s                                                         |
+|                                                                            |
+|  🎉 Site ready (1 warning) →                                               |
+|     /Users/riannone/other_projects/gdpl/docs/_site/index.html              |
+==============================================================================

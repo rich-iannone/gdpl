@@ -1,0 +1,1 @@
+.venv/bin/great-docs init > notes/init.txt 2>&1  144.48s user 15.78s system 94% cpu 2:50.48 total

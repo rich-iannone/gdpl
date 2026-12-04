@@ -1,0 +1,1891 @@
+──────────────────────────────────────────────────
+📡 Discovery
+──────────────────────────────────────────────────
+Package: polars
+
+Using __all__ with 209 exports
+Catalog: class with 12 public methods
+Config: class with 38 public methods
+DataFrame: class with 156 public methods
+DataTypeExpr: class with 11 public methods
+Array: class with 4 public methods
+BaseExtension: class with 9 public methods
+Binary: class with 0 public methods
+Boolean: class with 0 public methods
+Categorical: class with 3 public methods
+Categories: class with 15 public methods
+DataType: class with 18 public methods
+Date: class with 0 public methods
+Datetime: class with 3 public methods
+Decimal: class with 3 public methods
+Duration: class with 3 public methods
+Enum: class with 4 public methods
+Extension: class with 0 public methods
+Field: class with 3 public methods
+Float16: class with 0 public methods
+Float32: class with 0 public methods
+Float64: class with 0 public methods
+Int8: class with 0 public methods
+Int16: class with 0 public methods
+Int32: class with 0 public methods
+Int64: class with 0 public methods
+Int128: class with 0 public methods
+List: class with 3 public methods
+Map: class with 3 public methods
+Null: class with 0 public methods
+Object: class with 0 public methods
+String: class with 0 public methods
+Struct: class with 6 public methods
+Time: class with 2 public methods
+UInt8: class with 0 public methods
+UInt16: class with 0 public methods
+UInt32: class with 0 public methods
+UInt64: class with 0 public methods
+UInt128: class with 0 public methods
+Unknown: class with 0 public methods
+Expr: class with 250 public methods
+col.Col: class with 0 public methods
+CompatLevel: class with 3 public methods
+FileProviderArgs: class with 0 public methods
+ParquetDecryptionProperties: class with 0 public methods
+PartitionBy: class with 0 public methods
+ScanCastOptions: class with 0 public methods
+CredentialProvider: class with 1 public methods
+CredentialProviderAWS: class with 1 public methods
+CredentialProviderAzure: class with 1 public methods
+CredentialProviderGCP: class with 1 public methods
+Engine: class with 12 public methods
+GPUEngine: class with 0 public methods
+InMemoryEngine: class with 0 public methods
+LazyFrame: class with 98 public methods
+QueryOptFlags: class with 6 public methods
+RemoteEngine: class with 6 public methods
+StreamingEngine: class with 0 public methods
+Schema: class with 11 public methods
+Series: class with 267 public methods
+SQLContext: class with 10 public methods
+StringCache: class with 2 public methods
+selectors.PyExpr: class with 430 public methods
+selectors.PySelector: class with 30 public methods
+selectors.Selector: class with 2 public methods
+api.NameSpace: class with 0 public methods
+exceptions.CategoricalRemappingWarning: class with 0 public methods
+exceptions.ColumnNotFoundError: class with 0 public methods
+exceptions.ComputeError: class with 0 public methods
+exceptions.DuplicateError: class with 0 public methods
+exceptions.InvalidOperationError: class with 0 public methods
+exceptions.MapWithoutReturnDtypeWarning: class with 0 public methods
+exceptions.NoDataError: class with 0 public methods
+exceptions.OutOfBoundsError: class with 0 public methods
+exceptions.PanicException: class with 0 public methods
+exceptions.PerformanceWarning: class with 0 public methods
+exceptions.PolarsError: class with 0 public methods
+exceptions.PolarsWarning: class with 0 public methods
+exceptions.SchemaError: class with 0 public methods
+exceptions.SchemaFieldNotFoundError: class with 0 public methods
+exceptions.ShapeError: class with 0 public methods
+exceptions.SQLInterfaceError: class with 0 public methods
+exceptions.SQLSyntaxError: class with 0 public methods
+exceptions.StringCacheMismatchError: class with 0 public methods
+exceptions.StructFieldNotFoundError: class with 0 public methods
+exceptions.RowsError: class with 0 public methods
+exceptions.NoRowsReturnedError: class with 0 public methods
+exceptions.TooManyRowsReturnedError: class with 0 public methods
+exceptions.ModuleUpgradeRequiredError: class with 0 public methods
+exceptions.ParameterCollisionError: class with 0 public methods
+exceptions.UnsuitableSQLError: class with 0 public methods
+exceptions.ChronoFormatWarning: class with 0 public methods
+exceptions.CustomUFuncWarning: class with 0 public methods
+exceptions.DataOrientationWarning: class with 0 public methods
+exceptions.PolarsInefficientMapWarning: class with 0 public methods
+exceptions.UnstableWarning: class with 0 public methods
+exceptions.ArgumentRemovedError: class with 0 public methods
+exceptions.AttributeRemovedError: class with 0 public methods
+
+──────────────────────────────────────────────────
+📦 Exports (209 item(s))
+──────────────────────────────────────────────────
+
+Classes:
+• [ ] Catalog
+    • [ ] Catalog.list_catalogs
+    • [ ] Catalog.list_namespaces
+    • [ ] Catalog.list_tables
+    • [ ] Catalog.get_table_info
+    • [ ] Catalog.scan_table
+    • [ ] Catalog.write_table
+    • [ ] Catalog.create_catalog
+    • [ ] Catalog.delete_catalog
+    • [ ] Catalog.create_namespace
+    • [ ] Catalog.delete_namespace
+    • [ ] Catalog.create_table
+    • [ ] Catalog.delete_table
+• [ ] Config
+    • [ ] Config.__enter__
+    • [ ] Config.__exit__
+    • [ ] Config.__eq__
+    • [ ] Config.__ne__
+    • [ ] Config.load
+    • [ ] Config.load_from_file
+    • [ ] Config.restore_defaults
+    • [ ] Config.save
+    • [ ] Config.save_to_file
+    • [ ] Config.state
+    • [ ] Config.set_ascii_tables
+    • [ ] Config.set_decimal_separator
+    • [ ] Config.set_thousands_separator
+    • [ ] Config.set_float_precision
+    • [ ] Config.set_fmt_float
+    • [ ] Config.set_fmt_str_lengths
+    • [ ] Config.set_fmt_table_cell_list_len
+    • [ ] Config.set_streaming_chunk_size
+    • [ ] Config.set_tbl_cell_alignment
+    • [ ] Config.set_tbl_cell_numeric_alignment
+    • [ ] Config.set_tbl_cols
+    • [ ] Config.set_tbl_column_data_type_inline
+    • [ ] Config.set_tbl_dataframe_shape_below
+    • [ ] Config.set_tbl_formatting
+    • [ ] Config.set_tbl_hide_column_data_types
+    • [ ] Config.set_tbl_hide_column_names
+    • [ ] Config.set_tbl_hide_dtype_separator
+    • [ ] Config.set_tbl_hide_dataframe_shape
+    • [ ] Config.set_tbl_rows
+    • [ ] Config.set_tbl_width_chars
+    • [ ] Config.set_trim_decimal_zeros
+    • [ ] Config.set_verbose
+    • [ ] Config.warn_unstable
+    • [ ] Config.set_expr_depth_warning
+    • [ ] Config.set_engine_affinity
+    • [ ] Config.enable_monitoring
+    • [ ] Config.set_default_credential_provider
+    • [ ] Config.reload_env_vars
+• [ ] DataFrame
+    • [ ] DataFrame.deserialize
+    • [ ] DataFrame.__array__
+    • [ ] DataFrame.__floordiv__
+    • [ ] DataFrame.__truediv__
+    • [ ] DataFrame.__bool__
+    • [ ] DataFrame.__eq__
+    • [ ] DataFrame.__ne__
+    • [ ] DataFrame.__gt__
+    • [ ] DataFrame.__lt__
+    • [ ] DataFrame.__ge__
+    • [ ] DataFrame.__le__
+    • [ ] DataFrame.__getstate__
+    • [ ] DataFrame.__setstate__
+    • [ ] DataFrame.__mul__
+    • [ ] DataFrame.__rmul__
+    • [ ] DataFrame.__add__
+    • [ ] DataFrame.__radd__
+    • [ ] DataFrame.__sub__
+    • [ ] DataFrame.__mod__
+    • [ ] DataFrame.__str__
+    • [ ] DataFrame.__repr__
+    • [ ] DataFrame.__contains__
+    • [ ] DataFrame.__iter__
+    • [ ] DataFrame.__reversed__
+    • [ ] DataFrame.__getitem__
+    • [ ] DataFrame.__setitem__
+    • [ ] DataFrame.__len__
+    • [ ] DataFrame.__copy__
+    • [ ] DataFrame.__deepcopy__
+    • [ ] DataFrame.__arrow_c_stream__
+    • [ ] DataFrame.collect_schema
+    • [ ] DataFrame.item
+    • [ ] DataFrame.to_arrow
+    • [ ] DataFrame.to_dict
+    • [ ] DataFrame.to_dicts
+    • [ ] DataFrame.to_numpy
+    • [ ] DataFrame.to_jax
+    • [ ] DataFrame.to_torch
+    • [ ] DataFrame.to_pandas
+    • [ ] DataFrame.to_series
+    • [ ] DataFrame.to_init_repr
+    • [ ] DataFrame.serialize
+    • [ ] DataFrame.write_json
+    • [ ] DataFrame.write_ndjson
+    • [ ] DataFrame.write_csv
+    • [ ] DataFrame.write_clipboard
+    • [ ] DataFrame.write_avro
+    • [ ] DataFrame.write_excel
+    • [ ] DataFrame.write_ipc
+    • [ ] DataFrame.write_ipc_stream
+    • [ ] DataFrame.write_parquet
+    • [ ] DataFrame.write_database
+    • [ ] DataFrame.write_iceberg
+    • [ ] DataFrame.write_delta
+    • [ ] DataFrame.estimated_size
+    • [ ] DataFrame.transpose
+    • [ ] DataFrame.reverse
+    • [ ] DataFrame.rename
+    • [ ] DataFrame.insert_column
+    • [ ] DataFrame.filter
+    • [ ] DataFrame.remove
+    • [ ] DataFrame.glimpse
+    • [ ] DataFrame.describe
+    • [ ] DataFrame.get_column_index
+    • [ ] DataFrame.replace_column
+    • [ ] DataFrame.sort
+    • [ ] DataFrame.sql
+    • [ ] DataFrame.top_k
+    • [ ] DataFrame.bottom_k
+    • [ ] DataFrame.equals
+    • [ ] DataFrame.slice
+    • [ ] DataFrame.head
+    • [ ] DataFrame.tail
+    • [ ] DataFrame.limit
+    • [ ] DataFrame.drop_nans
+    • [ ] DataFrame.drop_nulls
+    • [ ] DataFrame.pipe
+    • [ ] DataFrame.map_columns
+    • [ ] DataFrame.with_row_index
+    • [ ] DataFrame.group_by
+    • [ ] DataFrame.rolling
+    • [ ] DataFrame.group_by_dynamic
+    • [ ] DataFrame.upsample
+    • [ ] DataFrame.join_asof
+    • [ ] DataFrame.join
+    • [ ] DataFrame.join_where
+    • [ ] DataFrame.gather
+    • [ ] DataFrame.map_rows
+    • [ ] DataFrame.hstack
+    • [ ] DataFrame.vstack
+    • [ ] DataFrame.extend
+    • [ ] DataFrame.drop
+    • [ ] DataFrame.drop_in_place
+    • [ ] DataFrame.cast
+    • [ ] DataFrame.clear
+    • [ ] DataFrame.clone
+    • [ ] DataFrame.get_columns
+    • [ ] DataFrame.get_column
+    • [ ] DataFrame.fill_null
+    • [ ] DataFrame.fill_nan
+    • [ ] DataFrame.explode
+    • [ ] DataFrame.pivot
+    • [ ] DataFrame.unpivot
+    • [ ] DataFrame.unstack
+    • [ ] DataFrame.partition_by
+    • [ ] DataFrame.shift
+    • [ ] DataFrame.is_sorted
+    • [ ] DataFrame.is_duplicated
+    • [ ] DataFrame.is_unique
+    • [ ] DataFrame.lazy
+    • [ ] DataFrame.select
+    • [ ] DataFrame.select_seq
+    • [ ] DataFrame.with_columns
+    • [ ] DataFrame.with_columns_seq
+    • [ ] DataFrame.n_chunks
+    • [ ] DataFrame.max
+    • [ ] DataFrame.max_horizontal
+    • [ ] DataFrame.min
+    • [ ] DataFrame.min_horizontal
+    • [ ] DataFrame.sum
+    • [ ] DataFrame.sum_horizontal
+    • [ ] DataFrame.mean
+    • [ ] DataFrame.mean_horizontal
+    • [ ] DataFrame.std
+    • [ ] DataFrame.var
+    • [ ] DataFrame.median
+    • [ ] DataFrame.product
+    • [ ] DataFrame.quantile
+    • [ ] DataFrame.to_dummies
+    • [ ] DataFrame.unique
+    • [ ] DataFrame.n_unique
+    • [ ] DataFrame.rechunk
+    • [ ] DataFrame.null_count
+    • [ ] DataFrame.sample
+    • [ ] DataFrame.fold
+    • [ ] DataFrame.row
+    • [ ] DataFrame.rows
+    • [ ] DataFrame.rows_by_key
+    • [ ] DataFrame.iter_rows
+    • [ ] DataFrame.iter_columns
+    • [ ] DataFrame.iter_slices
+    • [ ] DataFrame.shrink_to_fit
+    • [ ] DataFrame.gather_every
+    • [ ] DataFrame.hash_rows
+    • [ ] DataFrame.interpolate
+    • [ ] DataFrame.is_empty
+    • [ ] DataFrame.to_struct
+    • [ ] DataFrame.unnest
+    • [ ] DataFrame.corr
+    • [ ] DataFrame.merge_sorted
+    • [ ] DataFrame.set_sorted
+    • [ ] DataFrame.update
+    • [ ] DataFrame.count
+    • [ ] DataFrame.show
+    • [ ] DataFrame.match_to_schema
+    • [ ] DataFrame.__getattr__
+• [ ] DataTypeExpr
+    • [ ] DataTypeExpr.__eq__
+    • [ ] DataTypeExpr.__ne__
+    • [ ] DataTypeExpr.inner_dtype
+    • [ ] DataTypeExpr.display
+    • [ ] DataTypeExpr.matches
+    • [ ] DataTypeExpr.wrap_in_list
+    • [ ] DataTypeExpr.wrap_in_array
+    • [ ] DataTypeExpr.to_unsigned_integer
+    • [ ] DataTypeExpr.to_signed_integer
+    • [ ] DataTypeExpr.default_value
+    • [ ] DataTypeExpr.collect_dtype
+• [ ] Array
+    • [ ] Array.__eq__
+    • [ ] Array.__hash__
+    • [ ] Array.__repr__
+    • [ ] Array.__getattr__
+• [ ] BaseExtension
+    • [ ] BaseExtension.ext_from_params
+    • [ ] BaseExtension.ext_name
+    • [ ] BaseExtension.ext_storage
+    • [ ] BaseExtension.ext_metadata
+    • [ ] BaseExtension.__repr__
+    • [ ] BaseExtension.__hash__
+    • [ ] BaseExtension.__eq__
+    • [ ] BaseExtension.__getstate__
+    • [ ] BaseExtension.__setstate__
+• [ ] Binary
+• [ ] Boolean
+• [ ] Categorical
+    • [ ] Categorical.__repr__
+    • [ ] Categorical.__eq__
+    • [ ] Categorical.__hash__
+• [ ] Categories
+    • [ ] Categories.random
+    • [ ] Categories.name
+    • [ ] Categories.namespace
+    • [ ] Categories.physical
+    • [ ] Categories.is_global
+    • [ ] Categories.__getitem__
+    • [ ] Categories.__contains__
+    • [ ] Categories.__iter__
+    • [ ] Categories.to_series
+    • [ ] Categories.to_dict
+    • [ ] Categories.__repr__
+    • [ ] Categories.__hash__
+    • [ ] Categories.__eq__
+    • [ ] Categories.__getstate__
+    • [ ] Categories.__setstate__
+• [ ] DataType
+    • [ ] DataType.__eq__
+    • [ ] DataType.__hash__
+    • [ ] DataType.__repr__
+    • [ ] DataType.base_type
+    • [ ] DataType.is_
+    • [ ] DataType.is_numeric
+    • [ ] DataType.is_decimal
+    • [ ] DataType.is_integer
+    • [ ] DataType.is_object
+    • [ ] DataType.is_signed_integer
+    • [ ] DataType.is_unsigned_integer
+    • [ ] DataType.is_float
+    • [ ] DataType.is_temporal
+    • [ ] DataType.is_nested
+    • [ ] DataType.is_extension
+    • [ ] DataType.from_python
+    • [ ] DataType.to_python
+    • [ ] DataType.to_dtype_expr
+• [ ] Date
+• [ ] Datetime
+    • [ ] Datetime.__eq__
+    • [ ] Datetime.__hash__
+    • [ ] Datetime.__repr__
+• [ ] Decimal
+    • [ ] Decimal.__repr__
+    • [ ] Decimal.__eq__
+    • [ ] Decimal.__hash__
+• [ ] Duration
+    • [ ] Duration.__eq__
+    • [ ] Duration.__hash__
+    • [ ] Duration.__repr__
+• [ ] Enum
+    • [ ] Enum.__eq__
+    • [ ] Enum.__hash__
+    • [ ] Enum.__repr__
+    • [ ] Enum.__getattr__
+• [ ] Extension
+• [ ] Field
+    • [ ] Field.__eq__
+    • [ ] Field.__hash__
+    • [ ] Field.__repr__
+• [ ] Float16
+• [ ] Float32
+• [ ] Float64
+• [ ] Int8
+• [ ] Int16
+• [ ] Int32
+• [ ] Int64
+• [ ] Int128
+• [ ] List
+    • [ ] List.__eq__
+    • [ ] List.__hash__
+    • [ ] List.__repr__
+• [ ] Map
+    • [ ] Map.__eq__
+    • [ ] Map.__hash__
+    • [ ] Map.__repr__
+• [ ] Null
+• [ ] Object
+• [ ] String
+• [ ] Struct
+    • [ ] Struct.__eq__
+    • [ ] Struct.__hash__
+    • [ ] Struct.__iter__
+    • [ ] Struct.__reversed__
+    • [ ] Struct.__repr__
+    • [ ] Struct.to_schema
+• [ ] Time
+    • [ ] Time.max
+    • [ ] Time.min
+• [ ] UInt8
+• [ ] UInt16
+• [ ] UInt32
+• [ ] UInt64
+• [ ] UInt128
+• [ ] Unknown
+• [ ] Expr
+    • [ ] Expr.__repr__
+    • [ ] Expr.__str__
+    • [ ] Expr.__hash__
+    • [ ] Expr.__bool__
+    • [ ] Expr.__abs__
+    • [ ] Expr.__add__
+    • [ ] Expr.__radd__
+    • [ ] Expr.__and__
+    • [ ] Expr.__rand__
+    • [ ] Expr.__eq__
+    • [ ] Expr.__floordiv__
+    • [ ] Expr.__rfloordiv__
+    • [ ] Expr.__ge__
+    • [ ] Expr.__gt__
+    • [ ] Expr.__invert__
+    • [ ] Expr.__le__
+    • [ ] Expr.__lt__
+    • [ ] Expr.__mod__
+    • [ ] Expr.__rmod__
+    • [ ] Expr.__mul__
+    • [ ] Expr.__rmul__
+    • [ ] Expr.__ne__
+    • [ ] Expr.__neg__
+    • [ ] Expr.__or__
+    • [ ] Expr.__ror__
+    • [ ] Expr.__pos__
+    • [ ] Expr.__pow__
+    • [ ] Expr.__rpow__
+    • [ ] Expr.__sub__
+    • [ ] Expr.__rsub__
+    • [ ] Expr.__truediv__
+    • [ ] Expr.__rtruediv__
+    • [ ] Expr.__xor__
+    • [ ] Expr.__rxor__
+    • [ ] Expr.__getstate__
+    • [ ] Expr.__setstate__
+    • [ ] Expr.__array_ufunc__
+    • [ ] Expr.deserialize
+    • [ ] Expr.to_physical
+    • [ ] Expr.any
+    • [ ] Expr.all
+    • [ ] Expr.is_empty
+    • [ ] Expr.arg_true
+    • [ ] Expr.sqrt
+    • [ ] Expr.cbrt
+    • [ ] Expr.log10
+    • [ ] Expr.exp
+    • [ ] Expr.erf
+    • [ ] Expr.erfc
+    • [ ] Expr.alias
+    • [ ] Expr.exclude
+    • [ ] Expr.pipe
+    • [ ] Expr.pipe_with_dtype
+    • [ ] Expr.not_
+    • [ ] Expr.is_null
+    • [ ] Expr.is_not_null
+    • [ ] Expr.is_finite
+    • [ ] Expr.is_infinite
+    • [ ] Expr.is_nan
+    • [ ] Expr.is_not_nan
+    • [ ] Expr.count
+    • [ ] Expr.len
+    • [ ] Expr.slice
+    • [ ] Expr.append
+    • [ ] Expr.drop_nulls
+    • [ ] Expr.drop_nans
+    • [ ] Expr.cum_sum
+    • [ ] Expr.cum_prod
+    • [ ] Expr.cum_min
+    • [ ] Expr.cum_max
+    • [ ] Expr.cum_count
+    • [ ] Expr.floor
+    • [ ] Expr.ceil
+    • [ ] Expr.round
+    • [ ] Expr.round_sig_figs
+    • [ ] Expr.truncate
+    • [ ] Expr.dot
+    • [ ] Expr.mode
+    • [ ] Expr.cast
+    • [ ] Expr.sort
+    • [ ] Expr.top_k
+    • [ ] Expr.top_k_by
+    • [ ] Expr.bottom_k
+    • [ ] Expr.bottom_k_by
+    • [ ] Expr.arg_sort
+    • [ ] Expr.arg_max
+    • [ ] Expr.arg_min
+    • [ ] Expr.index_of
+    • [ ] Expr.search_sorted
+    • [ ] Expr.sort_by
+    • [ ] Expr.gather
+    • [ ] Expr.get
+    • [ ] Expr.shift
+    • [ ] Expr.fill_null
+    • [ ] Expr.fill_nan
+    • [ ] Expr.forward_fill
+    • [ ] Expr.backward_fill
+    • [ ] Expr.reverse
+    • [ ] Expr.std
+    • [ ] Expr.var
+    • [ ] Expr.max
+    • [ ] Expr.max_by
+    • [ ] Expr.min
+    • [ ] Expr.min_by
+    • [ ] Expr.nan_max
+    • [ ] Expr.nan_min
+    • [ ] Expr.sum
+    • [ ] Expr.mean
+    • [ ] Expr.median
+    • [ ] Expr.product
+    • [ ] Expr.n_unique
+    • [ ] Expr.approx_n_unique
+    • [ ] Expr.approx_quantile
+    • [ ] Expr.null_count
+    • [ ] Expr.has_nulls
+    • [ ] Expr.arg_unique
+    • [ ] Expr.unique
+    • [ ] Expr.first
+    • [ ] Expr.last
+    • [ ] Expr.item
+    • [ ] Expr.over
+    • [ ] Expr.rolling
+    • [ ] Expr.is_unique
+    • [ ] Expr.is_first_distinct
+    • [ ] Expr.is_last_distinct
+    • [ ] Expr.is_duplicated
+    • [ ] Expr.peak_max
+    • [ ] Expr.peak_min
+    • [ ] Expr.quantile
+    • [ ] Expr.cut
+    • [ ] Expr.qcut
+    • [ ] Expr.bin_intervals
+    • [ ] Expr.bin_quantiles
+    • [ ] Expr.bin_ranks
+    • [ ] Expr.rle
+    • [ ] Expr.rle_id
+    • [ ] Expr.filter
+    • [ ] Expr.map_batches
+    • [ ] Expr.map_elements
+    • [ ] Expr.explode
+    • [ ] Expr.implode
+    • [ ] Expr.gather_every
+    • [ ] Expr.head
+    • [ ] Expr.tail
+    • [ ] Expr.limit
+    • [ ] Expr.and_
+    • [ ] Expr.or_
+    • [ ] Expr.eq
+    • [ ] Expr.eq_missing
+    • [ ] Expr.ge
+    • [ ] Expr.gt
+    • [ ] Expr.le
+    • [ ] Expr.lt
+    • [ ] Expr.ne
+    • [ ] Expr.ne_missing
+    • [ ] Expr.add
+    • [ ] Expr.floordiv
+    • [ ] Expr.mod
+    • [ ] Expr.mul
+    • [ ] Expr.sub
+    • [ ] Expr.neg
+    • [ ] Expr.truediv
+    • [ ] Expr.pow
+    • [ ] Expr.xor
+    • [ ] Expr.is_in
+    • [ ] Expr.repeat_by
+    • [ ] Expr.is_between
+    • [ ] Expr.is_close
+    • [ ] Expr.is_sorted
+    • [ ] Expr.hash
+    • [ ] Expr.reinterpret
+    • [ ] Expr.inspect
+    • [ ] Expr.interpolate
+    • [ ] Expr.interpolate_by
+    • [ ] Expr.rolling_min_by
+    • [ ] Expr.rolling_max_by
+    • [ ] Expr.rolling_mean_by
+    • [ ] Expr.rolling_sum_by
+    • [ ] Expr.rolling_std_by
+    • [ ] Expr.rolling_var_by
+    • [ ] Expr.rolling_median_by
+    • [ ] Expr.rolling_quantile_by
+    • [ ] Expr.rolling_rank_by
+    • [ ] Expr.rolling_min
+    • [ ] Expr.rolling_max
+    • [ ] Expr.rolling_mean
+    • [ ] Expr.rolling_sum
+    • [ ] Expr.rolling_std
+    • [ ] Expr.rolling_var
+    • [ ] Expr.rolling_median
+    • [ ] Expr.rolling_quantile
+    • [ ] Expr.rolling_rank
+    • [ ] Expr.rolling_skew
+    • [ ] Expr.rolling_kurtosis
+    • [ ] Expr.rolling_map
+    • [ ] Expr.abs
+    • [ ] Expr.rank
+    • [ ] Expr.diff
+    • [ ] Expr.pct_change
+    • [ ] Expr.skew
+    • [ ] Expr.kurtosis
+    • [ ] Expr.clip
+    • [ ] Expr.lower_bound
+    • [ ] Expr.upper_bound
+    • [ ] Expr.sign
+    • [ ] Expr.sin
+    • [ ] Expr.cos
+    • [ ] Expr.tan
+    • [ ] Expr.cot
+    • [ ] Expr.arcsin
+    • [ ] Expr.arccos
+    • [ ] Expr.arctan
+    • [ ] Expr.sinh
+    • [ ] Expr.cosh
+    • [ ] Expr.tanh
+    • [ ] Expr.arcsinh
+    • [ ] Expr.arccosh
+    • [ ] Expr.arctanh
+    • [ ] Expr.degrees
+    • [ ] Expr.radians
+    • [ ] Expr.reshape
+    • [ ] Expr.shuffle
+    • [ ] Expr.sample
+    • [ ] Expr.ewm_mean
+    • [ ] Expr.ewm_sum
+    • [ ] Expr.ewm_mean_by
+    • [ ] Expr.ewm_sum_by
+    • [ ] Expr.ewm_std
+    • [ ] Expr.ewm_var
+    • [ ] Expr.extend_constant
+    • [ ] Expr.value_counts
+    • [ ] Expr.unique_counts
+    • [ ] Expr.log
+    • [ ] Expr.log1p
+    • [ ] Expr.entropy
+    • [ ] Expr.cumulative_eval
+    • [ ] Expr.set_sorted
+    • [ ] Expr.hist
+    • [ ] Expr.replace
+    • [ ] Expr.replace_strict
+    • [ ] Expr.bitwise_count_ones
+    • [ ] Expr.bitwise_count_zeros
+    • [ ] Expr.bitwise_leading_ones
+    • [ ] Expr.bitwise_leading_zeros
+    • [ ] Expr.bitwise_trailing_ones
+    • [ ] Expr.bitwise_trailing_zeros
+    • [ ] Expr.bitwise_and
+    • [ ] Expr.bitwise_or
+    • [ ] Expr.bitwise_xor
+    • [ ] Expr.__getattr__
+• [ ] col.Col
+• [ ] CompatLevel
+    • [ ] CompatLevel.newest
+    • [ ] CompatLevel.oldest
+    • [ ] CompatLevel.__repr__
+• [ ] ParquetDecryptionProperties
+• [ ] PartitionBy
+• [ ] ScanCastOptions
+• [ ] CredentialProviderAWS
+    • [ ] CredentialProviderAWS.retrieve_credentials_impl
+• [ ] CredentialProviderAzure
+    • [ ] CredentialProviderAzure.retrieve_credentials_impl
+• [ ] CredentialProviderGCP
+    • [ ] CredentialProviderGCP.retrieve_credentials_impl
+• [ ] GPUEngine
+• [ ] InMemoryEngine
+• [ ] LazyFrame
+    • [ ] LazyFrame.from_lazyframe_resolver
+    • [ ] LazyFrame.__getstate__
+    • [ ] LazyFrame.__setstate__
+    • [ ] LazyFrame.deserialize
+    • [ ] LazyFrame.__bool__
+    • [ ] LazyFrame.__eq__
+    • [ ] LazyFrame.__ne__
+    • [ ] LazyFrame.__gt__
+    • [ ] LazyFrame.__lt__
+    • [ ] LazyFrame.__ge__
+    • [ ] LazyFrame.__le__
+    • [ ] LazyFrame.__contains__
+    • [ ] LazyFrame.__copy__
+    • [ ] LazyFrame.__deepcopy__
+    • [ ] LazyFrame.__getitem__
+    • [ ] LazyFrame.__str__
+    • [ ] LazyFrame.__repr__
+    • [ ] LazyFrame.serialize
+    • [ ] LazyFrame.pipe
+    • [ ] LazyFrame.pipe_with_schema
+    • [ ] LazyFrame.describe
+    • [ ] LazyFrame.explain
+    • [ ] LazyFrame.show_graph
+    • [ ] LazyFrame.inspect
+    • [ ] LazyFrame.sort
+    • [ ] LazyFrame.sql
+    • [ ] LazyFrame.top_k
+    • [ ] LazyFrame.bottom_k
+    • [ ] LazyFrame.execute
+    • [ ] LazyFrame.collect
+    • [ ] LazyFrame.collect_async
+    • [ ] LazyFrame.collect_schema
+    • [ ] LazyFrame.sink_parquet
+    • [ ] LazyFrame.sink_delta
+    • [ ] LazyFrame.sink_iceberg
+    • [ ] LazyFrame.sink_ipc
+    • [ ] LazyFrame.sink_csv
+    • [ ] LazyFrame.sink_ndjson
+    • [ ] LazyFrame.sink_batches
+    • [ ] LazyFrame.collect_batches
+    • [ ] LazyFrame.lazy
+    • [ ] LazyFrame.cache
+    • [ ] LazyFrame.cast
+    • [ ] LazyFrame.clear
+    • [ ] LazyFrame.clone
+    • [ ] LazyFrame.filter
+    • [ ] LazyFrame.remove
+    • [ ] LazyFrame.select
+    • [ ] LazyFrame.select_seq
+    • [ ] LazyFrame.group_by
+    • [ ] LazyFrame.rolling
+    • [ ] LazyFrame.group_by_dynamic
+    • [ ] LazyFrame.join_asof
+    • [ ] LazyFrame.join
+    • [ ] LazyFrame.join_where
+    • [ ] LazyFrame.gather
+    • [ ] LazyFrame.with_columns
+    • [ ] LazyFrame.with_columns_seq
+    • [ ] LazyFrame.drop
+    • [ ] LazyFrame.rename
+    • [ ] LazyFrame.reverse
+    • [ ] LazyFrame.shift
+    • [ ] LazyFrame.slice
+    • [ ] LazyFrame.limit
+    • [ ] LazyFrame.head
+    • [ ] LazyFrame.tail
+    • [ ] LazyFrame.last
+    • [ ] LazyFrame.first
+    • [ ] LazyFrame.with_row_index
+    • [ ] LazyFrame.gather_every
+    • [ ] LazyFrame.fill_null
+    • [ ] LazyFrame.fill_nan
+    • [ ] LazyFrame.std
+    • [ ] LazyFrame.var
+    • [ ] LazyFrame.max
+    • [ ] LazyFrame.min
+    • [ ] LazyFrame.sum
+    • [ ] LazyFrame.mean
+    • [ ] LazyFrame.median
+    • [ ] LazyFrame.null_count
+    • [ ] LazyFrame.quantile
+    • [ ] LazyFrame.explode
+    • [ ] LazyFrame.unique
+    • [ ] LazyFrame.drop_nans
+    • [ ] LazyFrame.drop_nulls
+    • [ ] LazyFrame.pivot
+    • [ ] LazyFrame.unpivot
+    • [ ] LazyFrame.map_batches
+    • [ ] LazyFrame.interpolate
+    • [ ] LazyFrame.unnest
+    • [ ] LazyFrame.merge_sorted
+    • [ ] LazyFrame.set_sorted
+    • [ ] LazyFrame.update
+    • [ ] LazyFrame.count
+    • [ ] LazyFrame.remote
+    • [ ] LazyFrame.match_to_schema
+    • [ ] LazyFrame.show
+    • [ ] LazyFrame.__getattr__
+• [ ] QueryOptFlags
+    • [ ] QueryOptFlags.none
+    • [ ] QueryOptFlags.update
+    • [ ] QueryOptFlags.__copy__
+    • [ ] QueryOptFlags.__deepcopy__
+    • [ ] QueryOptFlags.no_optimizations
+    • [ ] QueryOptFlags.__str__
+• [ ] RemoteEngine
+    • [ ] RemoteEngine.execute
+    • [ ] RemoteEngine.collect
+    • [ ] RemoteEngine.collect_batches
+    • [ ] RemoteEngine.sink_parquet
+    • [ ] RemoteEngine.sink_ipc
+    • [ ] RemoteEngine.sink_csv
+• [ ] StreamingEngine
+• [ ] Schema
+    • [ ] Schema.__eq__
+    • [ ] Schema.__ne__
+    • [ ] Schema.__setitem__
+    • [ ] Schema.__arrow_c_schema__
+    • [ ] Schema.names
+    • [ ] Schema.dtypes
+    • [ ] Schema.to_arrow
+    • [ ] Schema.to_frame
+    • [ ] Schema.len
+    • [ ] Schema.to_python
+    • [ ] Schema.contains_dtype
+• [ ] Series
+    • [ ] Series.__bool__
+    • [ ] Series.__getstate__
+    • [ ] Series.__setstate__
+    • [ ] Series.__str__
+    • [ ] Series.__repr__
+    • [ ] Series.__len__
+    • [ ] Series.__and__
+    • [ ] Series.__rand__
+    • [ ] Series.__or__
+    • [ ] Series.__ror__
+    • [ ] Series.__xor__
+    • [ ] Series.__rxor__
+    • [ ] Series.__eq__
+    • [ ] Series.__ne__
+    • [ ] Series.__gt__
+    • [ ] Series.__lt__
+    • [ ] Series.__ge__
+    • [ ] Series.__le__
+    • [ ] Series.le
+    • [ ] Series.lt
+    • [ ] Series.eq
+    • [ ] Series.eq_missing
+    • [ ] Series.ne
+    • [ ] Series.ne_missing
+    • [ ] Series.ge
+    • [ ] Series.gt
+    • [ ] Series.__add__
+    • [ ] Series.__sub__
+    • [ ] Series.__truediv__
+    • [ ] Series.__floordiv__
+    • [ ] Series.__invert__
+    • [ ] Series.__mul__
+    • [ ] Series.__mod__
+    • [ ] Series.__rmod__
+    • [ ] Series.__radd__
+    • [ ] Series.__rsub__
+    • [ ] Series.__rtruediv__
+    • [ ] Series.__rfloordiv__
+    • [ ] Series.__rmul__
+    • [ ] Series.__pow__
+    • [ ] Series.__rpow__
+    • [ ] Series.__matmul__
+    • [ ] Series.__rmatmul__
+    • [ ] Series.__neg__
+    • [ ] Series.__pos__
+    • [ ] Series.__abs__
+    • [ ] Series.__copy__
+    • [ ] Series.__deepcopy__
+    • [ ] Series.__contains__
+    • [ ] Series.__iter__
+    • [ ] Series.__getitem__
+    • [ ] Series.__setitem__
+    • [ ] Series.__array__
+    • [ ] Series.__array_ufunc__
+    • [ ] Series.__arrow_c_stream__
+    • [ ] Series.item
+    • [ ] Series.estimated_size
+    • [ ] Series.sqrt
+    • [ ] Series.cbrt
+    • [ ] Series.any
+    • [ ] Series.all
+    • [ ] Series.log
+    • [ ] Series.log1p
+    • [ ] Series.log10
+    • [ ] Series.exp
+    • [ ] Series.erf
+    • [ ] Series.erfc
+    • [ ] Series.drop_nulls
+    • [ ] Series.drop_nans
+    • [ ] Series.to_frame
+    • [ ] Series.describe
+    • [ ] Series.sum
+    • [ ] Series.mean
+    • [ ] Series.product
+    • [ ] Series.pow
+    • [ ] Series.min
+    • [ ] Series.min_by
+    • [ ] Series.max
+    • [ ] Series.max_by
+    • [ ] Series.nan_max
+    • [ ] Series.nan_min
+    • [ ] Series.std
+    • [ ] Series.var
+    • [ ] Series.median
+    • [ ] Series.quantile
+    • [ ] Series.to_dummies
+    • [ ] Series.cut
+    • [ ] Series.qcut
+    • [ ] Series.bin_intervals
+    • [ ] Series.bin_quantiles
+    • [ ] Series.bin_ranks
+    • [ ] Series.rle
+    • [ ] Series.rle_id
+    • [ ] Series.hist
+    • [ ] Series.value_counts
+    • [ ] Series.unique_counts
+    • [ ] Series.entropy
+    • [ ] Series.cumulative_eval
+    • [ ] Series.alias
+    • [ ] Series.rename
+    • [ ] Series.chunk_lengths
+    • [ ] Series.n_chunks
+    • [ ] Series.cum_max
+    • [ ] Series.cum_min
+    • [ ] Series.cum_prod
+    • [ ] Series.cum_sum
+    • [ ] Series.cum_count
+    • [ ] Series.slice
+    • [ ] Series.append
+    • [ ] Series.extend
+    • [ ] Series.filter
+    • [ ] Series.head
+    • [ ] Series.tail
+    • [ ] Series.limit
+    • [ ] Series.gather_every
+    • [ ] Series.sql
+    • [ ] Series.sort
+    • [ ] Series.top_k
+    • [ ] Series.top_k_by
+    • [ ] Series.bottom_k
+    • [ ] Series.bottom_k_by
+    • [ ] Series.arg_sort
+    • [ ] Series.arg_unique
+    • [ ] Series.arg_min
+    • [ ] Series.arg_max
+    • [ ] Series.search_sorted
+    • [ ] Series.unique
+    • [ ] Series.gather
+    • [ ] Series.null_count
+    • [ ] Series.has_nulls
+    • [ ] Series.is_empty
+    • [ ] Series.is_sorted
+    • [ ] Series.not_
+    • [ ] Series.is_null
+    • [ ] Series.is_not_null
+    • [ ] Series.is_finite
+    • [ ] Series.is_infinite
+    • [ ] Series.is_nan
+    • [ ] Series.is_not_nan
+    • [ ] Series.is_in
+    • [ ] Series.arg_true
+    • [ ] Series.is_unique
+    • [ ] Series.is_first_distinct
+    • [ ] Series.is_last_distinct
+    • [ ] Series.is_duplicated
+    • [ ] Series.explode
+    • [ ] Series.equals
+    • [ ] Series.cast
+    • [ ] Series.to_physical
+    • [ ] Series.to_list
+    • [ ] Series.rechunk
+    • [ ] Series.reverse
+    • [ ] Series.is_between
+    • [ ] Series.is_close
+    • [ ] Series.to_numpy
+    • [ ] Series.to_jax
+    • [ ] Series.to_torch
+    • [ ] Series.to_arrow
+    • [ ] Series.to_pandas
+    • [ ] Series.to_init_repr
+    • [ ] Series.count
+    • [ ] Series.len
+    • [ ] Series.set
+    • [ ] Series.scatter
+    • [ ] Series.index_of
+    • [ ] Series.clear
+    • [ ] Series.clone
+    • [ ] Series.fill_nan
+    • [ ] Series.fill_null
+    • [ ] Series.backward_fill
+    • [ ] Series.forward_fill
+    • [ ] Series.floor
+    • [ ] Series.ceil
+    • [ ] Series.truncate
+    • [ ] Series.round
+    • [ ] Series.round_sig_figs
+    • [ ] Series.dot
+    • [ ] Series.mode
+    • [ ] Series.sign
+    • [ ] Series.sin
+    • [ ] Series.cos
+    • [ ] Series.tan
+    • [ ] Series.cot
+    • [ ] Series.arcsin
+    • [ ] Series.arccos
+    • [ ] Series.arctan
+    • [ ] Series.arcsinh
+    • [ ] Series.arccosh
+    • [ ] Series.arctanh
+    • [ ] Series.sinh
+    • [ ] Series.cosh
+    • [ ] Series.tanh
+    • [ ] Series.map_elements
+    • [ ] Series.shift
+    • [ ] Series.zip_with
+    • [ ] Series.rolling_min_by
+    • [ ] Series.rolling_min
+    • [ ] Series.rolling_max_by
+    • [ ] Series.rolling_max
+    • [ ] Series.rolling_mean_by
+    • [ ] Series.rolling_mean
+    • [ ] Series.rolling_sum_by
+    • [ ] Series.rolling_sum
+    • [ ] Series.rolling_std_by
+    • [ ] Series.rolling_std
+    • [ ] Series.rolling_var_by
+    • [ ] Series.rolling_var
+    • [ ] Series.rolling_map
+    • [ ] Series.rolling_median_by
+    • [ ] Series.rolling_median
+    • [ ] Series.rolling_quantile_by
+    • [ ] Series.rolling_quantile
+    • [ ] Series.rolling_rank_by
+    • [ ] Series.rolling_rank
+    • [ ] Series.rolling_skew
+    • [ ] Series.rolling_kurtosis
+    • [ ] Series.sample
+    • [ ] Series.peak_max
+    • [ ] Series.peak_min
+    • [ ] Series.n_unique
+    • [ ] Series.shrink_to_fit
+    • [ ] Series.hash
+    • [ ] Series.reinterpret
+    • [ ] Series.interpolate
+    • [ ] Series.interpolate_by
+    • [ ] Series.abs
+    • [ ] Series.rank
+    • [ ] Series.diff
+    • [ ] Series.pct_change
+    • [ ] Series.skew
+    • [ ] Series.kurtosis
+    • [ ] Series.clip
+    • [ ] Series.lower_bound
+    • [ ] Series.upper_bound
+    • [ ] Series.replace
+    • [ ] Series.replace_strict
+    • [ ] Series.degrees
+    • [ ] Series.radians
+    • [ ] Series.reshape
+    • [ ] Series.shuffle
+    • [ ] Series.ewm_mean
+    • [ ] Series.ewm_sum
+    • [ ] Series.ewm_mean_by
+    • [ ] Series.ewm_sum_by
+    • [ ] Series.ewm_std
+    • [ ] Series.ewm_var
+    • [ ] Series.extend_constant
+    • [ ] Series.set_sorted
+    • [ ] Series.new_from_index
+    • [ ] Series.shrink_dtype
+    • [ ] Series.get_chunks
+    • [ ] Series.implode
+    • [ ] Series.bitwise_count_ones
+    • [ ] Series.bitwise_count_zeros
+    • [ ] Series.bitwise_leading_ones
+    • [ ] Series.bitwise_leading_zeros
+    • [ ] Series.bitwise_trailing_ones
+    • [ ] Series.bitwise_trailing_zeros
+    • [ ] Series.bitwise_and
+    • [ ] Series.bitwise_or
+    • [ ] Series.bitwise_xor
+    • [ ] Series.first
+    • [ ] Series.last
+    • [ ] Series.approx_n_unique
+    • [ ] Series.approx_quantile
+    • [ ] Series.repeat_by
+    • [ ] Series.__getattr__
+• [ ] SQLContext
+    • [ ] SQLContext.execute_global
+    • [ ] SQLContext.__enter__
+    • [ ] SQLContext.__exit__
+    • [ ] SQLContext.__repr__
+    • [ ] SQLContext.execute
+    • [ ] SQLContext.register
+    • [ ] SQLContext.register_globals
+    • [ ] SQLContext.register_many
+    • [ ] SQLContext.unregister
+    • [ ] SQLContext.tables
+• [ ] StringCache
+    • [ ] StringCache.__enter__
+    • [ ] StringCache.__exit__
+• [ ] selectors.PyExpr
+    • [ ] selectors.PyExpr.to_str
+    • [ ] selectors.PyExpr.eq
+    • [ ] selectors.PyExpr.eq_missing
+    • [ ] selectors.PyExpr.neq
+    • [ ] selectors.PyExpr.neq_missing
+    • [ ] selectors.PyExpr.gt
+    • [ ] selectors.PyExpr.gt_eq
+    • [ ] selectors.PyExpr.lt_eq
+    • [ ] selectors.PyExpr.lt
+    • [ ] selectors.PyExpr.alias
+    • [ ] selectors.PyExpr.not_
+    • [ ] selectors.PyExpr.is_null
+    • [ ] selectors.PyExpr.is_not_null
+    • [ ] selectors.PyExpr.is_infinite
+    • [ ] selectors.PyExpr.is_finite
+    • [ ] selectors.PyExpr.is_nan
+    • [ ] selectors.PyExpr.is_not_nan
+    • [ ] selectors.PyExpr.min
+    • [ ] selectors.PyExpr.min_by
+    • [ ] selectors.PyExpr.max
+    • [ ] selectors.PyExpr.max_by
+    • [ ] selectors.PyExpr.nan_max
+    • [ ] selectors.PyExpr.nan_min
+    • [ ] selectors.PyExpr.mean
+    • [ ] selectors.PyExpr.median
+    • [ ] selectors.PyExpr.sum
+    • [ ] selectors.PyExpr.n_unique
+    • [ ] selectors.PyExpr.arg_unique
+    • [ ] selectors.PyExpr.unique
+    • [ ] selectors.PyExpr.unique_stable
+    • [ ] selectors.PyExpr.first
+    • [ ] selectors.PyExpr.last
+    • [ ] selectors.PyExpr.item
+    • [ ] selectors.PyExpr.implode
+    • [ ] selectors.PyExpr.quantile
+    • [ ] selectors.PyExpr.cut
+    • [ ] selectors.PyExpr.qcut
+    • [ ] selectors.PyExpr.qcut_uniform
+    • [ ] selectors.PyExpr.bin_intervals
+    • [ ] selectors.PyExpr.bin_intervals_uniform
+    • [ ] selectors.PyExpr.bin_quantiles
+    • [ ] selectors.PyExpr.bin_quantiles_uniform
+    • [ ] selectors.PyExpr.bin_ranks
+    • [ ] selectors.PyExpr.bin_ranks_uniform
+    • [ ] selectors.PyExpr.rle
+    • [ ] selectors.PyExpr.rle_id
+    • [ ] selectors.PyExpr.count
+    • [ ] selectors.PyExpr.len
+    • [ ] selectors.PyExpr.value_counts
+    • [ ] selectors.PyExpr.unique_counts
+    • [ ] selectors.PyExpr.null_count
+    • [ ] selectors.PyExpr.cast
+    • [ ] selectors.PyExpr.sort_with
+    • [ ] selectors.PyExpr.arg_sort
+    • [ ] selectors.PyExpr.top_k
+    • [ ] selectors.PyExpr.top_k_by
+    • [ ] selectors.PyExpr.bottom_k
+    • [ ] selectors.PyExpr.bottom_k_by
+    • [ ] selectors.PyExpr.peak_min
+    • [ ] selectors.PyExpr.peak_max
+    • [ ] selectors.PyExpr.arg_max
+    • [ ] selectors.PyExpr.arg_min
+    • [ ] selectors.PyExpr.index_of
+    • [ ] selectors.PyExpr.search_sorted
+    • [ ] selectors.PyExpr.gather
+    • [ ] selectors.PyExpr.get
+    • [ ] selectors.PyExpr.sort_by
+    • [ ] selectors.PyExpr.shift
+    • [ ] selectors.PyExpr.fill_null
+    • [ ] selectors.PyExpr.fill_null_with_strategy
+    • [ ] selectors.PyExpr.fill_nan
+    • [ ] selectors.PyExpr.drop_nulls
+    • [ ] selectors.PyExpr.drop_nans
+    • [ ] selectors.PyExpr.filter
+    • [ ] selectors.PyExpr.reverse
+    • [ ] selectors.PyExpr.std
+    • [ ] selectors.PyExpr.var
+    • [ ] selectors.PyExpr.is_unique
+    • [ ] selectors.PyExpr.is_between
+    • [ ] selectors.PyExpr.is_close
+    • [ ] selectors.PyExpr.is_sorted
+    • [ ] selectors.PyExpr.approx_n_unique
+    • [ ] selectors.PyExpr.approx_quantile
+    • [ ] selectors.PyExpr.is_first_distinct
+    • [ ] selectors.PyExpr.is_last_distinct
+    • [ ] selectors.PyExpr.explode
+    • [ ] selectors.PyExpr.gather_every
+    • [ ] selectors.PyExpr.slice
+    • [ ] selectors.PyExpr.append
+    • [ ] selectors.PyExpr.rechunk
+    • [ ] selectors.PyExpr.round
+    • [ ] selectors.PyExpr.round_sig_figs
+    • [ ] selectors.PyExpr.truncate
+    • [ ] selectors.PyExpr.floor
+    • [ ] selectors.PyExpr.ceil
+    • [ ] selectors.PyExpr.clip
+    • [ ] selectors.PyExpr.abs
+    • [ ] selectors.PyExpr.sin
+    • [ ] selectors.PyExpr.cos
+    • [ ] selectors.PyExpr.tan
+    • [ ] selectors.PyExpr.cot
+    • [ ] selectors.PyExpr.arcsin
+    • [ ] selectors.PyExpr.arccos
+    • [ ] selectors.PyExpr.arctan
+    • [ ] selectors.PyExpr.arctan2
+    • [ ] selectors.PyExpr.sinh
+    • [ ] selectors.PyExpr.cosh
+    • [ ] selectors.PyExpr.tanh
+    • [ ] selectors.PyExpr.arcsinh
+    • [ ] selectors.PyExpr.arccosh
+    • [ ] selectors.PyExpr.arctanh
+    • [ ] selectors.PyExpr.degrees
+    • [ ] selectors.PyExpr.radians
+    • [ ] selectors.PyExpr.sign
+    • [ ] selectors.PyExpr.is_duplicated
+    • [ ] selectors.PyExpr.over
+    • [ ] selectors.PyExpr.rolling
+    • [ ] selectors.PyExpr.and_
+    • [ ] selectors.PyExpr.or_
+    • [ ] selectors.PyExpr.xor_
+    • [ ] selectors.PyExpr.is_in
+    • [ ] selectors.PyExpr.repeat_by
+    • [ ] selectors.PyExpr.pow
+    • [ ] selectors.PyExpr.sqrt
+    • [ ] selectors.PyExpr.cbrt
+    • [ ] selectors.PyExpr.cum_sum
+    • [ ] selectors.PyExpr.cum_max
+    • [ ] selectors.PyExpr.cum_min
+    • [ ] selectors.PyExpr.cum_prod
+    • [ ] selectors.PyExpr.cum_count
+    • [ ] selectors.PyExpr.cumulative_eval
+    • [ ] selectors.PyExpr.product
+    • [ ] selectors.PyExpr.shrink_dtype
+    • [ ] selectors.PyExpr.dot
+    • [ ] selectors.PyExpr.reinterpret
+    • [ ] selectors.PyExpr.mode
+    • [ ] selectors.PyExpr.interpolate
+    • [ ] selectors.PyExpr.interpolate_by
+    • [ ] selectors.PyExpr.lower_bound
+    • [ ] selectors.PyExpr.upper_bound
+    • [ ] selectors.PyExpr.rank
+    • [ ] selectors.PyExpr.diff
+    • [ ] selectors.PyExpr.pct_change
+    • [ ] selectors.PyExpr.skew
+    • [ ] selectors.PyExpr.kurtosis
+    • [ ] selectors.PyExpr.reshape
+    • [ ] selectors.PyExpr.to_physical
+    • [ ] selectors.PyExpr.shuffle
+    • [ ] selectors.PyExpr.sample_n
+    • [ ] selectors.PyExpr.sample_frac
+    • [ ] selectors.PyExpr.ewm_mean
+    • [ ] selectors.PyExpr.ewm_sum
+    • [ ] selectors.PyExpr.ewm_mean_by
+    • [ ] selectors.PyExpr.ewm_sum_by
+    • [ ] selectors.PyExpr.ewm_std
+    • [ ] selectors.PyExpr.ewm_var
+    • [ ] selectors.PyExpr.extend_constant
+    • [ ] selectors.PyExpr.any
+    • [ ] selectors.PyExpr.all
+    • [ ] selectors.PyExpr.is_empty
+    • [ ] selectors.PyExpr.has_nulls
+    • [ ] selectors.PyExpr.log
+    • [ ] selectors.PyExpr.log1p
+    • [ ] selectors.PyExpr.exp
+    • [ ] selectors.PyExpr.erf
+    • [ ] selectors.PyExpr.erfc
+    • [ ] selectors.PyExpr.entropy
+    • [ ] selectors.PyExpr.hash
+    • [ ] selectors.PyExpr.set_sorted_flag
+    • [ ] selectors.PyExpr.replace
+    • [ ] selectors.PyExpr.replace_strict
+    • [ ] selectors.PyExpr.hist
+    • [ ] selectors.PyExpr.skip_batch_predicate
+    • [ ] selectors.PyExpr.to_pyarrow_predicate
+    • [ ] selectors.PyExpr.row_encode_unordered
+    • [ ] selectors.PyExpr.row_encode_ordered
+    • [ ] selectors.PyExpr.row_decode_unordered
+    • [ ] selectors.PyExpr.row_decode_ordered
+    • [ ] selectors.PyExpr.into_selector
+    • [ ] selectors.PyExpr.new_selector
+    • [ ] selectors.PyExpr.arr_len
+    • [ ] selectors.PyExpr.arr_max
+    • [ ] selectors.PyExpr.arr_min
+    • [ ] selectors.PyExpr.arr_sum
+    • [ ] selectors.PyExpr.arr_dot
+    • [ ] selectors.PyExpr.arr_std
+    • [ ] selectors.PyExpr.arr_var
+    • [ ] selectors.PyExpr.arr_mean
+    • [ ] selectors.PyExpr.arr_median
+    • [ ] selectors.PyExpr.arr_to_list
+    • [ ] selectors.PyExpr.arr_sort
+    • [ ] selectors.PyExpr.arr_arg_min
+    • [ ] selectors.PyExpr.arr_arg_max
+    • [ ] selectors.PyExpr.arr_get
+    • [ ] selectors.PyExpr.arr_join
+    • [ ] selectors.PyExpr.arr_contains
+    • [ ] selectors.PyExpr.arr_count_matches
+    • [ ] selectors.PyExpr.arr_to_struct
+    • [ ] selectors.PyExpr.arr_slice
+    • [ ] selectors.PyExpr.arr_tail
+    • [ ] selectors.PyExpr.arr_shift
+    • [ ] selectors.PyExpr.arr_explode
+    • [ ] selectors.PyExpr.arr_eval
+    • [ ] selectors.PyExpr.arr_agg
+    • [ ] selectors.PyExpr.bin_contains
+    • [ ] selectors.PyExpr.bin_ends_with
+    • [ ] selectors.PyExpr.bin_starts_with
+    • [ ] selectors.PyExpr.bin_hex_decode
+    • [ ] selectors.PyExpr.bin_base64_decode
+    • [ ] selectors.PyExpr.bin_hex_encode
+    • [ ] selectors.PyExpr.bin_base64_encode
+    • [ ] selectors.PyExpr.bin_reinterpret
+    • [ ] selectors.PyExpr.bin_size_bytes
+    • [ ] selectors.PyExpr.bin_slice
+    • [ ] selectors.PyExpr.bin_head
+    • [ ] selectors.PyExpr.bin_tail
+    • [ ] selectors.PyExpr.bin_get
+    • [ ] selectors.PyExpr.bitwise_count_ones
+    • [ ] selectors.PyExpr.bitwise_count_zeros
+    • [ ] selectors.PyExpr.bitwise_leading_ones
+    • [ ] selectors.PyExpr.bitwise_leading_zeros
+    • [ ] selectors.PyExpr.bitwise_trailing_ones
+    • [ ] selectors.PyExpr.bitwise_trailing_zeros
+    • [ ] selectors.PyExpr.bitwise_and
+    • [ ] selectors.PyExpr.bitwise_or
+    • [ ] selectors.PyExpr.bitwise_xor
+    • [ ] selectors.PyExpr.cat_len_bytes
+    • [ ] selectors.PyExpr.cat_len_chars
+    • [ ] selectors.PyExpr.cat_starts_with
+    • [ ] selectors.PyExpr.cat_ends_with
+    • [ ] selectors.PyExpr.cat_slice
+    • [ ] selectors.PyExpr.cat_to
+    • [ ] selectors.PyExpr.cat_physical
+    • [ ] selectors.PyExpr.dt_add_business_days
+    • [ ] selectors.PyExpr.dt_to_string
+    • [ ] selectors.PyExpr.dt_offset_by
+    • [ ] selectors.PyExpr.dt_convert_time_zone
+    • [ ] selectors.PyExpr.dt_cast_time_unit
+    • [ ] selectors.PyExpr.dt_replace_time_zone
+    • [ ] selectors.PyExpr.dt_truncate
+    • [ ] selectors.PyExpr.dt_month_start
+    • [ ] selectors.PyExpr.dt_month_end
+    • [ ] selectors.PyExpr.dt_base_utc_offset
+    • [ ] selectors.PyExpr.dt_dst_offset
+    • [ ] selectors.PyExpr.dt_round
+    • [ ] selectors.PyExpr.dt_replace
+    • [ ] selectors.PyExpr.dt_combine
+    • [ ] selectors.PyExpr.dt_millennium
+    • [ ] selectors.PyExpr.dt_century
+    • [ ] selectors.PyExpr.dt_year
+    • [ ] selectors.PyExpr.dt_is_business_day
+    • [ ] selectors.PyExpr.dt_is_leap_year
+    • [ ] selectors.PyExpr.dt_iso_year
+    • [ ] selectors.PyExpr.dt_quarter
+    • [ ] selectors.PyExpr.dt_month
+    • [ ] selectors.PyExpr.dt_days_in_month
+    • [ ] selectors.PyExpr.dt_week
+    • [ ] selectors.PyExpr.dt_weekday
+    • [ ] selectors.PyExpr.dt_day
+    • [ ] selectors.PyExpr.dt_ordinal_day
+    • [ ] selectors.PyExpr.dt_time
+    • [ ] selectors.PyExpr.dt_date
+    • [ ] selectors.PyExpr.dt_hour
+    • [ ] selectors.PyExpr.dt_minute
+    • [ ] selectors.PyExpr.dt_second
+    • [ ] selectors.PyExpr.dt_millisecond
+    • [ ] selectors.PyExpr.dt_microsecond
+    • [ ] selectors.PyExpr.dt_nanosecond
+    • [ ] selectors.PyExpr.dt_timestamp
+    • [ ] selectors.PyExpr.dt_total_days
+    • [ ] selectors.PyExpr.dt_total_hours
+    • [ ] selectors.PyExpr.dt_total_minutes
+    • [ ] selectors.PyExpr.dt_total_seconds
+    • [ ] selectors.PyExpr.dt_total_milliseconds
+    • [ ] selectors.PyExpr.dt_total_microseconds
+    • [ ] selectors.PyExpr.dt_total_nanoseconds
+    • [ ] selectors.PyExpr.list_arg_max
+    • [ ] selectors.PyExpr.list_arg_min
+    • [ ] selectors.PyExpr.list_contains
+    • [ ] selectors.PyExpr.list_count_matches
+    • [ ] selectors.PyExpr.list_diff
+    • [ ] selectors.PyExpr.list_eval
+    • [ ] selectors.PyExpr.list_agg
+    • [ ] selectors.PyExpr.list_filter
+    • [ ] selectors.PyExpr.list_get
+    • [ ] selectors.PyExpr.list_join
+    • [ ] selectors.PyExpr.list_len
+    • [ ] selectors.PyExpr.list_max
+    • [ ] selectors.PyExpr.list_mean
+    • [ ] selectors.PyExpr.list_median
+    • [ ] selectors.PyExpr.list_std
+    • [ ] selectors.PyExpr.list_var
+    • [ ] selectors.PyExpr.list_min
+    • [ ] selectors.PyExpr.list_shift
+    • [ ] selectors.PyExpr.list_slice
+    • [ ] selectors.PyExpr.list_tail
+    • [ ] selectors.PyExpr.list_sort
+    • [ ] selectors.PyExpr.list_sum
+    • [ ] selectors.PyExpr.list_drop_nulls
+    • [ ] selectors.PyExpr.list_sample_n
+    • [ ] selectors.PyExpr.list_sample_fraction
+    • [ ] selectors.PyExpr.list_gather
+    • [ ] selectors.PyExpr.list_gather_every
+    • [ ] selectors.PyExpr.list_to_array
+    • [ ] selectors.PyExpr.list_to_map
+    • [ ] selectors.PyExpr.list_to_struct
+    • [ ] selectors.PyExpr.list_to_struct_fixed_width
+    • [ ] selectors.PyExpr.list_set_operation
+    • [ ] selectors.PyExpr.meta_eq
+    • [ ] selectors.PyExpr.meta_pop
+    • [ ] selectors.PyExpr.meta_root_names
+    • [ ] selectors.PyExpr.meta_output_name
+    • [ ] selectors.PyExpr.meta_undo_aliases
+    • [ ] selectors.PyExpr.meta_has_multiple_outputs
+    • [ ] selectors.PyExpr.meta_is_column
+    • [ ] selectors.PyExpr.meta_is_regex_projection
+    • [ ] selectors.PyExpr.meta_is_column_selection
+    • [ ] selectors.PyExpr.meta_is_literal
+    • [ ] selectors.PyExpr.meta_is_scalar
+    • [ ] selectors.PyExpr.meta_is_row_separable
+    • [ ] selectors.PyExpr.meta_is_length_preserving
+    • [ ] selectors.PyExpr.meta_is_known_length
+    • [ ] selectors.PyExpr.compute_tree_format
+    • [ ] selectors.PyExpr.meta_tree_format
+    • [ ] selectors.PyExpr.meta_show_graph
+    • [ ] selectors.PyExpr.meta_replace_element
+    • [ ] selectors.PyExpr.name_keep
+    • [ ] selectors.PyExpr.name_map
+    • [ ] selectors.PyExpr.name_prefix
+    • [ ] selectors.PyExpr.name_suffix
+    • [ ] selectors.PyExpr.name_to_lowercase
+    • [ ] selectors.PyExpr.name_to_uppercase
+    • [ ] selectors.PyExpr.name_map_fields
+    • [ ] selectors.PyExpr.name_prefix_fields
+    • [ ] selectors.PyExpr.name_suffix_fields
+    • [ ] selectors.PyExpr.name_replace
+    • [ ] selectors.PyExpr.rolling_sum
+    • [ ] selectors.PyExpr.rolling_sum_by
+    • [ ] selectors.PyExpr.rolling_min
+    • [ ] selectors.PyExpr.rolling_min_by
+    • [ ] selectors.PyExpr.rolling_max
+    • [ ] selectors.PyExpr.rolling_max_by
+    • [ ] selectors.PyExpr.rolling_mean
+    • [ ] selectors.PyExpr.rolling_mean_by
+    • [ ] selectors.PyExpr.rolling_std
+    • [ ] selectors.PyExpr.rolling_std_by
+    • [ ] selectors.PyExpr.rolling_var
+    • [ ] selectors.PyExpr.rolling_var_by
+    • [ ] selectors.PyExpr.rolling_median
+    • [ ] selectors.PyExpr.rolling_median_by
+    • [ ] selectors.PyExpr.rolling_quantile
+    • [ ] selectors.PyExpr.rolling_quantile_by
+    • [ ] selectors.PyExpr.rolling_rank
+    • [ ] selectors.PyExpr.rolling_rank_by
+    • [ ] selectors.PyExpr.rolling_skew
+    • [ ] selectors.PyExpr.rolling_kurtosis
+    • [ ] selectors.PyExpr.rolling_map
+    • [ ] selectors.PyExpr.serialize_binary
+    • [ ] selectors.PyExpr.serialize_json
+    • [ ] selectors.PyExpr.deserialize_binary
+    • [ ] selectors.PyExpr.deserialize_json
+    • [ ] selectors.PyExpr.str_join
+    • [ ] selectors.PyExpr.str_to_date
+    • [ ] selectors.PyExpr.str_to_datetime
+    • [ ] selectors.PyExpr.str_to_time
+    • [ ] selectors.PyExpr.str_strip_chars
+    • [ ] selectors.PyExpr.str_strip_chars_start
+    • [ ] selectors.PyExpr.str_strip_chars_end
+    • [ ] selectors.PyExpr.str_strip_prefix
+    • [ ] selectors.PyExpr.str_strip_suffix
+    • [ ] selectors.PyExpr.str_slice
+    • [ ] selectors.PyExpr.str_head
+    • [ ] selectors.PyExpr.str_tail
+    • [ ] selectors.PyExpr.str_to_uppercase
+    • [ ] selectors.PyExpr.str_to_lowercase
+    • [ ] selectors.PyExpr.str_to_titlecase
+    • [ ] selectors.PyExpr.str_len_bytes
+    • [ ] selectors.PyExpr.str_len_chars
+    • [ ] selectors.PyExpr.str_replace_n
+    • [ ] selectors.PyExpr.str_replace_all
+    • [ ] selectors.PyExpr.str_normalize
+    • [ ] selectors.PyExpr.str_reverse
+    • [ ] selectors.PyExpr.str_pad_start
+    • [ ] selectors.PyExpr.str_pad_end
+    • [ ] selectors.PyExpr.str_zfill
+    • [ ] selectors.PyExpr.str_contains
+    • [ ] selectors.PyExpr.str_find
+    • [ ] selectors.PyExpr.str_ends_with
+    • [ ] selectors.PyExpr.str_starts_with
+    • [ ] selectors.PyExpr.str_hex_encode
+    • [ ] selectors.PyExpr.str_hex_decode
+    • [ ] selectors.PyExpr.str_base64_encode
+    • [ ] selectors.PyExpr.str_base64_decode
+    • [ ] selectors.PyExpr.str_to_integer
+    • [ ] selectors.PyExpr.str_json_decode
+    • [ ] selectors.PyExpr.str_json_path_match
+    • [ ] selectors.PyExpr.str_extract
+    • [ ] selectors.PyExpr.str_extract_all
+    • [ ] selectors.PyExpr.str_extract_groups
+    • [ ] selectors.PyExpr.str_count_matches
+    • [ ] selectors.PyExpr.str_split
+    • [ ] selectors.PyExpr.str_split_inclusive
+    • [ ] selectors.PyExpr.str_split_exact
+    • [ ] selectors.PyExpr.str_split_exact_inclusive
+    • [ ] selectors.PyExpr.str_splitn
+    • [ ] selectors.PyExpr.str_split_regex
+    • [ ] selectors.PyExpr.str_split_regex_inclusive
+    • [ ] selectors.PyExpr.str_to_decimal
+    • [ ] selectors.PyExpr.str_contains_any
+    • [ ] selectors.PyExpr.str_replace_many
+    • [ ] selectors.PyExpr.str_extract_many
+    • [ ] selectors.PyExpr.str_find_many
+    • [ ] selectors.PyExpr.str_escape_regex
+    • [ ] selectors.PyExpr.str_format
+    • [ ] selectors.PyExpr.struct_field_by_index
+    • [ ] selectors.PyExpr.struct_field_by_name
+    • [ ] selectors.PyExpr.struct_multiple_fields
+    • [ ] selectors.PyExpr.struct_rename_fields
+    • [ ] selectors.PyExpr.struct_drop
+    • [ ] selectors.PyExpr.struct_json_encode
+    • [ ] selectors.PyExpr.struct_with_fields
+    • [ ] selectors.PyExpr.struct_eval
+    • [ ] selectors.PyExpr.map_entries
+    • [ ] selectors.PyExpr.map_keys
+    • [ ] selectors.PyExpr.map_values
+    • [ ] selectors.PyExpr.map_len
+    • [ ] selectors.PyExpr.map_contains_key
+    • [ ] selectors.PyExpr.map_get
+    • [ ] selectors.PyExpr.ext_to
+    • [ ] selectors.PyExpr.ext_storage
+• [ ] selectors.PySelector
+    • [ ] selectors.PySelector.union
+    • [ ] selectors.PySelector.difference
+    • [ ] selectors.PySelector.exclusive_or
+    • [ ] selectors.PySelector.intersect
+    • [ ] selectors.PySelector.by_dtype
+    • [ ] selectors.PySelector.by_name
+    • [ ] selectors.PySelector.by_index
+    • [ ] selectors.PySelector.first
+    • [ ] selectors.PySelector.last
+    • [ ] selectors.PySelector.matches
+    • [ ] selectors.PySelector.enum_
+    • [ ] selectors.PySelector.categorical
+    • [ ] selectors.PySelector.nested
+    • [ ] selectors.PySelector.list
+    • [ ] selectors.PySelector.array
+    • [ ] selectors.PySelector.struct_
+    • [ ] selectors.PySelector.map
+    • [ ] selectors.PySelector.integer
+    • [ ] selectors.PySelector.signed_integer
+    • [ ] selectors.PySelector.unsigned_integer
+    • [ ] selectors.PySelector.float
+    • [ ] selectors.PySelector.decimal
+    • [ ] selectors.PySelector.numeric
+    • [ ] selectors.PySelector.temporal
+    • [ ] selectors.PySelector.datetime
+    • [ ] selectors.PySelector.duration
+    • [ ] selectors.PySelector.object
+    • [ ] selectors.PySelector.empty
+    • [ ] selectors.PySelector.all
+    • [ ] selectors.PySelector.hash
+• [ ] selectors.Selector
+    • [ ] selectors.Selector.exclude
+    • [ ] selectors.Selector.as_expr
+• [ ] api.NameSpace
+• [ ] exceptions.CategoricalRemappingWarning
+• [ ] exceptions.ColumnNotFoundError
+• [ ] exceptions.ComputeError
+• [ ] exceptions.DuplicateError
+• [ ] exceptions.InvalidOperationError
+• [ ] exceptions.MapWithoutReturnDtypeWarning
+• [ ] exceptions.NoDataError
+• [ ] exceptions.OutOfBoundsError
+• [ ] exceptions.PanicException
+• [ ] exceptions.PerformanceWarning
+• [ ] exceptions.SchemaError
+• [ ] exceptions.SchemaFieldNotFoundError
+• [ ] exceptions.ShapeError
+• [ ] exceptions.SQLInterfaceError
+• [ ] exceptions.SQLSyntaxError
+• [ ] exceptions.StringCacheMismatchError
+• [ ] exceptions.StructFieldNotFoundError
+• [ ] exceptions.RowsError
+• [ ] exceptions.NoRowsReturnedError
+• [ ] exceptions.TooManyRowsReturnedError
+• [ ] exceptions.ParameterCollisionError
+• [ ] exceptions.UnsuitableSQLError
+• [ ] exceptions.ChronoFormatWarning
+• [ ] exceptions.CustomUFuncWarning
+• [ ] exceptions.DataOrientationWarning
+• [ ] exceptions.PolarsInefficientMapWarning
+• [ ] exceptions.UnstableWarning
+
+Dataclasses:
+• [ ] FileProviderArgs
+
+Abstract Classes:
+• [ ] CredentialProvider
+    • [ ] CredentialProvider.__call__
+• [ ] Engine
+    • [ ] Engine.__repr__
+    • [ ] Engine.collect
+    • [ ] Engine.execute
+    • [ ] Engine.collect_async
+    • [ ] Engine.collect_batches
+    • [ ] Engine.collect_all
+    • [ ] Engine.collect_all_async
+    • [ ] Engine.sink_parquet
+    • [ ] Engine.sink_ipc
+    • [ ] Engine.sink_csv
+    • [ ] Engine.sink_ndjson
+    • [ ] Engine.sink_batches
+
+Exceptions:
+• [ ] exceptions.PolarsError
+• [ ] exceptions.PolarsWarning
+• [ ] exceptions.ModuleUpgradeRequiredError
+• [ ] exceptions.ArgumentRemovedError
+• [ ] exceptions.AttributeRemovedError
+
+Functions:
+• [ ] from_arrow
+• [ ] from_dataframe
+• [ ] from_dict
+• [ ] from_dicts
+• [ ] from_numpy
+• [ ] from_pandas
+• [ ] from_records
+• [ ] from_repr
+• [ ] from_torch
+• [ ] json_normalize
+• [ ] get_extension_type
+• [ ] register_extension_type
+• [ ] unregister_extension_type
+• [ ] align_frames
+• [ ] all
+• [ ] all_horizontal
+• [ ] any
+• [ ] any_horizontal
+• [ ] approx_n_unique
+• [ ] arange
+• [ ] arctan2
+• [ ] arg_sort_by
+• [ ] arg_where
+• [ ] business_day_count
+• [ ] coalesce
+• [ ] col.wrap_expr
+• [ ] col.is_polars_dtype
+• [ ] col.parse_into_dtype
+• [ ] collect_all
+• [ ] collect_all_async
+• [ ] concat
+• [ ] concat_arr
+• [ ] concat_list
+• [ ] concat_str
+• [ ] corr
+• [ ] count
+• [ ] cov
+• [ ] cum_count
+• [ ] cum_fold
+• [ ] cum_reduce
+• [ ] cum_sum
+• [ ] cum_sum_horizontal
+• [ ] date
+• [ ] date_range.parse_into_expression
+• [ ] date_range.wrap_expr
+• [ ] date_range.parse_interval_argument
+• [ ] date_ranges
+• [ ] datetime
+• [ ] datetime_range.parse_into_expression
+• [ ] datetime_range.wrap_expr
+• [ ] datetime_range.parse_interval_argument
+• [ ] datetime_ranges
+• [ ] dtype_of
+• [ ] duration
+• [ ] element
+• [ ] escape_regex.qualified_type_name
+• [ ] exclude
+• [ ] explain_all
+• [ ] field
+• [ ] first
+• [ ] fold
+• [ ] format
+• [ ] from_epoch
+• [ ] head
+• [ ] implode
+• [ ] int_range.parse_into_expression
+• [ ] int_range.wrap_expr
+• [ ] int_range.wrap_s
+• [ ] int_range.parse_into_datatype_expr
+• [ ] int_ranges
+• [ ] last
+• [ ] len.wrap_expr
+• [ ] linear_space.parse_into_expression
+• [ ] linear_space.unstable
+• [ ] linear_space.wrap_expr
+• [ ] linear_spaces
+• [ ] list
+• [ ] lit.wrap_expr
+• [ ] map_batches
+• [ ] map_groups
+• [ ] max
+• [ ] max_horizontal
+• [ ] mean
+• [ ] mean_horizontal
+• [ ] median
+• [ ] merge_sorted
+• [ ] min
+• [ ] min_horizontal
+• [ ] n_unique
+• [ ] nth
+• [ ] ones
+• [ ] pipe_with_dtype
+• [ ] quantile
+• [ ] reduce
+• [ ] repeat.parse_into_expression
+• [ ] repeat.qualified_type_name
+• [ ] repeat.wrap_expr
+• [ ] rolling_corr
+• [ ] rolling_cov
+• [ ] row_index
+• [ ] select
+• [ ] self_dtype
+• [ ] set_random_seed
+• [ ] sql_expr
+• [ ] std
+• [ ] struct
+• [ ] struct_with_fields
+• [ ] sum
+• [ ] sum_horizontal
+• [ ] tail
+• [ ] time
+• [ ] time_range.parse_into_expression
+• [ ] time_range.wrap_expr
+• [ ] time_range.parse_interval_argument
+• [ ] time_ranges
+• [ ] union
+• [ ] var
+• [ ] when
+• [ ] zeros
+• [ ] defer
+• [ ] delete_iceberg
+• [ ] read_avro
+• [ ] read_clipboard
+• [ ] read_csv
+• [ ] read_database
+• [ ] read_database_uri
+• [ ] read_delta
+• [ ] read_excel
+• [ ] read_ipc
+• [ ] read_ipc_schema
+• [ ] read_ipc_stream
+• [ ] read_json
+• [ ] read_lines
+• [ ] read_ndjson
+• [ ] read_ods
+• [ ] read_parquet
+• [ ] read_parquet_metadata
+• [ ] read_parquet_schema
+• [ ] scan_arrow_c_stream
+• [ ] scan_csv
+• [ ] scan_delta
+• [ ] scan_external_reader
+• [ ] scan_iceberg
+• [ ] scan_ipc
+• [ ] scan_lance
+• [ ] scan_lines
+• [ ] scan_ndjson
+• [ ] scan_parquet
+• [ ] scan_pyarrow_dataset
+• [ ] build_info
+• [ ] get_index_type
+• [ ] show_versions
+• [ ] thread_pool_size
+• [ ] disable_string_cache
+• [ ] enable_string_cache
+• [ ] using_string_cache
+• [ ] plugins.parse_into_list_of_expressions
+• [ ] plugins.wrap_expr
+• [ ] plugins.register_plugin_function
+• [ ] selectors.unstable
+• [ ] selectors.is_column
+• [ ] selectors.re_escape
+• [ ] selectors.is_polars_dtype
+• [ ] selectors.is_selector
+• [ ] selectors.expand_selector
+• [ ] selectors.alpha
+• [ ] selectors.alphanumeric
+• [ ] selectors.binary
+• [ ] selectors.boolean
+• [ ] selectors.by_dtype
+• [ ] selectors.by_index
+• [ ] selectors.by_name
+• [ ] selectors.empty
+• [ ] selectors.enum
+• [ ] selectors.array
+• [ ] selectors.map
+• [ ] selectors.nested
+• [ ] selectors.categorical
+• [ ] selectors.contains
+• [ ] selectors.decimal
+• [ ] selectors.digit
+• [ ] selectors.ends_with
+• [ ] selectors.float
+• [ ] selectors.integer
+• [ ] selectors.signed_integer
+• [ ] selectors.unsigned_integer
+• [ ] selectors.matches
+• [ ] selectors.numeric
+• [ ] selectors.object
+• [ ] selectors.starts_with
+• [ ] selectors.string
+• [ ] selectors.temporal
+• [ ] api.find_stacklevel
+• [ ] api.register_expr_namespace
+• [ ] api.register_dataframe_namespace
+• [ ] api.register_lazyframe_namespace
+• [ ] api.register_series_namespace
+
+Constants:
+• [ ] Utf8
+• [ ] col.DATETIME_DTYPES
+• [ ] col.DURATION_DTYPES
+• [ ] col.FLOAT_DTYPES
+• [ ] col.INTEGER_DTYPES
+• [ ] col.PolarsDataType
+• [ ] col.PythonDataType
+• [ ] date_range.ClosedInterval
+• [ ] date_range.IntoExprColumn
+• [ ] datetime_range.ClosedInterval
+• [ ] datetime_range.IntoExprColumn
+• [ ] datetime_range.TimeUnit
+• [ ] int_range.IntoExprColumn
+• [ ] int_range.PolarsIntegerType
+• [ ] linear_space.ClosedInterval
+• [ ] linear_space.IntoExpr
+• [ ] linear_space.IntoExprColumn
+• [ ] linear_space.NumericLiteral
+• [ ] linear_space.TemporalLiteral
+• [ ] lit.DataTypeMappings
+• [ ] lit.PolarsDataType
+• [ ] lit.TimeUnit
+• [ ] repeat.FLOAT_DTYPES
+• [ ] repeat.INTEGER_DTYPES
+• [ ] repeat.IntoExpr
+• [ ] repeat.PolarsDataType
+• [ ] time_range.ClosedInterval
+• [ ] time_range.IntoExprColumn
+• [ ] CredentialProviderFunction
+• [ ] CredentialProviderFunctionReturn
+• [ ] plugins.IntoExpr
+• [ ] selectors.PolarsDataType
+• [ ] selectors.PythonDataType
+• [ ] selectors.TimeUnit
+• [ ] api.NS
+
+Other:
+• [ ] sql
+
+──────────────────────────────────────────────────
+📋 Reference Config
+──────────────────────────────────────────────────
+
+💡 No reference config found. Add one to great-docs.yml:
+   reference:
+     - title: Core Classes
+       desc: Main classes for the package
+       contents:
+         - name: MyClass
+           members: false     # Don't document methods
+         - SimpleClass        # Methods inline

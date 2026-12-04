@@ -1,0 +1,777 @@
+==============================================================================
+|  great-docs build · polars v2.0.0                                          |
+|  from /Users/riannone/other_projects/gdpl/src/polars                       |
+|  19 steps · estimated ~1 min                                               |
+==============================================================================
+
+-- Step  1/19 - Prepare build directory ----------------------------------------
+      Preparing build directory: docs/_quarto/default/
+      Wrote package metadata (version=py-2.0.0) to /Users/riannone/other_projects/gdpl/docs/_quarto/default/_package_meta.json
+      Updated /Users/riannone/other_projects/gdpl/docs/_quarto/default/_quarto.yml with great-docs configuration
+      Adding API reference configuration for package: polars
+      Using explicit reference configuration from great-docs.yml
+        Created separate section for Struct with 6 methods
+      Generated 6 section(s) from reference config
+      Wrote object type metadata (483 items) to /Users/riannone/other_projects/gdpl/docs/_quarto/default/_object_types.json
+      Using 'python3' Jupyter kernel
+      Auto-generated 6 section(s) from package exports
+      Added API reference configuration to /Users/riannone/other_projects/gdpl/docs/_quarto/default/_quarto.yml
+      Created /Users/riannone/other_projects/gdpl/docs/_quarto/default/license.qmd
+      Created /Users/riannone/other_projects/gdpl/docs/_quarto/default/package-info.qmd
+      Rebuilding index.qmd from README.md...
+      Created /Users/riannone/other_projects/gdpl/docs/_quarto/default/index.qmd
+   [OK] Ready                                                                  2.4s
+      Freeze mode: auto
+
+-- Step  2/19 - Configure API reference ----------------------------------------
+      API reference already configured in this build, skipping re-discovery
+   [OK] API reference refreshed                                               <0.1s
+
+-- Step  3/19 - Generate llms.txt / llms-full.txt ------------------------------
+      Created /Users/riannone/other_projects/gdpl/docs/_quarto/default/llms.txt
+      Created /Users/riannone/other_projects/gdpl/docs/_quarto/default/llms-full.txt
+   [OK] Created llms.txt + llms-full.txt                                      <0.1s
+
+-- Step  4/19 - Generate SKILL.md ----------------------------------------------
+      Created /Users/riannone/other_projects/gdpl/docs/_quarto/default/skill.md
+   [OK] Created skill.md                                                      <0.1s
+
+-- Step  5/19 - Generate source links ------------------------------------------
+      Generating source links for polars...
+      Using __all__ with 209 exports
+      Using git ref: main
+      Catalog: class with 12 public methods
+      Config: class with 38 public methods
+      DataFrame: class with 165 public methods
+      DataTypeExpr: class with 14 public methods
+      Array: class with 7 public methods
+      BaseExtension: class with 9 public methods
+      Categorical: class with 4 public methods
+      Categories: class with 15 public methods
+      DataType: class with 18 public methods
+      Datetime: class with 5 public methods
+      Decimal: class with 5 public methods
+      Duration: class with 4 public methods
+      Enum: class with 5 public methods
+      Field: class with 5 public methods
+      List: class with 4 public methods
+      Map: class with 5 public methods
+      Struct: class with 7 public methods
+      Time: class with 2 public methods
+      Expr: class with 261 public methods
+      CompatLevel: class with 3 public methods
+      FileProviderArgs: class with 2 public methods
+      ScanCastOptions: class with 6 public methods
+      CredentialProvider: class with 1 public methods
+      CredentialProviderAWS: class with 4 public methods
+      CredentialProviderAzure: class with 5 public methods
+      CredentialProviderGCP: class with 1 public methods
+      Engine: class with 14 public methods
+      GPUEngine: class with 4 public methods
+      LazyFrame: class with 102 public methods
+      QueryOptFlags: class with 19 public methods
+      RemoteEngine: class with 15 public methods
+      Schema: class with 11 public methods
+      Series: class with 281 public methods
+      SQLContext: class with 10 public methods
+      StringCache: class with 2 public methods
+      Generated source links for 1259 items
+   [OK] Source links generated for polars                                      0.5s
+
+-- Step  6/19 - Generate changelog ---------------------------------------------
+   [--] Skipped (disabled in config)
+
+-- Step  7/19 - Generate CLI reference -----------------------------------------
+   [--] Skipped (CLI not enabled)
+
+-- Step  8/19 - Generate Go CLI reference --------------------------------------
+   [--] Skipped (Go CLI not enabled)
+
+-- Step  9/19 - Generate Rust CLI reference ------------------------------------
+   [--] Skipped (Rust CLI not enabled)
+
+-- Step 10/19 - Generate MCP server reference ----------------------------------
+      No MCP module configured or found
+   [--] Skipped (no MCP server found)
+
+-- Step 11/19 - Process User Guide ---------------------------------------------
+   [--] Skipped (no user guide found)
+
+-- Step 12/19 - Process custom sections ----------------------------------------
+   [--] Skipped (no sections configured)
+
+-- Step 13/19 - Process custom pages -------------------------------------------
+      Custom pages directory 'custom' not found, skipping
+   [--] Skipped (no custom pages)
+
+-- Step 14/19 - Process page tags ----------------------------------------------
+   [--] Skipped (tags not enabled)
+
+-- Step 15/19 - Process page status badges -------------------------------------
+   [--] Skipped (page status not enabled)
+
+-- Step 16/19 - Copy assets ----------------------------------------------------
+      Wrote package metadata (version=py-2.0.0) to /Users/riannone/other_projects/gdpl/docs/_quarto/default/_package_meta.json
+      Updated /Users/riannone/other_projects/gdpl/docs/_quarto/default/_quarto.yml with great-docs configuration
+   [--] Skipped (no assets directory)
+
+-- Step 17/19 - Generate API reference -----------------------------------------
+/Users/riannone/other_projects/gdpl/src/polars/dataframe/frame.py:265: Could not parse line '::: {.callout-warning}'
+/Users/riannone/other_projects/gdpl/src/polars/dataframe/frame.py:265: No types or annotations for parameters ['This']
+/Users/riannone/other_projects/gdpl/src/polars/dataframe/frame.py:265: Parameter 'This' does not appear in the function signature
+/Users/riannone/other_projects/gdpl/src/polars/dataframe/frame.py:265: No types or annotations for parameters ['at']
+/Users/riannone/other_projects/gdpl/src/polars/dataframe/frame.py:265: Parameter 'at' does not appear in the function signature
+/Users/riannone/other_projects/gdpl/src/polars/dataframe/frame.py:265: Could not parse line ':::'
+/Users/riannone/other_projects/gdpl/src/polars/dataframe/frame.py:7144: Could not parse line '::: {.callout-note}'
+/Users/riannone/other_projects/gdpl/src/polars/dataframe/frame.py:7144: No types or annotations for parameters ['Within']
+/Users/riannone/other_projects/gdpl/src/polars/dataframe/frame.py:7144: Parameter 'Within' does not appear in the function signature
+/Users/riannone/other_projects/gdpl/src/polars/dataframe/frame.py:7144: No types or annotations for parameters ['of']
+/Users/riannone/other_projects/gdpl/src/polars/dataframe/frame.py:7144: Parameter 'of' does not appear in the function signature
+/Users/riannone/other_projects/gdpl/src/polars/dataframe/frame.py:7144: Could not parse line ':::'
+   [!!] Dynamic introspection failed for a resolved item, retrying with static analysis...
+      the truth value of an Expr is ambiguous
+
+You probably got here by using a Python standard library function instead of the native expressions API.
+Here are some things you might want to try:
+- instead of `pl.col('a') and pl.col('b')`, use `pl.col('a') & pl.col('b')`
+- instead of `pl.col('a') in [y, z]`, use `pl.col('a').is_in([y, z])`
+- instead of `max(pl.col('a'), pl.col('b'))`, use `pl.max_horizontal(pl.col('a'), pl.col('b'))`
+/Users/riannone/other_projects/gdpl/src/polars/dataframe/frame.py:265: Could not parse line '::: {.callout-warning}'
+/Users/riannone/other_projects/gdpl/src/polars/dataframe/frame.py:265: No types or annotations for parameters ['This']
+/Users/riannone/other_projects/gdpl/src/polars/dataframe/frame.py:265: Parameter 'This' does not appear in the function signature
+/Users/riannone/other_projects/gdpl/src/polars/dataframe/frame.py:265: No types or annotations for parameters ['at']
+/Users/riannone/other_projects/gdpl/src/polars/dataframe/frame.py:265: Parameter 'at' does not appear in the function signature
+/Users/riannone/other_projects/gdpl/src/polars/dataframe/frame.py:265: Could not parse line ':::'
+/Users/riannone/other_projects/gdpl/src/polars/dataframe/frame.py:7144: Could not parse line '::: {.callout-note}'
+/Users/riannone/other_projects/gdpl/src/polars/dataframe/frame.py:7144: No types or annotations for parameters ['Within']
+/Users/riannone/other_projects/gdpl/src/polars/dataframe/frame.py:7144: Parameter 'Within' does not appear in the function signature
+/Users/riannone/other_projects/gdpl/src/polars/dataframe/frame.py:7144: No types or annotations for parameters ['of']
+/Users/riannone/other_projects/gdpl/src/polars/dataframe/frame.py:7144: Parameter 'of' does not appear in the function signature
+/Users/riannone/other_projects/gdpl/src/polars/dataframe/frame.py:7144: Could not parse line ':::'
+/Users/riannone/other_projects/gdpl/src/polars/expr/expr.py:5742: Could not parse line '::: {.callout-warning}'
+/Users/riannone/other_projects/gdpl/src/polars/expr/expr.py:5742: No types or annotations for parameters ['This']
+/Users/riannone/other_projects/gdpl/src/polars/expr/expr.py:5742: Parameter 'This' does not appear in the function signature
+/Users/riannone/other_projects/gdpl/src/polars/expr/expr.py:5742: No types or annotations for parameters ['at']
+/Users/riannone/other_projects/gdpl/src/polars/expr/expr.py:5742: Parameter 'at' does not appear in the function signature
+/Users/riannone/other_projects/gdpl/src/polars/expr/expr.py:5742: Could not parse line ':::'
+/Users/riannone/other_projects/gdpl/src/polars/expr/expr.py:11994: Could not parse line '::: {.callout-note}'
+/Users/riannone/other_projects/gdpl/src/polars/expr/expr.py:11994: No types or annotations for parameters ['This']
+/Users/riannone/other_projects/gdpl/src/polars/expr/expr.py:11994: Parameter 'This' does not appear in the function signature
+/Users/riannone/other_projects/gdpl/src/polars/expr/expr.py:11994: No types or annotations for parameters ['as']
+/Users/riannone/other_projects/gdpl/src/polars/expr/expr.py:11994: Parameter 'as' does not appear in the function signature
+/Users/riannone/other_projects/gdpl/src/polars/expr/expr.py:11994: Could not parse line ':::'
+/Users/riannone/other_projects/gdpl/src/polars/expr/expr.py:5742: Could not parse line '::: {.callout-warning}'
+/Users/riannone/other_projects/gdpl/src/polars/expr/expr.py:5742: No types or annotations for parameters ['This']
+/Users/riannone/other_projects/gdpl/src/polars/expr/expr.py:5742: Parameter 'This' does not appear in the function signature
+/Users/riannone/other_projects/gdpl/src/polars/expr/expr.py:5742: No types or annotations for parameters ['at']
+/Users/riannone/other_projects/gdpl/src/polars/expr/expr.py:5742: Parameter 'at' does not appear in the function signature
+/Users/riannone/other_projects/gdpl/src/polars/expr/expr.py:5742: Could not parse line ':::'
+/Users/riannone/other_projects/gdpl/src/polars/expr/expr.py:11994: Could not parse line '::: {.callout-note}'
+/Users/riannone/other_projects/gdpl/src/polars/expr/expr.py:11994: No types or annotations for parameters ['This']
+/Users/riannone/other_projects/gdpl/src/polars/expr/expr.py:11994: Parameter 'This' does not appear in the function signature
+/Users/riannone/other_projects/gdpl/src/polars/expr/expr.py:11994: No types or annotations for parameters ['as']
+/Users/riannone/other_projects/gdpl/src/polars/expr/expr.py:11994: Parameter 'as' does not appear in the function signature
+/Users/riannone/other_projects/gdpl/src/polars/expr/expr.py:11994: Could not parse line ':::'
+/Users/riannone/other_projects/gdpl/src/polars/functions/eager.py:111: Could not parse line '::: {.callout-warning title="Deprecated since version 2.0.0"}'
+/Users/riannone/other_projects/gdpl/src/polars/functions/eager.py:111: Could not parse line '`how='horizontal'` already requires equal heights, so `strict` is'
+/Users/riannone/other_projects/gdpl/src/polars/functions/eager.py:111: No types or annotations for parameters ['redundant']
+/Users/riannone/other_projects/gdpl/src/polars/functions/eager.py:111: Parameter 'redundant' does not appear in the function signature
+/Users/riannone/other_projects/gdpl/src/polars/functions/eager.py:111: Could not parse line '`null` instead.'
+/Users/riannone/other_projects/gdpl/src/polars/functions/eager.py:111: Could not parse line ':::'
+/Users/riannone/other_projects/gdpl/src/polars/expr/expr.py:5742: Could not parse line '::: {.callout-warning}'
+/Users/riannone/other_projects/gdpl/src/polars/expr/expr.py:5742: No types or annotations for parameters ['This']
+/Users/riannone/other_projects/gdpl/src/polars/expr/expr.py:5742: Parameter 'This' does not appear in the function signature
+/Users/riannone/other_projects/gdpl/src/polars/expr/expr.py:5742: No types or annotations for parameters ['at']
+/Users/riannone/other_projects/gdpl/src/polars/expr/expr.py:5742: Parameter 'at' does not appear in the function signature
+/Users/riannone/other_projects/gdpl/src/polars/expr/expr.py:5742: Could not parse line ':::'
+/Users/riannone/other_projects/gdpl/src/polars/expr/expr.py:11994: Could not parse line '::: {.callout-note}'
+/Users/riannone/other_projects/gdpl/src/polars/expr/expr.py:11994: No types or annotations for parameters ['This']
+/Users/riannone/other_projects/gdpl/src/polars/expr/expr.py:11994: Parameter 'This' does not appear in the function signature
+/Users/riannone/other_projects/gdpl/src/polars/expr/expr.py:11994: No types or annotations for parameters ['as']
+/Users/riannone/other_projects/gdpl/src/polars/expr/expr.py:11994: Parameter 'as' does not appear in the function signature
+/Users/riannone/other_projects/gdpl/src/polars/expr/expr.py:11994: Could not parse line ':::'
+/Users/riannone/other_projects/gdpl/src/polars/series/series.py:9884: No types or annotations for parameters ['Returns']
+/Users/riannone/other_projects/gdpl/src/polars/series/series.py:9884: Parameter 'Returns' does not appear in the function signature
+/Users/riannone/other_projects/gdpl/src/polars/series/series.py:4262: Could not parse line '::: {.callout-warning}'
+/Users/riannone/other_projects/gdpl/src/polars/series/series.py:4262: No types or annotations for parameters ['This']
+/Users/riannone/other_projects/gdpl/src/polars/series/series.py:4262: Parameter 'This' does not appear in the function signature
+/Users/riannone/other_projects/gdpl/src/polars/series/series.py:4262: No types or annotations for parameters ['at']
+/Users/riannone/other_projects/gdpl/src/polars/series/series.py:4262: Parameter 'at' does not appear in the function signature
+/Users/riannone/other_projects/gdpl/src/polars/series/series.py:4262: Could not parse line ':::'
+/Users/riannone/other_projects/gdpl/src/polars/series/series.py:9899: No types or annotations for parameters ['Returns']
+/Users/riannone/other_projects/gdpl/src/polars/series/series.py:9899: Parameter 'Returns' does not appear in the function signature
+/Users/riannone/other_projects/gdpl/src/polars/series/series.py:3006: Could not parse line '::: {.callout-note}'
+/Users/riannone/other_projects/gdpl/src/polars/series/series.py:3006: No types or annotations for parameters ['This']
+/Users/riannone/other_projects/gdpl/src/polars/series/series.py:3006: Parameter 'This' does not appear in the function signature
+/Users/riannone/other_projects/gdpl/src/polars/series/series.py:3006: No types or annotations for parameters ['as']
+/Users/riannone/other_projects/gdpl/src/polars/series/series.py:3006: Parameter 'as' does not appear in the function signature
+/Users/riannone/other_projects/gdpl/src/polars/series/series.py:3006: Could not parse line ':::'
+/Users/riannone/other_projects/gdpl/src/polars/io/csv/functions.py:310: Could not parse line '::: {.callout-warning}'
+/Users/riannone/other_projects/gdpl/src/polars/io/csv/functions.py:310: No types or annotations for parameters ['This']
+/Users/riannone/other_projects/gdpl/src/polars/io/csv/functions.py:310: Parameter 'This' does not appear in the function signature
+/Users/riannone/other_projects/gdpl/src/polars/io/csv/functions.py:310: No types or annotations for parameters ['at']
+/Users/riannone/other_projects/gdpl/src/polars/io/csv/functions.py:310: Parameter 'at' does not appear in the function signature
+/Users/riannone/other_projects/gdpl/src/polars/io/csv/functions.py:310: Could not parse line ':::'
+/Users/riannone/other_projects/gdpl/src/polars/io/csv/functions.py:310: Could not parse line '::: {.callout-warning}'
+/Users/riannone/other_projects/gdpl/src/polars/io/csv/functions.py:310: No types or annotations for parameters ['This']
+/Users/riannone/other_projects/gdpl/src/polars/io/csv/functions.py:310: Parameter 'This' does not appear in the function signature
+/Users/riannone/other_projects/gdpl/src/polars/io/csv/functions.py:310: No types or annotations for parameters ['at']
+/Users/riannone/other_projects/gdpl/src/polars/io/csv/functions.py:310: Parameter 'at' does not appear in the function signature
+/Users/riannone/other_projects/gdpl/src/polars/io/csv/functions.py:310: Could not parse line ':::'
+/Users/riannone/other_projects/gdpl/src/polars/io/csv/functions.py:310: Could not parse line '::: {.callout-warning}'
+/Users/riannone/other_projects/gdpl/src/polars/io/csv/functions.py:310: No types or annotations for parameters ['This']
+/Users/riannone/other_projects/gdpl/src/polars/io/csv/functions.py:310: Parameter 'This' does not appear in the function signature
+/Users/riannone/other_projects/gdpl/src/polars/io/csv/functions.py:310: No types or annotations for parameters ['at']
+/Users/riannone/other_projects/gdpl/src/polars/io/csv/functions.py:310: Parameter 'at' does not appear in the function signature
+/Users/riannone/other_projects/gdpl/src/polars/io/csv/functions.py:310: Could not parse line ':::'
+/Users/riannone/other_projects/gdpl/src/polars/io/csv/functions.py:310: Could not parse line '::: {.callout-warning}'
+/Users/riannone/other_projects/gdpl/src/polars/io/csv/functions.py:310: No types or annotations for parameters ['This']
+/Users/riannone/other_projects/gdpl/src/polars/io/csv/functions.py:310: Parameter 'This' does not appear in the function signature
+/Users/riannone/other_projects/gdpl/src/polars/io/csv/functions.py:310: No types or annotations for parameters ['at']
+/Users/riannone/other_projects/gdpl/src/polars/io/csv/functions.py:310: Parameter 'at' does not appear in the function signature
+/Users/riannone/other_projects/gdpl/src/polars/io/csv/functions.py:310: Could not parse line ':::'
+/Users/riannone/other_projects/gdpl/src/polars/io/parquet/functions.py:682: Could not parse line '::: {.callout-warning}'
+/Users/riannone/other_projects/gdpl/src/polars/io/parquet/functions.py:682: No types or annotations for parameters ['The']
+/Users/riannone/other_projects/gdpl/src/polars/io/parquet/functions.py:682: Parameter 'The' does not appear in the function signature
+/Users/riannone/other_projects/gdpl/src/polars/io/parquet/functions.py:682: No types or annotations for parameters ['changed']
+/Users/riannone/other_projects/gdpl/src/polars/io/parquet/functions.py:682: Parameter 'changed' does not appear in the function signature
+/Users/riannone/other_projects/gdpl/src/polars/io/parquet/functions.py:682: Could not parse line ':::'
+/Users/riannone/other_projects/gdpl/src/polars/io/parquet/functions.py:682: Could not parse line '::: {.callout-warning}'
+/Users/riannone/other_projects/gdpl/src/polars/io/parquet/functions.py:682: No types or annotations for parameters ['This']
+/Users/riannone/other_projects/gdpl/src/polars/io/parquet/functions.py:682: Parameter 'This' does not appear in the function signature
+/Users/riannone/other_projects/gdpl/src/polars/io/parquet/functions.py:682: No types or annotations for parameters ['at']
+/Users/riannone/other_projects/gdpl/src/polars/io/parquet/functions.py:682: Parameter 'at' does not appear in the function signature
+/Users/riannone/other_projects/gdpl/src/polars/io/parquet/functions.py:682: Could not parse line ':::'
+/Users/riannone/other_projects/gdpl/src/polars/io/parquet/functions.py:682: Could not parse line '::: {.callout-warning}'
+/Users/riannone/other_projects/gdpl/src/polars/io/parquet/functions.py:682: No types or annotations for parameters ['This']
+/Users/riannone/other_projects/gdpl/src/polars/io/parquet/functions.py:682: Parameter 'This' does not appear in the function signature
+/Users/riannone/other_projects/gdpl/src/polars/io/parquet/functions.py:682: No types or annotations for parameters ['at']
+/Users/riannone/other_projects/gdpl/src/polars/io/parquet/functions.py:682: Parameter 'at' does not appear in the function signature
+/Users/riannone/other_projects/gdpl/src/polars/io/parquet/functions.py:682: Could not parse line ':::'
+/Users/riannone/other_projects/gdpl/src/polars/io/parquet/functions.py:682: Could not parse line '::: {.callout-warning}'
+/Users/riannone/other_projects/gdpl/src/polars/io/parquet/functions.py:682: No types or annotations for parameters ['This']
+/Users/riannone/other_projects/gdpl/src/polars/io/parquet/functions.py:682: Parameter 'This' does not appear in the function signature
+/Users/riannone/other_projects/gdpl/src/polars/io/parquet/functions.py:682: No types or annotations for parameters ['at']
+/Users/riannone/other_projects/gdpl/src/polars/io/parquet/functions.py:682: Parameter 'at' does not appear in the function signature
+/Users/riannone/other_projects/gdpl/src/polars/io/parquet/functions.py:682: Could not parse line ':::'
+/Users/riannone/other_projects/gdpl/src/polars/io/parquet/functions.py:682: Could not parse line '::: {.callout-warning}'
+/Users/riannone/other_projects/gdpl/src/polars/io/parquet/functions.py:682: No types or annotations for parameters ['This']
+/Users/riannone/other_projects/gdpl/src/polars/io/parquet/functions.py:682: Parameter 'This' does not appear in the function signature
+/Users/riannone/other_projects/gdpl/src/polars/io/parquet/functions.py:682: No types or annotations for parameters ['at']
+/Users/riannone/other_projects/gdpl/src/polars/io/parquet/functions.py:682: Parameter 'at' does not appear in the function signature
+/Users/riannone/other_projects/gdpl/src/polars/io/parquet/functions.py:682: Could not parse line ':::'
+/Users/riannone/other_projects/gdpl/src/polars/io/parquet/functions.py:682: Could not parse line '::: {.callout-warning}'
+/Users/riannone/other_projects/gdpl/src/polars/io/parquet/functions.py:682: No types or annotations for parameters ['This']
+/Users/riannone/other_projects/gdpl/src/polars/io/parquet/functions.py:682: Parameter 'This' does not appear in the function signature
+/Users/riannone/other_projects/gdpl/src/polars/io/parquet/functions.py:682: No types or annotations for parameters ['at']
+/Users/riannone/other_projects/gdpl/src/polars/io/parquet/functions.py:682: Parameter 'at' does not appear in the function signature
+/Users/riannone/other_projects/gdpl/src/polars/io/parquet/functions.py:682: Could not parse line ':::'
+/Users/riannone/other_projects/gdpl/src/polars/io/parquet/functions.py:682: Could not parse line '::: {.callout-warning}'
+/Users/riannone/other_projects/gdpl/src/polars/io/parquet/functions.py:682: No types or annotations for parameters ['This']
+/Users/riannone/other_projects/gdpl/src/polars/io/parquet/functions.py:682: Parameter 'This' does not appear in the function signature
+/Users/riannone/other_projects/gdpl/src/polars/io/parquet/functions.py:682: No types or annotations for parameters ['at']
+/Users/riannone/other_projects/gdpl/src/polars/io/parquet/functions.py:682: Parameter 'at' does not appear in the function signature
+/Users/riannone/other_projects/gdpl/src/polars/io/parquet/functions.py:682: Could not parse line ':::'
+   [!!] API reference generated (static analysis) (1 warning)                  3.0s
+
+-- Step 18/19 - Build interlinks index -----------------------------------------
+      'Datetime' is ambiguous (polars.Datetime, polars.col.Datetime, polars.lit.Datetime); references to it stay unlinked
+      'Duration' is ambiguous (polars.col.Duration, polars.lit.Duration); references to it stay unlinked
+      'Expr' is ambiguous (polars.Expr, polars.col.Expr, polars.date_range.Expr, polars.lit.Expr); references to it stay unlinked
+      'Expr.__array_ufunc__' is ambiguous (polars.col.Expr.__array_ufunc__, polars.date_range.Expr.__array_ufunc__, polars.lit.Expr.__array_ufunc__); references to it stay unlinked
+      'Expr.abs' is ambiguous (polars.Expr.abs, polars.col.Expr.abs, polars.date_range.Expr.abs, polars.lit.Expr.abs); references to it stay unlinked
+      'Expr.add' is ambiguous (polars.col.Expr.add, polars.date_range.Expr.add, polars.lit.Expr.add); references to it stay unlinked
+      'Expr.alias' is ambiguous (polars.col.Expr.alias, polars.date_range.Expr.alias, polars.lit.Expr.alias); references to it stay unlinked
+      'Expr.all' is ambiguous (polars.col.Expr.all, polars.date_range.Expr.all, polars.lit.Expr.all); references to it stay unlinked
+      'Expr.and_' is ambiguous (polars.col.Expr.and_, polars.date_range.Expr.and_, polars.lit.Expr.and_); references to it stay unlinked
+      'Expr.any' is ambiguous (polars.col.Expr.any, polars.date_range.Expr.any, polars.lit.Expr.any); references to it stay unlinked
+      'Expr.append' is ambiguous (polars.col.Expr.append, polars.date_range.Expr.append, polars.lit.Expr.append); references to it stay unlinked
+      'Expr.approx_n_unique' is ambiguous (polars.col.Expr.approx_n_unique, polars.date_range.Expr.approx_n_unique, polars.lit.Expr.approx_n_unique); references to it stay unlinked
+      'Expr.approx_quantile' is ambiguous (polars.col.Expr.approx_quantile, polars.date_range.Expr.approx_quantile, polars.lit.Expr.approx_quantile); references to it stay unlinked
+      'Expr.arccos' is ambiguous (polars.col.Expr.arccos, polars.date_range.Expr.arccos, polars.lit.Expr.arccos); references to it stay unlinked
+      'Expr.arccosh' is ambiguous (polars.col.Expr.arccosh, polars.date_range.Expr.arccosh, polars.lit.Expr.arccosh); references to it stay unlinked
+      'Expr.arcsin' is ambiguous (polars.col.Expr.arcsin, polars.date_range.Expr.arcsin, polars.lit.Expr.arcsin); references to it stay unlinked
+      'Expr.arcsinh' is ambiguous (polars.col.Expr.arcsinh, polars.date_range.Expr.arcsinh, polars.lit.Expr.arcsinh); references to it stay unlinked
+      'Expr.arctan' is ambiguous (polars.col.Expr.arctan, polars.date_range.Expr.arctan, polars.lit.Expr.arctan); references to it stay unlinked
+      'Expr.arctanh' is ambiguous (polars.col.Expr.arctanh, polars.date_range.Expr.arctanh, polars.lit.Expr.arctanh); references to it stay unlinked
+      'Expr.arg_max' is ambiguous (polars.col.Expr.arg_max, polars.date_range.Expr.arg_max, polars.lit.Expr.arg_max); references to it stay unlinked
+      'Expr.arg_min' is ambiguous (polars.col.Expr.arg_min, polars.date_range.Expr.arg_min, polars.lit.Expr.arg_min); references to it stay unlinked
+      'Expr.arg_sort' is ambiguous (polars.col.Expr.arg_sort, polars.date_range.Expr.arg_sort, polars.lit.Expr.arg_sort); references to it stay unlinked
+      'Expr.arg_true' is ambiguous (polars.col.Expr.arg_true, polars.date_range.Expr.arg_true, polars.lit.Expr.arg_true); references to it stay unlinked
+      'Expr.arg_unique' is ambiguous (polars.col.Expr.arg_unique, polars.date_range.Expr.arg_unique, polars.lit.Expr.arg_unique); references to it stay unlinked
+      'Expr.arr' is ambiguous (polars.col.Expr.arr, polars.date_range.Expr.arr, polars.lit.Expr.arr); references to it stay unlinked
+      'Expr.backward_fill' is ambiguous (polars.col.Expr.backward_fill, polars.date_range.Expr.backward_fill, polars.lit.Expr.backward_fill); references to it stay unlinked
+      'Expr.bin' is ambiguous (polars.col.Expr.bin, polars.date_range.Expr.bin, polars.lit.Expr.bin); references to it stay unlinked
+      'Expr.bin_intervals' is ambiguous (polars.col.Expr.bin_intervals, polars.date_range.Expr.bin_intervals, polars.lit.Expr.bin_intervals); references to it stay unlinked
+      'Expr.bin_quantiles' is ambiguous (polars.col.Expr.bin_quantiles, polars.date_range.Expr.bin_quantiles, polars.lit.Expr.bin_quantiles); references to it stay unlinked
+      'Expr.bin_ranks' is ambiguous (polars.col.Expr.bin_ranks, polars.date_range.Expr.bin_ranks, polars.lit.Expr.bin_ranks); references to it stay unlinked
+      'Expr.bitwise_and' is ambiguous (polars.col.Expr.bitwise_and, polars.date_range.Expr.bitwise_and, polars.lit.Expr.bitwise_and); references to it stay unlinked
+      'Expr.bitwise_count_ones' is ambiguous (polars.col.Expr.bitwise_count_ones, polars.date_range.Expr.bitwise_count_ones, polars.lit.Expr.bitwise_count_ones); references to it stay unlinked
+      'Expr.bitwise_count_zeros' is ambiguous (polars.col.Expr.bitwise_count_zeros, polars.date_range.Expr.bitwise_count_zeros, polars.lit.Expr.bitwise_count_zeros); references to it stay unlinked
+      'Expr.bitwise_leading_ones' is ambiguous (polars.col.Expr.bitwise_leading_ones, polars.date_range.Expr.bitwise_leading_ones, polars.lit.Expr.bitwise_leading_ones); references to it stay unlinked
+      'Expr.bitwise_leading_zeros' is ambiguous (polars.col.Expr.bitwise_leading_zeros, polars.date_range.Expr.bitwise_leading_zeros, polars.lit.Expr.bitwise_leading_zeros); references to it stay unlinked
+      'Expr.bitwise_or' is ambiguous (polars.col.Expr.bitwise_or, polars.date_range.Expr.bitwise_or, polars.lit.Expr.bitwise_or); references to it stay unlinked
+      'Expr.bitwise_trailing_ones' is ambiguous (polars.col.Expr.bitwise_trailing_ones, polars.date_range.Expr.bitwise_trailing_ones, polars.lit.Expr.bitwise_trailing_ones); references to it stay unlinked
+      'Expr.bitwise_trailing_zeros' is ambiguous (polars.col.Expr.bitwise_trailing_zeros, polars.date_range.Expr.bitwise_trailing_zeros, polars.lit.Expr.bitwise_trailing_zeros); references to it stay unlinked
+      'Expr.bitwise_xor' is ambiguous (polars.col.Expr.bitwise_xor, polars.date_range.Expr.bitwise_xor, polars.lit.Expr.bitwise_xor); references to it stay unlinked
+      'Expr.bottom_k' is ambiguous (polars.col.Expr.bottom_k, polars.date_range.Expr.bottom_k, polars.lit.Expr.bottom_k); references to it stay unlinked
+      'Expr.bottom_k_by' is ambiguous (polars.col.Expr.bottom_k_by, polars.date_range.Expr.bottom_k_by, polars.lit.Expr.bottom_k_by); references to it stay unlinked
+      'Expr.cast' is ambiguous (polars.col.Expr.cast, polars.date_range.Expr.cast, polars.lit.Expr.cast); references to it stay unlinked
+      'Expr.cat' is ambiguous (polars.col.Expr.cat, polars.date_range.Expr.cat, polars.lit.Expr.cat); references to it stay unlinked
+      'Expr.cbrt' is ambiguous (polars.col.Expr.cbrt, polars.date_range.Expr.cbrt, polars.lit.Expr.cbrt); references to it stay unlinked
+      'Expr.ceil' is ambiguous (polars.col.Expr.ceil, polars.date_range.Expr.ceil, polars.lit.Expr.ceil); references to it stay unlinked
+      'Expr.clip' is ambiguous (polars.col.Expr.clip, polars.date_range.Expr.clip, polars.lit.Expr.clip); references to it stay unlinked
+      'Expr.cos' is ambiguous (polars.col.Expr.cos, polars.date_range.Expr.cos, polars.lit.Expr.cos); references to it stay unlinked
+      'Expr.cosh' is ambiguous (polars.col.Expr.cosh, polars.date_range.Expr.cosh, polars.lit.Expr.cosh); references to it stay unlinked
+      'Expr.cot' is ambiguous (polars.col.Expr.cot, polars.date_range.Expr.cot, polars.lit.Expr.cot); references to it stay unlinked
+      'Expr.count' is ambiguous (polars.col.Expr.count, polars.date_range.Expr.count, polars.lit.Expr.count); references to it stay unlinked
+      'Expr.cum_count' is ambiguous (polars.col.Expr.cum_count, polars.date_range.Expr.cum_count, polars.lit.Expr.cum_count); references to it stay unlinked
+      'Expr.cum_max' is ambiguous (polars.col.Expr.cum_max, polars.date_range.Expr.cum_max, polars.lit.Expr.cum_max); references to it stay unlinked
+      'Expr.cum_min' is ambiguous (polars.col.Expr.cum_min, polars.date_range.Expr.cum_min, polars.lit.Expr.cum_min); references to it stay unlinked
+      'Expr.cum_prod' is ambiguous (polars.col.Expr.cum_prod, polars.date_range.Expr.cum_prod, polars.lit.Expr.cum_prod); references to it stay unlinked
+      'Expr.cum_sum' is ambiguous (polars.col.Expr.cum_sum, polars.date_range.Expr.cum_sum, polars.lit.Expr.cum_sum); references to it stay unlinked
+      'Expr.cumulative_eval' is ambiguous (polars.col.Expr.cumulative_eval, polars.date_range.Expr.cumulative_eval, polars.lit.Expr.cumulative_eval); references to it stay unlinked
+      'Expr.cut' is ambiguous (polars.col.Expr.cut, polars.date_range.Expr.cut, polars.lit.Expr.cut); references to it stay unlinked
+      'Expr.degrees' is ambiguous (polars.col.Expr.degrees, polars.date_range.Expr.degrees, polars.lit.Expr.degrees); references to it stay unlinked
+      'Expr.deserialize' is ambiguous (polars.col.Expr.deserialize, polars.date_range.Expr.deserialize, polars.lit.Expr.deserialize); references to it stay unlinked
+      'Expr.diff' is ambiguous (polars.col.Expr.diff, polars.date_range.Expr.diff, polars.lit.Expr.diff); references to it stay unlinked
+      'Expr.dot' is ambiguous (polars.col.Expr.dot, polars.date_range.Expr.dot, polars.lit.Expr.dot); references to it stay unlinked
+      'Expr.drop_nans' is ambiguous (polars.col.Expr.drop_nans, polars.date_range.Expr.drop_nans, polars.lit.Expr.drop_nans); references to it stay unlinked
+      'Expr.drop_nulls' is ambiguous (polars.col.Expr.drop_nulls, polars.date_range.Expr.drop_nulls, polars.lit.Expr.drop_nulls); references to it stay unlinked
+      'Expr.dt' is ambiguous (polars.col.Expr.dt, polars.date_range.Expr.dt, polars.lit.Expr.dt); references to it stay unlinked
+      'Expr.entropy' is ambiguous (polars.col.Expr.entropy, polars.date_range.Expr.entropy, polars.lit.Expr.entropy); references to it stay unlinked
+      'Expr.eq' is ambiguous (polars.col.Expr.eq, polars.date_range.Expr.eq, polars.lit.Expr.eq); references to it stay unlinked
+      'Expr.eq_missing' is ambiguous (polars.col.Expr.eq_missing, polars.date_range.Expr.eq_missing, polars.lit.Expr.eq_missing); references to it stay unlinked
+      'Expr.erf' is ambiguous (polars.col.Expr.erf, polars.date_range.Expr.erf, polars.lit.Expr.erf); references to it stay unlinked
+      'Expr.erfc' is ambiguous (polars.col.Expr.erfc, polars.date_range.Expr.erfc, polars.lit.Expr.erfc); references to it stay unlinked
+      'Expr.ewm_mean' is ambiguous (polars.col.Expr.ewm_mean, polars.date_range.Expr.ewm_mean, polars.lit.Expr.ewm_mean); references to it stay unlinked
+      'Expr.ewm_mean_by' is ambiguous (polars.col.Expr.ewm_mean_by, polars.date_range.Expr.ewm_mean_by, polars.lit.Expr.ewm_mean_by); references to it stay unlinked
+      'Expr.ewm_std' is ambiguous (polars.col.Expr.ewm_std, polars.date_range.Expr.ewm_std, polars.lit.Expr.ewm_std); references to it stay unlinked
+      'Expr.ewm_sum' is ambiguous (polars.col.Expr.ewm_sum, polars.date_range.Expr.ewm_sum, polars.lit.Expr.ewm_sum); references to it stay unlinked
+      'Expr.ewm_sum_by' is ambiguous (polars.col.Expr.ewm_sum_by, polars.date_range.Expr.ewm_sum_by, polars.lit.Expr.ewm_sum_by); references to it stay unlinked
+      'Expr.ewm_var' is ambiguous (polars.col.Expr.ewm_var, polars.date_range.Expr.ewm_var, polars.lit.Expr.ewm_var); references to it stay unlinked
+      'Expr.exclude' is ambiguous (polars.col.Expr.exclude, polars.date_range.Expr.exclude, polars.lit.Expr.exclude); references to it stay unlinked
+      'Expr.exp' is ambiguous (polars.col.Expr.exp, polars.date_range.Expr.exp, polars.lit.Expr.exp); references to it stay unlinked
+      'Expr.explode' is ambiguous (polars.col.Expr.explode, polars.date_range.Expr.explode, polars.lit.Expr.explode); references to it stay unlinked
+      'Expr.ext' is ambiguous (polars.col.Expr.ext, polars.date_range.Expr.ext, polars.lit.Expr.ext); references to it stay unlinked
+      'Expr.extend_constant' is ambiguous (polars.col.Expr.extend_constant, polars.date_range.Expr.extend_constant, polars.lit.Expr.extend_constant); references to it stay unlinked
+      'Expr.fill_nan' is ambiguous (polars.col.Expr.fill_nan, polars.date_range.Expr.fill_nan, polars.lit.Expr.fill_nan); references to it stay unlinked
+      'Expr.fill_null' is ambiguous (polars.col.Expr.fill_null, polars.date_range.Expr.fill_null, polars.lit.Expr.fill_null); references to it stay unlinked
+      'Expr.filter' is ambiguous (polars.col.Expr.filter, polars.date_range.Expr.filter, polars.lit.Expr.filter); references to it stay unlinked
+      'Expr.first' is ambiguous (polars.col.Expr.first, polars.date_range.Expr.first, polars.lit.Expr.first); references to it stay unlinked
+      'Expr.floor' is ambiguous (polars.col.Expr.floor, polars.date_range.Expr.floor, polars.lit.Expr.floor); references to it stay unlinked
+      'Expr.floordiv' is ambiguous (polars.col.Expr.floordiv, polars.date_range.Expr.floordiv, polars.lit.Expr.floordiv); references to it stay unlinked
+      'Expr.forward_fill' is ambiguous (polars.col.Expr.forward_fill, polars.date_range.Expr.forward_fill, polars.lit.Expr.forward_fill); references to it stay unlinked
+      'Expr.gather' is ambiguous (polars.col.Expr.gather, polars.date_range.Expr.gather, polars.lit.Expr.gather); references to it stay unlinked
+      'Expr.gather_every' is ambiguous (polars.col.Expr.gather_every, polars.date_range.Expr.gather_every, polars.lit.Expr.gather_every); references to it stay unlinked
+      'Expr.ge' is ambiguous (polars.col.Expr.ge, polars.date_range.Expr.ge, polars.lit.Expr.ge); references to it stay unlinked
+      'Expr.get' is ambiguous (polars.col.Expr.get, polars.date_range.Expr.get, polars.lit.Expr.get); references to it stay unlinked
+      'Expr.gt' is ambiguous (polars.col.Expr.gt, polars.date_range.Expr.gt, polars.lit.Expr.gt); references to it stay unlinked
+      'Expr.has_nulls' is ambiguous (polars.col.Expr.has_nulls, polars.date_range.Expr.has_nulls, polars.lit.Expr.has_nulls); references to it stay unlinked
+      'Expr.hash' is ambiguous (polars.col.Expr.hash, polars.date_range.Expr.hash, polars.lit.Expr.hash); references to it stay unlinked
+      'Expr.head' is ambiguous (polars.col.Expr.head, polars.date_range.Expr.head, polars.lit.Expr.head); references to it stay unlinked
+      'Expr.hist' is ambiguous (polars.col.Expr.hist, polars.date_range.Expr.hist, polars.lit.Expr.hist); references to it stay unlinked
+      'Expr.implode' is ambiguous (polars.col.Expr.implode, polars.date_range.Expr.implode, polars.lit.Expr.implode); references to it stay unlinked
+      'Expr.index_of' is ambiguous (polars.col.Expr.index_of, polars.date_range.Expr.index_of, polars.lit.Expr.index_of); references to it stay unlinked
+      'Expr.inspect' is ambiguous (polars.col.Expr.inspect, polars.date_range.Expr.inspect, polars.lit.Expr.inspect); references to it stay unlinked
+      'Expr.interpolate' is ambiguous (polars.col.Expr.interpolate, polars.date_range.Expr.interpolate, polars.lit.Expr.interpolate); references to it stay unlinked
+      'Expr.interpolate_by' is ambiguous (polars.col.Expr.interpolate_by, polars.date_range.Expr.interpolate_by, polars.lit.Expr.interpolate_by); references to it stay unlinked
+      'Expr.is_between' is ambiguous (polars.col.Expr.is_between, polars.date_range.Expr.is_between, polars.lit.Expr.is_between); references to it stay unlinked
+      'Expr.is_close' is ambiguous (polars.col.Expr.is_close, polars.date_range.Expr.is_close, polars.lit.Expr.is_close); references to it stay unlinked
+      'Expr.is_duplicated' is ambiguous (polars.col.Expr.is_duplicated, polars.date_range.Expr.is_duplicated, polars.lit.Expr.is_duplicated); references to it stay unlinked
+      'Expr.is_empty' is ambiguous (polars.col.Expr.is_empty, polars.date_range.Expr.is_empty, polars.lit.Expr.is_empty); references to it stay unlinked
+      'Expr.is_finite' is ambiguous (polars.col.Expr.is_finite, polars.date_range.Expr.is_finite, polars.lit.Expr.is_finite); references to it stay unlinked
+      'Expr.is_first_distinct' is ambiguous (polars.col.Expr.is_first_distinct, polars.date_range.Expr.is_first_distinct, polars.lit.Expr.is_first_distinct); references to it stay unlinked
+      'Expr.is_in' is ambiguous (polars.col.Expr.is_in, polars.date_range.Expr.is_in, polars.lit.Expr.is_in); references to it stay unlinked
+      'Expr.is_infinite' is ambiguous (polars.col.Expr.is_infinite, polars.date_range.Expr.is_infinite, polars.lit.Expr.is_infinite); references to it stay unlinked
+      'Expr.is_last_distinct' is ambiguous (polars.col.Expr.is_last_distinct, polars.date_range.Expr.is_last_distinct, polars.lit.Expr.is_last_distinct); references to it stay unlinked
+      'Expr.is_nan' is ambiguous (polars.col.Expr.is_nan, polars.date_range.Expr.is_nan, polars.lit.Expr.is_nan); references to it stay unlinked
+      'Expr.is_not_nan' is ambiguous (polars.col.Expr.is_not_nan, polars.date_range.Expr.is_not_nan, polars.lit.Expr.is_not_nan); references to it stay unlinked
+      'Expr.is_not_null' is ambiguous (polars.col.Expr.is_not_null, polars.date_range.Expr.is_not_null, polars.lit.Expr.is_not_null); references to it stay unlinked
+      'Expr.is_null' is ambiguous (polars.col.Expr.is_null, polars.date_range.Expr.is_null, polars.lit.Expr.is_null); references to it stay unlinked
+      'Expr.is_sorted' is ambiguous (polars.col.Expr.is_sorted, polars.date_range.Expr.is_sorted, polars.lit.Expr.is_sorted); references to it stay unlinked
+      'Expr.is_unique' is ambiguous (polars.col.Expr.is_unique, polars.date_range.Expr.is_unique, polars.lit.Expr.is_unique); references to it stay unlinked
+      'Expr.item' is ambiguous (polars.col.Expr.item, polars.date_range.Expr.item, polars.lit.Expr.item); references to it stay unlinked
+      'Expr.kurtosis' is ambiguous (polars.col.Expr.kurtosis, polars.date_range.Expr.kurtosis, polars.lit.Expr.kurtosis); references to it stay unlinked
+      'Expr.last' is ambiguous (polars.col.Expr.last, polars.date_range.Expr.last, polars.lit.Expr.last); references to it stay unlinked
+      'Expr.le' is ambiguous (polars.col.Expr.le, polars.date_range.Expr.le, polars.lit.Expr.le); references to it stay unlinked
+      'Expr.len' is ambiguous (polars.col.Expr.len, polars.date_range.Expr.len, polars.lit.Expr.len); references to it stay unlinked
+      'Expr.limit' is ambiguous (polars.col.Expr.limit, polars.date_range.Expr.limit, polars.lit.Expr.limit); references to it stay unlinked
+      'Expr.list' is ambiguous (polars.col.Expr.list, polars.date_range.Expr.list, polars.lit.Expr.list); references to it stay unlinked
+      'Expr.log' is ambiguous (polars.col.Expr.log, polars.date_range.Expr.log, polars.lit.Expr.log); references to it stay unlinked
+      'Expr.log10' is ambiguous (polars.col.Expr.log10, polars.date_range.Expr.log10, polars.lit.Expr.log10); references to it stay unlinked
+      'Expr.log1p' is ambiguous (polars.col.Expr.log1p, polars.date_range.Expr.log1p, polars.lit.Expr.log1p); references to it stay unlinked
+      'Expr.lower_bound' is ambiguous (polars.col.Expr.lower_bound, polars.date_range.Expr.lower_bound, polars.lit.Expr.lower_bound); references to it stay unlinked
+      'Expr.lt' is ambiguous (polars.col.Expr.lt, polars.date_range.Expr.lt, polars.lit.Expr.lt); references to it stay unlinked
+      'Expr.map' is ambiguous (polars.col.Expr.map, polars.date_range.Expr.map, polars.lit.Expr.map); references to it stay unlinked
+      'Expr.map_batches' is ambiguous (polars.col.Expr.map_batches, polars.date_range.Expr.map_batches, polars.lit.Expr.map_batches); references to it stay unlinked
+      'Expr.map_elements' is ambiguous (polars.col.Expr.map_elements, polars.date_range.Expr.map_elements, polars.lit.Expr.map_elements); references to it stay unlinked
+      'Expr.max' is ambiguous (polars.col.Expr.max, polars.date_range.Expr.max, polars.lit.Expr.max); references to it stay unlinked
+      'Expr.max_by' is ambiguous (polars.col.Expr.max_by, polars.date_range.Expr.max_by, polars.lit.Expr.max_by); references to it stay unlinked
+      'Expr.mean' is ambiguous (polars.col.Expr.mean, polars.date_range.Expr.mean, polars.lit.Expr.mean); references to it stay unlinked
+      'Expr.median' is ambiguous (polars.col.Expr.median, polars.date_range.Expr.median, polars.lit.Expr.median); references to it stay unlinked
+      'Expr.meta' is ambiguous (polars.col.Expr.meta, polars.date_range.Expr.meta, polars.lit.Expr.meta); references to it stay unlinked
+      'Expr.min' is ambiguous (polars.col.Expr.min, polars.date_range.Expr.min, polars.lit.Expr.min); references to it stay unlinked
+      'Expr.min_by' is ambiguous (polars.col.Expr.min_by, polars.date_range.Expr.min_by, polars.lit.Expr.min_by); references to it stay unlinked
+      'Expr.mod' is ambiguous (polars.col.Expr.mod, polars.date_range.Expr.mod, polars.lit.Expr.mod); references to it stay unlinked
+      'Expr.mode' is ambiguous (polars.col.Expr.mode, polars.date_range.Expr.mode, polars.lit.Expr.mode); references to it stay unlinked
+      'Expr.mul' is ambiguous (polars.col.Expr.mul, polars.date_range.Expr.mul, polars.lit.Expr.mul); references to it stay unlinked
+      'Expr.n_unique' is ambiguous (polars.col.Expr.n_unique, polars.date_range.Expr.n_unique, polars.lit.Expr.n_unique); references to it stay unlinked
+      'Expr.name' is ambiguous (polars.col.Expr.name, polars.date_range.Expr.name, polars.lit.Expr.name); references to it stay unlinked
+      'Expr.nan_max' is ambiguous (polars.col.Expr.nan_max, polars.date_range.Expr.nan_max, polars.lit.Expr.nan_max); references to it stay unlinked
+      'Expr.nan_min' is ambiguous (polars.col.Expr.nan_min, polars.date_range.Expr.nan_min, polars.lit.Expr.nan_min); references to it stay unlinked
+      'Expr.ne' is ambiguous (polars.col.Expr.ne, polars.date_range.Expr.ne, polars.lit.Expr.ne); references to it stay unlinked
+      'Expr.ne_missing' is ambiguous (polars.col.Expr.ne_missing, polars.date_range.Expr.ne_missing, polars.lit.Expr.ne_missing); references to it stay unlinked
+      'Expr.neg' is ambiguous (polars.col.Expr.neg, polars.date_range.Expr.neg, polars.lit.Expr.neg); references to it stay unlinked
+      'Expr.not_' is ambiguous (polars.col.Expr.not_, polars.date_range.Expr.not_, polars.lit.Expr.not_); references to it stay unlinked
+      'Expr.null_count' is ambiguous (polars.col.Expr.null_count, polars.date_range.Expr.null_count, polars.lit.Expr.null_count); references to it stay unlinked
+      'Expr.or_' is ambiguous (polars.col.Expr.or_, polars.date_range.Expr.or_, polars.lit.Expr.or_); references to it stay unlinked
+      'Expr.over' is ambiguous (polars.Expr.over, polars.col.Expr.over, polars.date_range.Expr.over, polars.lit.Expr.over); references to it stay unlinked
+      'Expr.pct_change' is ambiguous (polars.col.Expr.pct_change, polars.date_range.Expr.pct_change, polars.lit.Expr.pct_change); references to it stay unlinked
+      'Expr.peak_max' is ambiguous (polars.col.Expr.peak_max, polars.date_range.Expr.peak_max, polars.lit.Expr.peak_max); references to it stay unlinked
+      'Expr.peak_min' is ambiguous (polars.col.Expr.peak_min, polars.date_range.Expr.peak_min, polars.lit.Expr.peak_min); references to it stay unlinked
+      'Expr.pipe' is ambiguous (polars.col.Expr.pipe, polars.date_range.Expr.pipe, polars.lit.Expr.pipe); references to it stay unlinked
+      'Expr.pipe_with_dtype' is ambiguous (polars.col.Expr.pipe_with_dtype, polars.date_range.Expr.pipe_with_dtype, polars.lit.Expr.pipe_with_dtype); references to it stay unlinked
+      'Expr.pow' is ambiguous (polars.col.Expr.pow, polars.date_range.Expr.pow, polars.lit.Expr.pow); references to it stay unlinked
+      'Expr.product' is ambiguous (polars.col.Expr.product, polars.date_range.Expr.product, polars.lit.Expr.product); references to it stay unlinked
+      'Expr.qcut' is ambiguous (polars.col.Expr.qcut, polars.date_range.Expr.qcut, polars.lit.Expr.qcut); references to it stay unlinked
+      'Expr.quantile' is ambiguous (polars.col.Expr.quantile, polars.date_range.Expr.quantile, polars.lit.Expr.quantile); references to it stay unlinked
+      'Expr.radians' is ambiguous (polars.col.Expr.radians, polars.date_range.Expr.radians, polars.lit.Expr.radians); references to it stay unlinked
+      'Expr.rank' is ambiguous (polars.col.Expr.rank, polars.date_range.Expr.rank, polars.lit.Expr.rank); references to it stay unlinked
+      'Expr.reinterpret' is ambiguous (polars.col.Expr.reinterpret, polars.date_range.Expr.reinterpret, polars.lit.Expr.reinterpret); references to it stay unlinked
+      'Expr.repeat_by' is ambiguous (polars.col.Expr.repeat_by, polars.date_range.Expr.repeat_by, polars.lit.Expr.repeat_by); references to it stay unlinked
+      'Expr.replace' is ambiguous (polars.col.Expr.replace, polars.date_range.Expr.replace, polars.lit.Expr.replace); references to it stay unlinked
+      'Expr.replace_strict' is ambiguous (polars.col.Expr.replace_strict, polars.date_range.Expr.replace_strict, polars.lit.Expr.replace_strict); references to it stay unlinked
+      'Expr.reshape' is ambiguous (polars.col.Expr.reshape, polars.date_range.Expr.reshape, polars.lit.Expr.reshape); references to it stay unlinked
+      'Expr.reverse' is ambiguous (polars.col.Expr.reverse, polars.date_range.Expr.reverse, polars.lit.Expr.reverse); references to it stay unlinked
+      'Expr.rle' is ambiguous (polars.col.Expr.rle, polars.date_range.Expr.rle, polars.lit.Expr.rle); references to it stay unlinked
+      'Expr.rle_id' is ambiguous (polars.col.Expr.rle_id, polars.date_range.Expr.rle_id, polars.lit.Expr.rle_id); references to it stay unlinked
+      'Expr.rolling' is ambiguous (polars.col.Expr.rolling, polars.date_range.Expr.rolling, polars.lit.Expr.rolling); references to it stay unlinked
+      'Expr.rolling_kurtosis' is ambiguous (polars.col.Expr.rolling_kurtosis, polars.date_range.Expr.rolling_kurtosis, polars.lit.Expr.rolling_kurtosis); references to it stay unlinked
+      'Expr.rolling_map' is ambiguous (polars.col.Expr.rolling_map, polars.date_range.Expr.rolling_map, polars.lit.Expr.rolling_map); references to it stay unlinked
+      'Expr.rolling_max' is ambiguous (polars.col.Expr.rolling_max, polars.date_range.Expr.rolling_max, polars.lit.Expr.rolling_max); references to it stay unlinked
+      'Expr.rolling_max_by' is ambiguous (polars.col.Expr.rolling_max_by, polars.date_range.Expr.rolling_max_by, polars.lit.Expr.rolling_max_by); references to it stay unlinked
+      'Expr.rolling_mean' is ambiguous (polars.col.Expr.rolling_mean, polars.date_range.Expr.rolling_mean, polars.lit.Expr.rolling_mean); references to it stay unlinked
+      'Expr.rolling_mean_by' is ambiguous (polars.col.Expr.rolling_mean_by, polars.date_range.Expr.rolling_mean_by, polars.lit.Expr.rolling_mean_by); references to it stay unlinked
+      'Expr.rolling_median' is ambiguous (polars.col.Expr.rolling_median, polars.date_range.Expr.rolling_median, polars.lit.Expr.rolling_median); references to it stay unlinked
+      'Expr.rolling_median_by' is ambiguous (polars.col.Expr.rolling_median_by, polars.date_range.Expr.rolling_median_by, polars.lit.Expr.rolling_median_by); references to it stay unlinked
+      'Expr.rolling_min' is ambiguous (polars.col.Expr.rolling_min, polars.date_range.Expr.rolling_min, polars.lit.Expr.rolling_min); references to it stay unlinked
+      'Expr.rolling_min_by' is ambiguous (polars.col.Expr.rolling_min_by, polars.date_range.Expr.rolling_min_by, polars.lit.Expr.rolling_min_by); references to it stay unlinked
+      'Expr.rolling_quantile' is ambiguous (polars.col.Expr.rolling_quantile, polars.date_range.Expr.rolling_quantile, polars.lit.Expr.rolling_quantile); references to it stay unlinked
+      'Expr.rolling_quantile_by' is ambiguous (polars.col.Expr.rolling_quantile_by, polars.date_range.Expr.rolling_quantile_by, polars.lit.Expr.rolling_quantile_by); references to it stay unlinked
+      'Expr.rolling_rank' is ambiguous (polars.col.Expr.rolling_rank, polars.date_range.Expr.rolling_rank, polars.lit.Expr.rolling_rank); references to it stay unlinked
+      'Expr.rolling_rank_by' is ambiguous (polars.col.Expr.rolling_rank_by, polars.date_range.Expr.rolling_rank_by, polars.lit.Expr.rolling_rank_by); references to it stay unlinked
+      'Expr.rolling_skew' is ambiguous (polars.col.Expr.rolling_skew, polars.date_range.Expr.rolling_skew, polars.lit.Expr.rolling_skew); references to it stay unlinked
+      'Expr.rolling_std' is ambiguous (polars.col.Expr.rolling_std, polars.date_range.Expr.rolling_std, polars.lit.Expr.rolling_std); references to it stay unlinked
+      'Expr.rolling_std_by' is ambiguous (polars.col.Expr.rolling_std_by, polars.date_range.Expr.rolling_std_by, polars.lit.Expr.rolling_std_by); references to it stay unlinked
+      'Expr.rolling_sum' is ambiguous (polars.col.Expr.rolling_sum, polars.date_range.Expr.rolling_sum, polars.lit.Expr.rolling_sum); references to it stay unlinked
+      'Expr.rolling_sum_by' is ambiguous (polars.col.Expr.rolling_sum_by, polars.date_range.Expr.rolling_sum_by, polars.lit.Expr.rolling_sum_by); references to it stay unlinked
+      'Expr.rolling_var' is ambiguous (polars.col.Expr.rolling_var, polars.date_range.Expr.rolling_var, polars.lit.Expr.rolling_var); references to it stay unlinked
+      'Expr.rolling_var_by' is ambiguous (polars.col.Expr.rolling_var_by, polars.date_range.Expr.rolling_var_by, polars.lit.Expr.rolling_var_by); references to it stay unlinked
+      'Expr.round' is ambiguous (polars.col.Expr.round, polars.date_range.Expr.round, polars.lit.Expr.round); references to it stay unlinked
+      'Expr.round_sig_figs' is ambiguous (polars.col.Expr.round_sig_figs, polars.date_range.Expr.round_sig_figs, polars.lit.Expr.round_sig_figs); references to it stay unlinked
+      'Expr.sample' is ambiguous (polars.col.Expr.sample, polars.date_range.Expr.sample, polars.lit.Expr.sample); references to it stay unlinked
+      'Expr.search_sorted' is ambiguous (polars.col.Expr.search_sorted, polars.date_range.Expr.search_sorted, polars.lit.Expr.search_sorted); references to it stay unlinked
+      'Expr.set_sorted' is ambiguous (polars.col.Expr.set_sorted, polars.date_range.Expr.set_sorted, polars.lit.Expr.set_sorted); references to it stay unlinked
+      'Expr.shift' is ambiguous (polars.col.Expr.shift, polars.date_range.Expr.shift, polars.lit.Expr.shift); references to it stay unlinked
+      'Expr.shuffle' is ambiguous (polars.col.Expr.shuffle, polars.date_range.Expr.shuffle, polars.lit.Expr.shuffle); references to it stay unlinked
+      'Expr.sign' is ambiguous (polars.col.Expr.sign, polars.date_range.Expr.sign, polars.lit.Expr.sign); references to it stay unlinked
+      'Expr.sin' is ambiguous (polars.col.Expr.sin, polars.date_range.Expr.sin, polars.lit.Expr.sin); references to it stay unlinked
+      'Expr.sinh' is ambiguous (polars.col.Expr.sinh, polars.date_range.Expr.sinh, polars.lit.Expr.sinh); references to it stay unlinked
+      'Expr.skew' is ambiguous (polars.col.Expr.skew, polars.date_range.Expr.skew, polars.lit.Expr.skew); references to it stay unlinked
+      'Expr.slice' is ambiguous (polars.col.Expr.slice, polars.date_range.Expr.slice, polars.lit.Expr.slice); references to it stay unlinked
+      'Expr.sort' is ambiguous (polars.col.Expr.sort, polars.date_range.Expr.sort, polars.lit.Expr.sort); references to it stay unlinked
+      'Expr.sort_by' is ambiguous (polars.col.Expr.sort_by, polars.date_range.Expr.sort_by, polars.lit.Expr.sort_by); references to it stay unlinked
+      'Expr.sqrt' is ambiguous (polars.col.Expr.sqrt, polars.date_range.Expr.sqrt, polars.lit.Expr.sqrt); references to it stay unlinked
+      'Expr.std' is ambiguous (polars.col.Expr.std, polars.date_range.Expr.std, polars.lit.Expr.std); references to it stay unlinked
+      'Expr.str' is ambiguous (polars.col.Expr.str, polars.date_range.Expr.str, polars.lit.Expr.str); references to it stay unlinked
+      'Expr.struct' is ambiguous (polars.col.Expr.struct, polars.date_range.Expr.struct, polars.lit.Expr.struct); references to it stay unlinked
+      'Expr.sub' is ambiguous (polars.col.Expr.sub, polars.date_range.Expr.sub, polars.lit.Expr.sub); references to it stay unlinked
+      'Expr.sum' is ambiguous (polars.col.Expr.sum, polars.date_range.Expr.sum, polars.lit.Expr.sum); references to it stay unlinked
+      'Expr.tail' is ambiguous (polars.col.Expr.tail, polars.date_range.Expr.tail, polars.lit.Expr.tail); references to it stay unlinked
+      'Expr.tan' is ambiguous (polars.col.Expr.tan, polars.date_range.Expr.tan, polars.lit.Expr.tan); references to it stay unlinked
+      'Expr.tanh' is ambiguous (polars.col.Expr.tanh, polars.date_range.Expr.tanh, polars.lit.Expr.tanh); references to it stay unlinked
+      'Expr.to_physical' is ambiguous (polars.col.Expr.to_physical, polars.date_range.Expr.to_physical, polars.lit.Expr.to_physical); references to it stay unlinked
+      'Expr.top_k' is ambiguous (polars.col.Expr.top_k, polars.date_range.Expr.top_k, polars.lit.Expr.top_k); references to it stay unlinked
+      'Expr.top_k_by' is ambiguous (polars.col.Expr.top_k_by, polars.date_range.Expr.top_k_by, polars.lit.Expr.top_k_by); references to it stay unlinked
+      'Expr.truediv' is ambiguous (polars.col.Expr.truediv, polars.date_range.Expr.truediv, polars.lit.Expr.truediv); references to it stay unlinked
+      'Expr.truncate' is ambiguous (polars.col.Expr.truncate, polars.date_range.Expr.truncate, polars.lit.Expr.truncate); references to it stay unlinked
+      'Expr.unique' is ambiguous (polars.col.Expr.unique, polars.date_range.Expr.unique, polars.lit.Expr.unique); references to it stay unlinked
+      'Expr.unique_counts' is ambiguous (polars.col.Expr.unique_counts, polars.date_range.Expr.unique_counts, polars.lit.Expr.unique_counts); references to it stay unlinked
+      'Expr.upper_bound' is ambiguous (polars.col.Expr.upper_bound, polars.date_range.Expr.upper_bound, polars.lit.Expr.upper_bound); references to it stay unlinked
+      'Expr.value_counts' is ambiguous (polars.col.Expr.value_counts, polars.date_range.Expr.value_counts, polars.lit.Expr.value_counts); references to it stay unlinked
+      'Expr.var' is ambiguous (polars.col.Expr.var, polars.date_range.Expr.var, polars.lit.Expr.var); references to it stay unlinked
+      'Expr.xor' is ambiguous (polars.col.Expr.xor, polars.date_range.Expr.xor, polars.lit.Expr.xor); references to it stay unlinked
+      'PolarsDataType' is ambiguous (polars.col.PolarsDataType, polars.lit.PolarsDataType); references to it stay unlinked
+      '__array_ufunc__' is ambiguous (polars.col.Expr.__array_ufunc__, polars.date_range.Expr.__array_ufunc__, polars.date_range.Series.__array_ufunc__, polars.lit.Expr.__array_ufunc__); references to it stay unlinked
+      'abs' is ambiguous (polars.Expr.abs, polars.col.Expr.abs, polars.date_range.Expr.abs, polars.date_range.Series.abs, polars.lit.Expr.abs); references to it stay unlinked
+      'add' is ambiguous (polars.col.Expr.add, polars.date_range.Expr.add, polars.lit.Expr.add); references to it stay unlinked
+      'alias' is ambiguous (polars.col.Expr.alias, polars.date_range.Expr.alias, polars.date_range.Series.alias, polars.lit.Expr.alias); references to it stay unlinked
+      'all' is ambiguous (polars.col.Expr.all, polars.date_range.Expr.all, polars.date_range.Series.all, polars.lit.Expr.all); references to it stay unlinked
+      'and_' is ambiguous (polars.col.Expr.and_, polars.date_range.Expr.and_, polars.lit.Expr.and_); references to it stay unlinked
+      'any' is ambiguous (polars.col.Expr.any, polars.date_range.Expr.any, polars.date_range.Series.any, polars.lit.Expr.any); references to it stay unlinked
+      'append' is ambiguous (polars.col.Expr.append, polars.date_range.Expr.append, polars.date_range.Series.append, polars.lit.Expr.append); references to it stay unlinked
+      'approx_n_unique' is ambiguous (polars.col.Expr.approx_n_unique, polars.date_range.Expr.approx_n_unique, polars.date_range.Series.approx_n_unique, polars.lit.Expr.approx_n_unique); references to it stay unlinked
+      'approx_quantile' is ambiguous (polars.col.Expr.approx_quantile, polars.date_range.Expr.approx_quantile, polars.date_range.Series.approx_quantile, polars.lit.Expr.approx_quantile); references to it stay unlinked
+      'arccos' is ambiguous (polars.col.Expr.arccos, polars.date_range.Expr.arccos, polars.date_range.Series.arccos, polars.lit.Expr.arccos); references to it stay unlinked
+      'arccosh' is ambiguous (polars.col.Expr.arccosh, polars.date_range.Expr.arccosh, polars.date_range.Series.arccosh, polars.lit.Expr.arccosh); references to it stay unlinked
+      'arcsin' is ambiguous (polars.col.Expr.arcsin, polars.date_range.Expr.arcsin, polars.date_range.Series.arcsin, polars.lit.Expr.arcsin); references to it stay unlinked
+      'arcsinh' is ambiguous (polars.col.Expr.arcsinh, polars.date_range.Expr.arcsinh, polars.date_range.Series.arcsinh, polars.lit.Expr.arcsinh); references to it stay unlinked
+      'arctan' is ambiguous (polars.col.Expr.arctan, polars.date_range.Expr.arctan, polars.date_range.Series.arctan, polars.lit.Expr.arctan); references to it stay unlinked
+      'arctanh' is ambiguous (polars.col.Expr.arctanh, polars.date_range.Expr.arctanh, polars.date_range.Series.arctanh, polars.lit.Expr.arctanh); references to it stay unlinked
+      'arg_max' is ambiguous (polars.col.Expr.arg_max, polars.date_range.Expr.arg_max, polars.date_range.Series.arg_max, polars.lit.Expr.arg_max); references to it stay unlinked
+      'arg_min' is ambiguous (polars.col.Expr.arg_min, polars.date_range.Expr.arg_min, polars.date_range.Series.arg_min, polars.lit.Expr.arg_min); references to it stay unlinked
+      'arg_sort' is ambiguous (polars.col.Expr.arg_sort, polars.date_range.Expr.arg_sort, polars.date_range.Series.arg_sort, polars.lit.Expr.arg_sort); references to it stay unlinked
+      'arg_true' is ambiguous (polars.col.Expr.arg_true, polars.date_range.Expr.arg_true, polars.date_range.Series.arg_true, polars.lit.Expr.arg_true); references to it stay unlinked
+      'arg_unique' is ambiguous (polars.col.Expr.arg_unique, polars.date_range.Expr.arg_unique, polars.date_range.Series.arg_unique, polars.lit.Expr.arg_unique); references to it stay unlinked
+      'arr' is ambiguous (polars.col.Expr.arr, polars.date_range.Expr.arr, polars.date_range.Series.arr, polars.lit.DataTypeExpr.arr, polars.lit.Expr.arr); references to it stay unlinked
+      'backward_fill' is ambiguous (polars.col.Expr.backward_fill, polars.date_range.Expr.backward_fill, polars.date_range.Series.backward_fill, polars.lit.Expr.backward_fill); references to it stay unlinked
+      'bin' is ambiguous (polars.col.Expr.bin, polars.date_range.Expr.bin, polars.date_range.Series.bin, polars.lit.Expr.bin); references to it stay unlinked
+      'bin_intervals' is ambiguous (polars.col.Expr.bin_intervals, polars.date_range.Expr.bin_intervals, polars.date_range.Series.bin_intervals, polars.lit.Expr.bin_intervals); references to it stay unlinked
+      'bin_quantiles' is ambiguous (polars.col.Expr.bin_quantiles, polars.date_range.Expr.bin_quantiles, polars.date_range.Series.bin_quantiles, polars.lit.Expr.bin_quantiles); references to it stay unlinked
+      'bin_ranks' is ambiguous (polars.col.Expr.bin_ranks, polars.date_range.Expr.bin_ranks, polars.date_range.Series.bin_ranks, polars.lit.Expr.bin_ranks); references to it stay unlinked
+      'bitwise_and' is ambiguous (polars.col.Expr.bitwise_and, polars.date_range.Expr.bitwise_and, polars.date_range.Series.bitwise_and, polars.lit.Expr.bitwise_and); references to it stay unlinked
+      'bitwise_count_ones' is ambiguous (polars.col.Expr.bitwise_count_ones, polars.date_range.Expr.bitwise_count_ones, polars.date_range.Series.bitwise_count_ones, polars.lit.Expr.bitwise_count_ones); references to it stay unlinked
+      'bitwise_count_zeros' is ambiguous (polars.col.Expr.bitwise_count_zeros, polars.date_range.Expr.bitwise_count_zeros, polars.date_range.Series.bitwise_count_zeros, polars.lit.Expr.bitwise_count_zeros); references to it stay unlinked
+      'bitwise_leading_ones' is ambiguous (polars.col.Expr.bitwise_leading_ones, polars.date_range.Expr.bitwise_leading_ones, polars.date_range.Series.bitwise_leading_ones, polars.lit.Expr.bitwise_leading_ones); references to it stay unlinked
+      'bitwise_leading_zeros' is ambiguous (polars.col.Expr.bitwise_leading_zeros, polars.date_range.Expr.bitwise_leading_zeros, polars.date_range.Series.bitwise_leading_zeros, polars.lit.Expr.bitwise_leading_zeros); references to it stay unlinked
+      'bitwise_or' is ambiguous (polars.col.Expr.bitwise_or, polars.date_range.Expr.bitwise_or, polars.date_range.Series.bitwise_or, polars.lit.Expr.bitwise_or); references to it stay unlinked
+      'bitwise_trailing_ones' is ambiguous (polars.col.Expr.bitwise_trailing_ones, polars.date_range.Expr.bitwise_trailing_ones, polars.date_range.Series.bitwise_trailing_ones, polars.lit.Expr.bitwise_trailing_ones); references to it stay unlinked
+      'bitwise_trailing_zeros' is ambiguous (polars.col.Expr.bitwise_trailing_zeros, polars.date_range.Expr.bitwise_trailing_zeros, polars.date_range.Series.bitwise_trailing_zeros, polars.lit.Expr.bitwise_trailing_zeros); references to it stay unlinked
+      'bitwise_xor' is ambiguous (polars.col.Expr.bitwise_xor, polars.date_range.Expr.bitwise_xor, polars.date_range.Series.bitwise_xor, polars.lit.Expr.bitwise_xor); references to it stay unlinked
+      'bottom_k' is ambiguous (polars.col.Expr.bottom_k, polars.date_range.Expr.bottom_k, polars.date_range.Series.bottom_k, polars.lit.Expr.bottom_k); references to it stay unlinked
+      'bottom_k_by' is ambiguous (polars.col.Expr.bottom_k_by, polars.date_range.Expr.bottom_k_by, polars.date_range.Series.bottom_k_by, polars.lit.Expr.bottom_k_by); references to it stay unlinked
+      'cast' is ambiguous (polars.col.Expr.cast, polars.date_range.Expr.cast, polars.date_range.Series.cast, polars.lit.Expr.cast); references to it stay unlinked
+      'cat' is ambiguous (polars.col.Expr.cat, polars.date_range.Expr.cat, polars.date_range.Series.cat, polars.lit.Expr.cat); references to it stay unlinked
+      'cbrt' is ambiguous (polars.col.Expr.cbrt, polars.date_range.Expr.cbrt, polars.date_range.Series.cbrt, polars.lit.Expr.cbrt); references to it stay unlinked
+      'ceil' is ambiguous (polars.col.Expr.ceil, polars.date_range.Expr.ceil, polars.date_range.Series.ceil, polars.lit.Expr.ceil); references to it stay unlinked
+      'clip' is ambiguous (polars.col.Expr.clip, polars.date_range.Expr.clip, polars.date_range.Series.clip, polars.lit.Expr.clip); references to it stay unlinked
+      'cos' is ambiguous (polars.col.Expr.cos, polars.date_range.Expr.cos, polars.date_range.Series.cos, polars.lit.Expr.cos); references to it stay unlinked
+      'cosh' is ambiguous (polars.col.Expr.cosh, polars.date_range.Expr.cosh, polars.date_range.Series.cosh, polars.lit.Expr.cosh); references to it stay unlinked
+      'cot' is ambiguous (polars.col.Expr.cot, polars.date_range.Expr.cot, polars.date_range.Series.cot, polars.lit.Expr.cot); references to it stay unlinked
+      'count' is ambiguous (polars.col.Expr.count, polars.date_range.Expr.count, polars.date_range.Series.count, polars.lit.Expr.count); references to it stay unlinked
+      'cum_count' is ambiguous (polars.col.Expr.cum_count, polars.date_range.Expr.cum_count, polars.date_range.Series.cum_count, polars.lit.Expr.cum_count); references to it stay unlinked
+      'cum_max' is ambiguous (polars.col.Expr.cum_max, polars.date_range.Expr.cum_max, polars.date_range.Series.cum_max, polars.lit.Expr.cum_max); references to it stay unlinked
+      'cum_min' is ambiguous (polars.col.Expr.cum_min, polars.date_range.Expr.cum_min, polars.date_range.Series.cum_min, polars.lit.Expr.cum_min); references to it stay unlinked
+      'cum_prod' is ambiguous (polars.col.Expr.cum_prod, polars.date_range.Expr.cum_prod, polars.date_range.Series.cum_prod, polars.lit.Expr.cum_prod); references to it stay unlinked
+      'cum_sum' is ambiguous (polars.col.Expr.cum_sum, polars.date_range.Expr.cum_sum, polars.date_range.Series.cum_sum, polars.lit.Expr.cum_sum); references to it stay unlinked
+      'cumulative_eval' is ambiguous (polars.col.Expr.cumulative_eval, polars.date_range.Expr.cumulative_eval, polars.date_range.Series.cumulative_eval, polars.lit.Expr.cumulative_eval); references to it stay unlinked
+      'cut' is ambiguous (polars.col.Expr.cut, polars.date_range.Expr.cut, polars.date_range.Series.cut, polars.lit.Expr.cut); references to it stay unlinked
+      'degrees' is ambiguous (polars.col.Expr.degrees, polars.date_range.Expr.degrees, polars.date_range.Series.degrees, polars.lit.Expr.degrees); references to it stay unlinked
+      'deserialize' is ambiguous (polars.col.Expr.deserialize, polars.date_range.Expr.deserialize, polars.lit.Expr.deserialize); references to it stay unlinked
+      'diff' is ambiguous (polars.col.Expr.diff, polars.date_range.Expr.diff, polars.date_range.Series.diff, polars.lit.Expr.diff); references to it stay unlinked
+      'dot' is ambiguous (polars.col.Expr.dot, polars.date_range.Expr.dot, polars.date_range.Series.dot, polars.lit.Expr.dot); references to it stay unlinked
+      'drop_nans' is ambiguous (polars.col.Expr.drop_nans, polars.date_range.Expr.drop_nans, polars.date_range.Series.drop_nans, polars.lit.Expr.drop_nans); references to it stay unlinked
+      'drop_nulls' is ambiguous (polars.col.Expr.drop_nulls, polars.date_range.Expr.drop_nulls, polars.date_range.Series.drop_nulls, polars.lit.Expr.drop_nulls); references to it stay unlinked
+      'dt' is ambiguous (polars.col.Expr.dt, polars.date_range.Expr.dt, polars.date_range.Series.dt, polars.lit.Expr.dt); references to it stay unlinked
+      'entropy' is ambiguous (polars.col.Expr.entropy, polars.date_range.Expr.entropy, polars.date_range.Series.entropy, polars.lit.Expr.entropy); references to it stay unlinked
+      'eq' is ambiguous (polars.col.Expr.eq, polars.date_range.Expr.eq, polars.date_range.Series.eq, polars.lit.Expr.eq); references to it stay unlinked
+      'eq_missing' is ambiguous (polars.col.Expr.eq_missing, polars.date_range.Expr.eq_missing, polars.date_range.Series.eq_missing, polars.lit.Expr.eq_missing); references to it stay unlinked
+      'erf' is ambiguous (polars.col.Expr.erf, polars.date_range.Expr.erf, polars.date_range.Series.erf, polars.lit.Expr.erf); references to it stay unlinked
+      'erfc' is ambiguous (polars.col.Expr.erfc, polars.date_range.Expr.erfc, polars.date_range.Series.erfc, polars.lit.Expr.erfc); references to it stay unlinked
+      'ewm_mean' is ambiguous (polars.col.Expr.ewm_mean, polars.date_range.Expr.ewm_mean, polars.date_range.Series.ewm_mean, polars.lit.Expr.ewm_mean); references to it stay unlinked
+      'ewm_mean_by' is ambiguous (polars.col.Expr.ewm_mean_by, polars.date_range.Expr.ewm_mean_by, polars.date_range.Series.ewm_mean_by, polars.lit.Expr.ewm_mean_by); references to it stay unlinked
+      'ewm_std' is ambiguous (polars.col.Expr.ewm_std, polars.date_range.Expr.ewm_std, polars.date_range.Series.ewm_std, polars.lit.Expr.ewm_std); references to it stay unlinked
+      'ewm_sum' is ambiguous (polars.col.Expr.ewm_sum, polars.date_range.Expr.ewm_sum, polars.date_range.Series.ewm_sum, polars.lit.Expr.ewm_sum); references to it stay unlinked
+      'ewm_sum_by' is ambiguous (polars.col.Expr.ewm_sum_by, polars.date_range.Expr.ewm_sum_by, polars.date_range.Series.ewm_sum_by, polars.lit.Expr.ewm_sum_by); references to it stay unlinked
+      'ewm_var' is ambiguous (polars.col.Expr.ewm_var, polars.date_range.Expr.ewm_var, polars.date_range.Series.ewm_var, polars.lit.Expr.ewm_var); references to it stay unlinked
+      'exclude' is ambiguous (polars.col.Expr.exclude, polars.date_range.Expr.exclude, polars.lit.Expr.exclude); references to it stay unlinked
+      'exp' is ambiguous (polars.col.Expr.exp, polars.date_range.Expr.exp, polars.date_range.Series.exp, polars.lit.Expr.exp); references to it stay unlinked
+      'explode' is ambiguous (polars.col.Expr.explode, polars.date_range.Expr.explode, polars.date_range.Series.explode, polars.lit.Expr.explode); references to it stay unlinked
+      'ext' is ambiguous (polars.col.Expr.ext, polars.date_range.Expr.ext, polars.date_range.Series.ext, polars.lit.Expr.ext); references to it stay unlinked
+      'extend_constant' is ambiguous (polars.col.Expr.extend_constant, polars.date_range.Expr.extend_constant, polars.date_range.Series.extend_constant, polars.lit.Expr.extend_constant); references to it stay unlinked
+      'fill_nan' is ambiguous (polars.col.Expr.fill_nan, polars.date_range.Expr.fill_nan, polars.date_range.Series.fill_nan, polars.lit.Expr.fill_nan); references to it stay unlinked
+      'fill_null' is ambiguous (polars.col.Expr.fill_null, polars.date_range.Expr.fill_null, polars.date_range.Series.fill_null, polars.lit.Expr.fill_null); references to it stay unlinked
+      'filter' is ambiguous (polars.DataFrame.filter, polars.col.Expr.filter, polars.date_range.Expr.filter, polars.date_range.Series.filter, polars.lit.Expr.filter); references to it stay unlinked
+      'first' is ambiguous (polars.col.Expr.first, polars.date_range.Expr.first, polars.date_range.Series.first, polars.lit.Expr.first); references to it stay unlinked
+      'floor' is ambiguous (polars.col.Expr.floor, polars.date_range.Expr.floor, polars.date_range.Series.floor, polars.lit.Expr.floor); references to it stay unlinked
+      'floordiv' is ambiguous (polars.col.Expr.floordiv, polars.date_range.Expr.floordiv, polars.lit.Expr.floordiv); references to it stay unlinked
+      'forward_fill' is ambiguous (polars.col.Expr.forward_fill, polars.date_range.Expr.forward_fill, polars.date_range.Series.forward_fill, polars.lit.Expr.forward_fill); references to it stay unlinked
+      'gather' is ambiguous (polars.col.Expr.gather, polars.date_range.Expr.gather, polars.date_range.Series.gather, polars.lit.Expr.gather); references to it stay unlinked
+      'gather_every' is ambiguous (polars.col.Expr.gather_every, polars.date_range.Expr.gather_every, polars.date_range.Series.gather_every, polars.lit.Expr.gather_every); references to it stay unlinked
+      'ge' is ambiguous (polars.col.Expr.ge, polars.date_range.Expr.ge, polars.date_range.Series.ge, polars.lit.Expr.ge); references to it stay unlinked
+      'get' is ambiguous (polars.col.Expr.get, polars.date_range.Expr.get, polars.lit.Expr.get); references to it stay unlinked
+      'gt' is ambiguous (polars.col.Expr.gt, polars.date_range.Expr.gt, polars.date_range.Series.gt, polars.lit.Expr.gt); references to it stay unlinked
+      'has_nulls' is ambiguous (polars.col.Expr.has_nulls, polars.date_range.Expr.has_nulls, polars.date_range.Series.has_nulls, polars.lit.Expr.has_nulls); references to it stay unlinked
+      'hash' is ambiguous (polars.col.Expr.hash, polars.date_range.Expr.hash, polars.date_range.Series.hash, polars.lit.Expr.hash); references to it stay unlinked
+      'head' is ambiguous (polars.col.Expr.head, polars.date_range.Expr.head, polars.date_range.Series.head, polars.lit.Expr.head); references to it stay unlinked
+      'hist' is ambiguous (polars.col.Expr.hist, polars.date_range.Expr.hist, polars.date_range.Series.hist, polars.lit.Expr.hist); references to it stay unlinked
+      'implode' is ambiguous (polars.col.Expr.implode, polars.date_range.Expr.implode, polars.date_range.Series.implode, polars.lit.Expr.implode); references to it stay unlinked
+      'index_of' is ambiguous (polars.col.Expr.index_of, polars.date_range.Expr.index_of, polars.date_range.Series.index_of, polars.lit.Expr.index_of); references to it stay unlinked
+      'inspect' is ambiguous (polars.col.Expr.inspect, polars.date_range.Expr.inspect, polars.lit.Expr.inspect); references to it stay unlinked
+      'interpolate' is ambiguous (polars.col.Expr.interpolate, polars.date_range.Expr.interpolate, polars.date_range.Series.interpolate, polars.lit.Expr.interpolate); references to it stay unlinked
+      'interpolate_by' is ambiguous (polars.col.Expr.interpolate_by, polars.date_range.Expr.interpolate_by, polars.date_range.Series.interpolate_by, polars.lit.Expr.interpolate_by); references to it stay unlinked
+      'is_between' is ambiguous (polars.col.Expr.is_between, polars.date_range.Expr.is_between, polars.date_range.Series.is_between, polars.lit.Expr.is_between); references to it stay unlinked
+      'is_close' is ambiguous (polars.col.Expr.is_close, polars.date_range.Expr.is_close, polars.date_range.Series.is_close, polars.lit.Expr.is_close); references to it stay unlinked
+      'is_duplicated' is ambiguous (polars.col.Expr.is_duplicated, polars.date_range.Expr.is_duplicated, polars.date_range.Series.is_duplicated, polars.lit.Expr.is_duplicated); references to it stay unlinked
+      'is_empty' is ambiguous (polars.col.Expr.is_empty, polars.date_range.Expr.is_empty, polars.date_range.Series.is_empty, polars.lit.Expr.is_empty); references to it stay unlinked
+      'is_finite' is ambiguous (polars.col.Expr.is_finite, polars.date_range.Expr.is_finite, polars.date_range.Series.is_finite, polars.lit.Expr.is_finite); references to it stay unlinked
+      'is_first_distinct' is ambiguous (polars.col.Expr.is_first_distinct, polars.date_range.Expr.is_first_distinct, polars.date_range.Series.is_first_distinct, polars.lit.Expr.is_first_distinct); references to it stay unlinked
+      'is_in' is ambiguous (polars.col.Expr.is_in, polars.date_range.Expr.is_in, polars.date_range.Series.is_in, polars.lit.Expr.is_in); references to it stay unlinked
+      'is_infinite' is ambiguous (polars.col.Expr.is_infinite, polars.date_range.Expr.is_infinite, polars.date_range.Series.is_infinite, polars.lit.Expr.is_infinite); references to it stay unlinked
+      'is_last_distinct' is ambiguous (polars.col.Expr.is_last_distinct, polars.date_range.Expr.is_last_distinct, polars.date_range.Series.is_last_distinct, polars.lit.Expr.is_last_distinct); references to it stay unlinked
+      'is_nan' is ambiguous (polars.col.Expr.is_nan, polars.date_range.Expr.is_nan, polars.date_range.Series.is_nan, polars.lit.Expr.is_nan); references to it stay unlinked
+      'is_not_nan' is ambiguous (polars.col.Expr.is_not_nan, polars.date_range.Expr.is_not_nan, polars.date_range.Series.is_not_nan, polars.lit.Expr.is_not_nan); references to it stay unlinked
+      'is_not_null' is ambiguous (polars.col.Expr.is_not_null, polars.date_range.Expr.is_not_null, polars.date_range.Series.is_not_null, polars.lit.Expr.is_not_null); references to it stay unlinked
+      'is_null' is ambiguous (polars.col.Expr.is_null, polars.date_range.Expr.is_null, polars.date_range.Series.is_null, polars.lit.Expr.is_null); references to it stay unlinked
+      'is_sorted' is ambiguous (polars.col.Expr.is_sorted, polars.date_range.Expr.is_sorted, polars.date_range.Series.is_sorted, polars.lit.Expr.is_sorted); references to it stay unlinked
+      'is_unique' is ambiguous (polars.col.Expr.is_unique, polars.date_range.Expr.is_unique, polars.date_range.Series.is_unique, polars.lit.Expr.is_unique); references to it stay unlinked
+      'item' is ambiguous (polars.col.Expr.item, polars.date_range.Expr.item, polars.date_range.Series.item, polars.lit.Expr.item); references to it stay unlinked
+      'kurtosis' is ambiguous (polars.col.Expr.kurtosis, polars.date_range.Expr.kurtosis, polars.date_range.Series.kurtosis, polars.lit.Expr.kurtosis); references to it stay unlinked
+      'last' is ambiguous (polars.col.Expr.last, polars.date_range.Expr.last, polars.date_range.Series.last, polars.lit.Expr.last); references to it stay unlinked
+      'le' is ambiguous (polars.col.Expr.le, polars.date_range.Expr.le, polars.date_range.Series.le, polars.lit.Expr.le); references to it stay unlinked
+      'len' is ambiguous (polars.col.Expr.len, polars.date_range.Expr.len, polars.date_range.Series.len, polars.lit.Expr.len); references to it stay unlinked
+      'limit' is ambiguous (polars.col.Expr.limit, polars.date_range.Expr.limit, polars.date_range.Series.limit, polars.lit.Expr.limit); references to it stay unlinked
+      'list' is ambiguous (polars.col.Expr.list, polars.date_range.Expr.list, polars.date_range.Series.list, polars.lit.DataTypeExpr.list, polars.lit.Expr.list); references to it stay unlinked
+      'log' is ambiguous (polars.col.Expr.log, polars.date_range.Expr.log, polars.date_range.Series.log, polars.lit.Expr.log); references to it stay unlinked
+      'log10' is ambiguous (polars.col.Expr.log10, polars.date_range.Expr.log10, polars.date_range.Series.log10, polars.lit.Expr.log10); references to it stay unlinked
+      'log1p' is ambiguous (polars.col.Expr.log1p, polars.date_range.Expr.log1p, polars.date_range.Series.log1p, polars.lit.Expr.log1p); references to it stay unlinked
+      'lower_bound' is ambiguous (polars.col.Expr.lower_bound, polars.date_range.Expr.lower_bound, polars.date_range.Series.lower_bound, polars.lit.Expr.lower_bound); references to it stay unlinked
+      'lt' is ambiguous (polars.col.Expr.lt, polars.date_range.Expr.lt, polars.date_range.Series.lt, polars.lit.Expr.lt); references to it stay unlinked
+      'map' is ambiguous (polars.col.Expr.map, polars.date_range.Expr.map, polars.date_range.Series.map, polars.lit.Expr.map); references to it stay unlinked
+      'map_batches' is ambiguous (polars.col.Expr.map_batches, polars.date_range.Expr.map_batches, polars.lit.Expr.map_batches); references to it stay unlinked
+      'map_elements' is ambiguous (polars.col.Expr.map_elements, polars.date_range.Expr.map_elements, polars.date_range.Series.map_elements, polars.lit.Expr.map_elements); references to it stay unlinked
+      'max' is ambiguous (polars.col.Expr.max, polars.date_range.Expr.max, polars.date_range.Series.max, polars.lit.Expr.max); references to it stay unlinked
+      'max_by' is ambiguous (polars.col.Expr.max_by, polars.date_range.Expr.max_by, polars.date_range.Series.max_by, polars.lit.Expr.max_by); references to it stay unlinked
+      'mean' is ambiguous (polars.col.Expr.mean, polars.date_range.Expr.mean, polars.date_range.Series.mean, polars.lit.Expr.mean); references to it stay unlinked
+      'median' is ambiguous (polars.col.Expr.median, polars.date_range.Expr.median, polars.date_range.Series.median, polars.lit.Expr.median); references to it stay unlinked
+      'meta' is ambiguous (polars.col.Expr.meta, polars.date_range.Expr.meta, polars.lit.Expr.meta); references to it stay unlinked
+      'min' is ambiguous (polars.col.Expr.min, polars.date_range.Expr.min, polars.date_range.Series.min, polars.lit.Expr.min); references to it stay unlinked
+      'min_by' is ambiguous (polars.col.Expr.min_by, polars.date_range.Expr.min_by, polars.date_range.Series.min_by, polars.lit.Expr.min_by); references to it stay unlinked
+      'mod' is ambiguous (polars.col.Expr.mod, polars.date_range.Expr.mod, polars.lit.Expr.mod); references to it stay unlinked
+      'mode' is ambiguous (polars.col.Expr.mode, polars.date_range.Expr.mode, polars.date_range.Series.mode, polars.lit.Expr.mode); references to it stay unlinked
+      'mul' is ambiguous (polars.col.Expr.mul, polars.date_range.Expr.mul, polars.lit.Expr.mul); references to it stay unlinked
+      'n_unique' is ambiguous (polars.col.Expr.n_unique, polars.date_range.Expr.n_unique, polars.date_range.Series.n_unique, polars.lit.Expr.n_unique); references to it stay unlinked
+      'name' is ambiguous (polars.col.Expr.name, polars.date_range.Expr.name, polars.date_range.Series.name, polars.lit.Expr.name); references to it stay unlinked
+      'nan_max' is ambiguous (polars.col.Expr.nan_max, polars.date_range.Expr.nan_max, polars.date_range.Series.nan_max, polars.lit.Expr.nan_max); references to it stay unlinked
+      'nan_min' is ambiguous (polars.col.Expr.nan_min, polars.date_range.Expr.nan_min, polars.date_range.Series.nan_min, polars.lit.Expr.nan_min); references to it stay unlinked
+      'ne' is ambiguous (polars.col.Expr.ne, polars.date_range.Expr.ne, polars.date_range.Series.ne, polars.lit.Expr.ne); references to it stay unlinked
+      'ne_missing' is ambiguous (polars.col.Expr.ne_missing, polars.date_range.Expr.ne_missing, polars.date_range.Series.ne_missing, polars.lit.Expr.ne_missing); references to it stay unlinked
+      'neg' is ambiguous (polars.col.Expr.neg, polars.date_range.Expr.neg, polars.lit.Expr.neg); references to it stay unlinked
+      'not_' is ambiguous (polars.col.Expr.not_, polars.date_range.Expr.not_, polars.date_range.Series.not_, polars.lit.Expr.not_); references to it stay unlinked
+      'null_count' is ambiguous (polars.col.Expr.null_count, polars.date_range.Expr.null_count, polars.date_range.Series.null_count, polars.lit.Expr.null_count); references to it stay unlinked
+      'or_' is ambiguous (polars.col.Expr.or_, polars.date_range.Expr.or_, polars.lit.Expr.or_); references to it stay unlinked
+      'over' is ambiguous (polars.Expr.over, polars.col.Expr.over, polars.date_range.Expr.over, polars.lit.Expr.over); references to it stay unlinked
+      'pct_change' is ambiguous (polars.col.Expr.pct_change, polars.date_range.Expr.pct_change, polars.date_range.Series.pct_change, polars.lit.Expr.pct_change); references to it stay unlinked
+      'peak_max' is ambiguous (polars.col.Expr.peak_max, polars.date_range.Expr.peak_max, polars.date_range.Series.peak_max, polars.lit.Expr.peak_max); references to it stay unlinked
+      'peak_min' is ambiguous (polars.col.Expr.peak_min, polars.date_range.Expr.peak_min, polars.date_range.Series.peak_min, polars.lit.Expr.peak_min); references to it stay unlinked
+      'pipe' is ambiguous (polars.col.Expr.pipe, polars.date_range.Expr.pipe, polars.lit.Expr.pipe); references to it stay unlinked
+      'pipe_with_dtype' is ambiguous (polars.col.Expr.pipe_with_dtype, polars.date_range.Expr.pipe_with_dtype, polars.lit.Expr.pipe_with_dtype); references to it stay unlinked
+      'pow' is ambiguous (polars.col.Expr.pow, polars.date_range.Expr.pow, polars.date_range.Series.pow, polars.lit.Expr.pow); references to it stay unlinked
+      'product' is ambiguous (polars.col.Expr.product, polars.date_range.Expr.product, polars.date_range.Series.product, polars.lit.Expr.product); references to it stay unlinked
+      'qcut' is ambiguous (polars.col.Expr.qcut, polars.date_range.Expr.qcut, polars.date_range.Series.qcut, polars.lit.Expr.qcut); references to it stay unlinked
+      'quantile' is ambiguous (polars.col.Expr.quantile, polars.date_range.Expr.quantile, polars.date_range.Series.quantile, polars.lit.Expr.quantile); references to it stay unlinked
+      'radians' is ambiguous (polars.col.Expr.radians, polars.date_range.Expr.radians, polars.date_range.Series.radians, polars.lit.Expr.radians); references to it stay unlinked
+      'rank' is ambiguous (polars.col.Expr.rank, polars.date_range.Expr.rank, polars.date_range.Series.rank, polars.lit.Expr.rank); references to it stay unlinked
+      'reinterpret' is ambiguous (polars.col.Expr.reinterpret, polars.date_range.Expr.reinterpret, polars.date_range.Series.reinterpret, polars.lit.Expr.reinterpret); references to it stay unlinked
+      'repeat_by' is ambiguous (polars.col.Expr.repeat_by, polars.date_range.Expr.repeat_by, polars.date_range.Series.repeat_by, polars.lit.Expr.repeat_by); references to it stay unlinked
+      'replace' is ambiguous (polars.col.Expr.replace, polars.date_range.Expr.replace, polars.date_range.Series.replace, polars.lit.Expr.replace); references to it stay unlinked
+      'replace_strict' is ambiguous (polars.col.Expr.replace_strict, polars.date_range.Expr.replace_strict, polars.date_range.Series.replace_strict, polars.lit.Expr.replace_strict); references to it stay unlinked
+      'reshape' is ambiguous (polars.col.Expr.reshape, polars.date_range.Expr.reshape, polars.date_range.Series.reshape, polars.lit.Expr.reshape); references to it stay unlinked
+      'reverse' is ambiguous (polars.col.Expr.reverse, polars.date_range.Expr.reverse, polars.date_range.Series.reverse, polars.lit.Expr.reverse); references to it stay unlinked
+      'rle' is ambiguous (polars.col.Expr.rle, polars.date_range.Expr.rle, polars.date_range.Series.rle, polars.lit.Expr.rle); references to it stay unlinked
+      'rle_id' is ambiguous (polars.col.Expr.rle_id, polars.date_range.Expr.rle_id, polars.date_range.Series.rle_id, polars.lit.Expr.rle_id); references to it stay unlinked
+      'rolling' is ambiguous (polars.col.Expr.rolling, polars.date_range.Expr.rolling, polars.lit.Expr.rolling); references to it stay unlinked
+      'rolling_kurtosis' is ambiguous (polars.col.Expr.rolling_kurtosis, polars.date_range.Expr.rolling_kurtosis, polars.date_range.Series.rolling_kurtosis, polars.lit.Expr.rolling_kurtosis); references to it stay unlinked
+      'rolling_map' is ambiguous (polars.col.Expr.rolling_map, polars.date_range.Expr.rolling_map, polars.date_range.Series.rolling_map, polars.lit.Expr.rolling_map); references to it stay unlinked
+      'rolling_max' is ambiguous (polars.col.Expr.rolling_max, polars.date_range.Expr.rolling_max, polars.date_range.Series.rolling_max, polars.lit.Expr.rolling_max); references to it stay unlinked
+      'rolling_max_by' is ambiguous (polars.col.Expr.rolling_max_by, polars.date_range.Expr.rolling_max_by, polars.date_range.Series.rolling_max_by, polars.lit.Expr.rolling_max_by); references to it stay unlinked
+      'rolling_mean' is ambiguous (polars.col.Expr.rolling_mean, polars.date_range.Expr.rolling_mean, polars.date_range.Series.rolling_mean, polars.lit.Expr.rolling_mean); references to it stay unlinked
+      'rolling_mean_by' is ambiguous (polars.col.Expr.rolling_mean_by, polars.date_range.Expr.rolling_mean_by, polars.date_range.Series.rolling_mean_by, polars.lit.Expr.rolling_mean_by); references to it stay unlinked
+      'rolling_median' is ambiguous (polars.col.Expr.rolling_median, polars.date_range.Expr.rolling_median, polars.date_range.Series.rolling_median, polars.lit.Expr.rolling_median); references to it stay unlinked
+      'rolling_median_by' is ambiguous (polars.col.Expr.rolling_median_by, polars.date_range.Expr.rolling_median_by, polars.date_range.Series.rolling_median_by, polars.lit.Expr.rolling_median_by); references to it stay unlinked
+      'rolling_min' is ambiguous (polars.col.Expr.rolling_min, polars.date_range.Expr.rolling_min, polars.date_range.Series.rolling_min, polars.lit.Expr.rolling_min); references to it stay unlinked
+      'rolling_min_by' is ambiguous (polars.col.Expr.rolling_min_by, polars.date_range.Expr.rolling_min_by, polars.date_range.Series.rolling_min_by, polars.lit.Expr.rolling_min_by); references to it stay unlinked
+      'rolling_quantile' is ambiguous (polars.col.Expr.rolling_quantile, polars.date_range.Expr.rolling_quantile, polars.date_range.Series.rolling_quantile, polars.lit.Expr.rolling_quantile); references to it stay unlinked
+      'rolling_quantile_by' is ambiguous (polars.col.Expr.rolling_quantile_by, polars.date_range.Expr.rolling_quantile_by, polars.date_range.Series.rolling_quantile_by, polars.lit.Expr.rolling_quantile_by); references to it stay unlinked
+      'rolling_rank' is ambiguous (polars.col.Expr.rolling_rank, polars.date_range.Expr.rolling_rank, polars.date_range.Series.rolling_rank, polars.lit.Expr.rolling_rank); references to it stay unlinked
+      'rolling_rank_by' is ambiguous (polars.col.Expr.rolling_rank_by, polars.date_range.Expr.rolling_rank_by, polars.date_range.Series.rolling_rank_by, polars.lit.Expr.rolling_rank_by); references to it stay unlinked
+      'rolling_skew' is ambiguous (polars.col.Expr.rolling_skew, polars.date_range.Expr.rolling_skew, polars.date_range.Series.rolling_skew, polars.lit.Expr.rolling_skew); references to it stay unlinked
+      'rolling_std' is ambiguous (polars.col.Expr.rolling_std, polars.date_range.Expr.rolling_std, polars.date_range.Series.rolling_std, polars.lit.Expr.rolling_std); references to it stay unlinked
+      'rolling_std_by' is ambiguous (polars.col.Expr.rolling_std_by, polars.date_range.Expr.rolling_std_by, polars.date_range.Series.rolling_std_by, polars.lit.Expr.rolling_std_by); references to it stay unlinked
+      'rolling_sum' is ambiguous (polars.col.Expr.rolling_sum, polars.date_range.Expr.rolling_sum, polars.date_range.Series.rolling_sum, polars.lit.Expr.rolling_sum); references to it stay unlinked
+      'rolling_sum_by' is ambiguous (polars.col.Expr.rolling_sum_by, polars.date_range.Expr.rolling_sum_by, polars.date_range.Series.rolling_sum_by, polars.lit.Expr.rolling_sum_by); references to it stay unlinked
+      'rolling_var' is ambiguous (polars.col.Expr.rolling_var, polars.date_range.Expr.rolling_var, polars.date_range.Series.rolling_var, polars.lit.Expr.rolling_var); references to it stay unlinked
+      'rolling_var_by' is ambiguous (polars.col.Expr.rolling_var_by, polars.date_range.Expr.rolling_var_by, polars.date_range.Series.rolling_var_by, polars.lit.Expr.rolling_var_by); references to it stay unlinked
+      'round' is ambiguous (polars.col.Expr.round, polars.date_range.Expr.round, polars.date_range.Series.round, polars.lit.Expr.round); references to it stay unlinked
+      'round_sig_figs' is ambiguous (polars.col.Expr.round_sig_figs, polars.date_range.Expr.round_sig_figs, polars.date_range.Series.round_sig_figs, polars.lit.Expr.round_sig_figs); references to it stay unlinked
+      'sample' is ambiguous (polars.col.Expr.sample, polars.date_range.Expr.sample, polars.date_range.Series.sample, polars.lit.Expr.sample); references to it stay unlinked
+      'search_sorted' is ambiguous (polars.col.Expr.search_sorted, polars.date_range.Expr.search_sorted, polars.date_range.Series.search_sorted, polars.lit.Expr.search_sorted); references to it stay unlinked
+      'set_sorted' is ambiguous (polars.col.Expr.set_sorted, polars.date_range.Expr.set_sorted, polars.date_range.Series.set_sorted, polars.lit.Expr.set_sorted); references to it stay unlinked
+      'shape' is ambiguous (polars.DataFrame.shape, polars.date_range.Series.shape); references to it stay unlinked
+      'shift' is ambiguous (polars.col.Expr.shift, polars.date_range.Expr.shift, polars.date_range.Series.shift, polars.lit.Expr.shift); references to it stay unlinked
+      'shuffle' is ambiguous (polars.col.Expr.shuffle, polars.date_range.Expr.shuffle, polars.date_range.Series.shuffle, polars.lit.Expr.shuffle); references to it stay unlinked
+      'sign' is ambiguous (polars.col.Expr.sign, polars.date_range.Expr.sign, polars.date_range.Series.sign, polars.lit.Expr.sign); references to it stay unlinked
+      'sin' is ambiguous (polars.col.Expr.sin, polars.date_range.Expr.sin, polars.date_range.Series.sin, polars.lit.Expr.sin); references to it stay unlinked
+      'sinh' is ambiguous (polars.col.Expr.sinh, polars.date_range.Expr.sinh, polars.date_range.Series.sinh, polars.lit.Expr.sinh); references to it stay unlinked
+      'skew' is ambiguous (polars.col.Expr.skew, polars.date_range.Expr.skew, polars.date_range.Series.skew, polars.lit.Expr.skew); references to it stay unlinked
+      'slice' is ambiguous (polars.col.Expr.slice, polars.date_range.Expr.slice, polars.date_range.Series.slice, polars.lit.Expr.slice); references to it stay unlinked
+      'sort' is ambiguous (polars.col.Expr.sort, polars.date_range.Expr.sort, polars.date_range.Series.sort, polars.lit.Expr.sort); references to it stay unlinked
+      'sort_by' is ambiguous (polars.col.Expr.sort_by, polars.date_range.Expr.sort_by, polars.lit.Expr.sort_by); references to it stay unlinked
+      'sqrt' is ambiguous (polars.col.Expr.sqrt, polars.date_range.Expr.sqrt, polars.date_range.Series.sqrt, polars.lit.Expr.sqrt); references to it stay unlinked
+      'std' is ambiguous (polars.col.Expr.std, polars.date_range.Expr.std, polars.date_range.Series.std, polars.lit.Expr.std); references to it stay unlinked
+      'str' is ambiguous (polars.col.Expr.str, polars.date_range.Expr.str, polars.date_range.Series.str, polars.lit.Expr.str); references to it stay unlinked
+      'struct' is ambiguous (polars.col.Expr.struct, polars.date_range.Expr.struct, polars.date_range.Series.struct, polars.lit.DataTypeExpr.struct, polars.lit.Expr.struct); references to it stay unlinked
+      'sub' is ambiguous (polars.col.Expr.sub, polars.date_range.Expr.sub, polars.lit.Expr.sub); references to it stay unlinked
+      'sum' is ambiguous (polars.col.Expr.sum, polars.date_range.Expr.sum, polars.date_range.Series.sum, polars.lit.Expr.sum); references to it stay unlinked
+      'tail' is ambiguous (polars.col.Expr.tail, polars.date_range.Expr.tail, polars.date_range.Series.tail, polars.lit.Expr.tail); references to it stay unlinked
+      'tan' is ambiguous (polars.col.Expr.tan, polars.date_range.Expr.tan, polars.date_range.Series.tan, polars.lit.Expr.tan); references to it stay unlinked
+      'tanh' is ambiguous (polars.col.Expr.tanh, polars.date_range.Expr.tanh, polars.date_range.Series.tanh, polars.lit.Expr.tanh); references to it stay unlinked
+      'to_physical' is ambiguous (polars.col.Expr.to_physical, polars.date_range.Expr.to_physical, polars.date_range.Series.to_physical, polars.lit.Expr.to_physical); references to it stay unlinked
+      'top_k' is ambiguous (polars.col.Expr.top_k, polars.date_range.Expr.top_k, polars.date_range.Series.top_k, polars.lit.Expr.top_k); references to it stay unlinked
+      'top_k_by' is ambiguous (polars.col.Expr.top_k_by, polars.date_range.Expr.top_k_by, polars.date_range.Series.top_k_by, polars.lit.Expr.top_k_by); references to it stay unlinked
+      'truediv' is ambiguous (polars.col.Expr.truediv, polars.date_range.Expr.truediv, polars.lit.Expr.truediv); references to it stay unlinked
+      'truncate' is ambiguous (polars.col.Expr.truncate, polars.date_range.Expr.truncate, polars.date_range.Series.truncate, polars.lit.Expr.truncate); references to it stay unlinked
+      'unique' is ambiguous (polars.col.Expr.unique, polars.date_range.Expr.unique, polars.date_range.Series.unique, polars.lit.Expr.unique); references to it stay unlinked
+      'unique_counts' is ambiguous (polars.col.Expr.unique_counts, polars.date_range.Expr.unique_counts, polars.date_range.Series.unique_counts, polars.lit.Expr.unique_counts); references to it stay unlinked
+      'upper_bound' is ambiguous (polars.col.Expr.upper_bound, polars.date_range.Expr.upper_bound, polars.date_range.Series.upper_bound, polars.lit.Expr.upper_bound); references to it stay unlinked
+      'value_counts' is ambiguous (polars.col.Expr.value_counts, polars.date_range.Expr.value_counts, polars.date_range.Series.value_counts, polars.lit.Expr.value_counts); references to it stay unlinked
+      'var' is ambiguous (polars.col.Expr.var, polars.date_range.Expr.var, polars.date_range.Series.var, polars.lit.Expr.var); references to it stay unlinked
+      'wrap_expr' is ambiguous (polars.col.wrap_expr, polars.date_range.wrap_expr, polars.lit.wrap_expr); references to it stay unlinked
+      'xor' is ambiguous (polars.col.Expr.xor, polars.date_range.Expr.xor, polars.lit.Expr.xor); references to it stay unlinked
+   [OK] Indexed 1912 name(s)                                                  <0.1s
+
+-- Step 19/19 - Prepare freeze cache -------------------------------------------
+   [--] Skipped (no frozen pages)
+
+-- Step 20/19 - Build site with Quarto -----------------------------------------
+   [..] Rendering pages    1%
+   [..] Rendering pages   10%
+   [..] Rendering pages   20%
+   [..] Rendering pages   31%
+   [..] Rendering pages   40%
+   [..] Rendering pages   50%
+   [..] Rendering pages   60%
+   [..] Rendering pages   70%
+   [..] Rendering pages   81%
+   [..] Rendering pages   90%
+   [..] Rendering pages  100%
+   [OK] Site rendered                                                         45.7s
+
+-- Step 21/19 - Post-render processing -----------------------------------------
+   ├─ [OK] Reference pages processed
+   ├─ [OK] GitHub widget injected
+   ├─ [OK] Version badge injected
+   ├─ [OK] Sidebar collapse disabled
+   ├─ [OK] Empty footer divs removed
+   ├─ [OK] Script paths fixed
+   ├─ [OK] Sidebar body classes injected
+   ├─ [OK] API Index sidebar styled
+   ├─ [OK] Markdown pages generated
+   ├─ [OK] Markdown alternate links injected
+   [OK] 10 transforms applied                                                  9.2s
+
+-- Step 22/19 - Generate SEO files ---------------------------------------------
+      Generating SEO files...
+         Generated sitemap.xml with 64 URLs
+         Generated robots.txt
+   [OK] sitemap.xml + robots.txt                                              <0.1s
+      Wrote build-timings.json
+
+==============================================================================
+|  [OK] Build complete — 22/19 steps (12 skipped, 1 warning)                 |
+|  Total time: 1m 1.2s                                                       |
+|                                                                            |
+|  🎉 Site ready (1 warning) →                                               |
+|     /Users/riannone/other_projects/gdpl/docs/_site/index.html              |
+==============================================================================

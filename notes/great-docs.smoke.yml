@@ -1,0 +1,67 @@
+# Great Docs configuration for the Polars Python API (experiment)
+# See https://posit-dev.github.io/great-docs/user-guide/configuration.html
+
+display_name: Polars
+
+parser: numpy
+dynamic: true
+
+repo: https://github.com/pola-rs/polars
+
+source:
+  branch: main
+  path: py-polars/src/polars
+
+authors:
+  - name: Ritchie Vink
+    role: Author
+    email: ritchie46@gmail.com
+    github: ritchie46
+
+changelog:
+  enabled: false
+
+reference:
+  title: Python API reference
+  desc: >-
+    This page gives a high-level overview of all public Polars objects, functions and
+    methods. All classes and functions exposed in the `polars.*` namespace are public.
+  sections:
+    - title: DataFrame
+      contents:
+        - name: DataFrame
+          members: false
+        - DataFrame.filter
+        - DataFrame.select
+        - DataFrame.group_by
+        - DataFrame.shape
+
+    - title: Expressions
+      contents:
+        - name: Expr
+          members: false
+        - Expr.abs
+        - Expr.over
+        - name: expr.string.ExprStringNameSpace
+          members: false
+        - expr.string.ExprStringNameSpace.contains
+
+    - title: Functions
+      contents:
+        - name: col
+        - name: lit
+        - when
+        - concat
+        - name: date_range
+        - name: functions.col.Col
+
+    - title: Input/output
+      contents:
+        - read_csv
+        - scan_parquet
+
+    - title: Data types
+      contents:
+        - Int64
+        - Datetime
+        - Struct

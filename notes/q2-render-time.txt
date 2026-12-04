@@ -1,0 +1,2 @@
+q2 render: rc=1 real=69.4s user=185.2s sys=12.6s (1355 pages written, 177 failed to parse)
+post-render.py (run by hand): rc=0 elapsed=179s

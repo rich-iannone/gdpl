@@ -1,0 +1,107 @@
+Initializing great-docs...
+Detecting docstring style...
+Docstring style detection: numpy=55, google=0, sphinx=0
+Detected numpy docstring style
+Using __all__ with 209 exports
+Categorizing API objects...
+Catalog: class with 12 public methods
+Config: class with 38 public methods
+DataFrame: class with 156 public methods
+DataTypeExpr: class with 11 public methods
+Array: class with 4 public methods
+BaseExtension: class with 9 public methods
+Binary: class with 0 public methods
+Boolean: class with 0 public methods
+Categorical: class with 3 public methods
+Categories: class with 15 public methods
+DataType: class with 18 public methods
+Date: class with 0 public methods
+Datetime: class with 3 public methods
+Decimal: class with 3 public methods
+Duration: class with 3 public methods
+Enum: class with 4 public methods
+Extension: class with 0 public methods
+Field: class with 3 public methods
+Float16: class with 0 public methods
+Float32: class with 0 public methods
+Float64: class with 0 public methods
+Int8: class with 0 public methods
+Int16: class with 0 public methods
+Int32: class with 0 public methods
+Int64: class with 0 public methods
+Int128: class with 0 public methods
+List: class with 3 public methods
+Map: class with 3 public methods
+Null: class with 0 public methods
+Object: class with 0 public methods
+String: class with 0 public methods
+Struct: class with 6 public methods
+Time: class with 2 public methods
+UInt8: class with 0 public methods
+UInt16: class with 0 public methods
+UInt32: class with 0 public methods
+UInt64: class with 0 public methods
+UInt128: class with 0 public methods
+Unknown: class with 0 public methods
+Expr: class with 250 public methods
+col.Col: class with 0 public methods
+CompatLevel: class with 3 public methods
+FileProviderArgs: class with 0 public methods
+ParquetDecryptionProperties: class with 0 public methods
+PartitionBy: class with 0 public methods
+ScanCastOptions: class with 0 public methods
+CredentialProvider: class with 1 public methods
+CredentialProviderAWS: class with 1 public methods
+CredentialProviderAzure: class with 1 public methods
+CredentialProviderGCP: class with 1 public methods
+Engine: class with 12 public methods
+GPUEngine: class with 0 public methods
+InMemoryEngine: class with 0 public methods
+LazyFrame: class with 98 public methods
+QueryOptFlags: class with 6 public methods
+RemoteEngine: class with 6 public methods
+StreamingEngine: class with 0 public methods
+Schema: class with 11 public methods
+Series: class with 267 public methods
+SQLContext: class with 10 public methods
+StringCache: class with 2 public methods
+selectors.PyExpr: class with 430 public methods
+selectors.PySelector: class with 30 public methods
+selectors.Selector: class with 2 public methods
+api.NameSpace: class with 0 public methods
+exceptions.CategoricalRemappingWarning: class with 0 public methods
+exceptions.ColumnNotFoundError: class with 0 public methods
+exceptions.ComputeError: class with 0 public methods
+exceptions.DuplicateError: class with 0 public methods
+exceptions.InvalidOperationError: class with 0 public methods
+exceptions.MapWithoutReturnDtypeWarning: class with 0 public methods
+exceptions.NoDataError: class with 0 public methods
+exceptions.OutOfBoundsError: class with 0 public methods
+exceptions.PanicException: class with 0 public methods
+exceptions.PerformanceWarning: class with 0 public methods
+exceptions.PolarsError: class with 0 public methods
+exceptions.PolarsWarning: class with 0 public methods
+exceptions.SchemaError: class with 0 public methods
+exceptions.SchemaFieldNotFoundError: class with 0 public methods
+exceptions.ShapeError: class with 0 public methods
+exceptions.SQLInterfaceError: class with 0 public methods
+exceptions.SQLSyntaxError: class with 0 public methods
+exceptions.StringCacheMismatchError: class with 0 public methods
+exceptions.StructFieldNotFoundError: class with 0 public methods
+exceptions.RowsError: class with 0 public methods
+exceptions.NoRowsReturnedError: class with 0 public methods
+exceptions.TooManyRowsReturnedError: class with 0 public methods
+exceptions.ModuleUpgradeRequiredError: class with 0 public methods
+exceptions.ParameterCollisionError: class with 0 public methods
+exceptions.UnsuitableSQLError: class with 0 public methods
+exceptions.ChronoFormatWarning: class with 0 public methods
+exceptions.CustomUFuncWarning: class with 0 public methods
+exceptions.DataOrientationWarning: class with 0 public methods
+exceptions.PolarsInefficientMapWarning: class with 0 public methods
+exceptions.UnstableWarning: class with 0 public methods
+exceptions.ArgumentRemovedError: class with 0 public methods
+exceptions.AttributeRemovedError: class with 0 public methods
+Testing dynamic introspection mode...
+Dynamic introspection mode works for this package
+Created /Users/riannone/other_projects/gdpl/docs/great-docs.yml
+Ignore Great Docs build output? [Y/n]: Error: EOF when reading a line
