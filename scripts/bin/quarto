@@ -1,0 +1,19 @@
+#!/usr/bin/env bash
+# Workaround for a Great Docs bug: sidebar item texts aren't markdown-escaped,
+# and Pandoc's emphasis parsing of the many `__dunder__` names in the reference
+# sidebar is exponential, so every page takes 15+ minutes to render.
+#
+# Put this directory first on PATH for `great-docs build`. On `quarto render`,
+# it escapes `_` in the sidebar texts of `_quarto.yml` (in the current
+# directory) before handing over to the real Quarto. Everything else passes
+# straight through.
+#
+# See notes/FINDINGS.md ("Sidebar texts aren't escaped").
+
+here="$(cd "$(dirname "$0")" && pwd)"
+real="$(PATH="${PATH//$here:/}" command -v quarto)"
+
+if [[ "$1" == "render" && -f _quarto.yml ]]; then
+  "$here/../../.venv/bin/python" "$here/../escape_sidebar.py" _quarto.yml
+fi
+exec "$real" "$@"
